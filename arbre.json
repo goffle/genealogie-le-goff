@@ -5409,8 +5409,12 @@
    "deces": "après octobre 1760",
    "metier": "laboureur",
    "bref": "Laboureur à la Brousse, à Saint-Samson",
-   "note": "Il est présent au mariage de son fils Hyacinthe, en 1751. Il est le parrain de son petit-fils Gilles, en 1754. Il est là au mariage de sa fille Marie, en 1759, et à l’enterrement d’un petit-fils, en octobre 1760. En février 1734, il a une fille, Louise, qui meurt en avril. Deux enfants plus âgés sont trouvés : Joseph, né le 9 novembre 1726, et Jeanne, née en mars 1729 et morte à cinq semaines. Le couple est déjà marié en février 1724. Leur mariage n’est pas trouvé à Saint-Samson entre 1717 et 1730.",
+   "note": "Il naît au village de la Brousse. La page est déchirée : le mois manque, mais les actes voisins sont de novembre. Il est présent au mariage de son fils Hyacinthe, en 1751. Il est le parrain de son petit-fils Gilles, en 1754. Il est là au mariage de sa fille Marie, en 1759, et à l’enterrement d’un petit-fils, en octobre 1760. En février 1734, il a une fille, Louise, qui meurt en avril. Deux enfants plus âgés sont trouvés : Joseph, né le 9 novembre 1726, et Jeanne, née en mars 1729 et morte à cinq semaines. Le couple est déjà marié en février 1724. Leur mariage n’est pas dans les registres de Saint-Samson lus de 1716 à 1730. Celui de 1715 est perdu. Sa mère meurt quand il a quatre ans.",
    "sources": [
+    {
+     "nom": "Acte de baptême de Gilles Glais, Saint-Samson, novembre 1694 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/382"
+    },
     {
      "nom": "Acte de mariage, Saint-Samson, 16 février 1751 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0124ecf29c13919/daogrp/0/120"
@@ -5453,7 +5457,9 @@
     }
    ],
    "preuve": "acte",
-   "fratrie": "Pierre, Louis"
+   "fratrie": "Mathurine (vers 1676), Pierre, Louis",
+   "naissance": "18 novembre 1694",
+   "lieu_naissance": "Saint-Samson, Morbihan"
   },
   {
    "sosa": 793,
@@ -5461,7 +5467,7 @@
    "nom": "Garault",
    "deces": "avant février 1751",
    "bref": "Morte avant le mariage de son fils",
-   "note": "L’acte de mariage de son fils Hyacinthe, en 1751, dit qu’elle est déjà morte. Celui de sa fille Marie, en 1759, le dit aussi. Marie a alors environ seize ans : Françoise est donc morte après 1742 environ. En février 1734, elle a une fille, Louise, qui meurt en avril. Deux enfants plus âgés sont trouvés : Joseph, né le 9 novembre 1726, et Jeanne, née en mars 1729 et morte à cinq semaines. Le couple est déjà marié en février 1724. Leur mariage n’est pas trouvé à Saint-Samson entre 1717 et 1730.",
+   "note": "L’acte de mariage de son fils Hyacinthe, en 1751, dit qu’elle est déjà morte. Celui de sa fille Marie, en 1759, le dit aussi. Marie a alors environ seize ans : Françoise est donc morte après 1742 environ. En février 1734, elle a une fille, Louise, qui meurt en avril. Deux enfants plus âgés sont trouvés : Joseph, né le 9 novembre 1726, et Jeanne, née en mars 1729 et morte à cinq semaines. Le couple est déjà marié en février 1724. Leur mariage n’est pas dans les registres de Saint-Samson lus de 1716 à 1730. Celui de 1715 est perdu. Une Françoise Garaud naît en novembre 1697 au village de la Potinaye, fille de Jean Garaud et de Françoise Robin. C’est peut-être elle : aucun acte ne le prouve encore.",
    "sources": [
     {
      "nom": "Acte de mariage, Saint-Samson, 16 février 1751 (archives du Morbihan)",
@@ -5494,6 +5500,10 @@
     {
      "nom": "Actes de baptême et de sépulture de Jeanne, Saint-Samson, mars et avril 1729 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/607"
+    },
+    {
+     "nom": "Acte de baptême d’une Françoise Garaud, Saint-Samson, novembre 1697 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/415"
     }
    ],
    "preuve": "acte"
@@ -5504,7 +5514,7 @@
    "nom": "Michart",
    "deces": "après février 1763",
    "bref": "De la Vieille Ville, à Saint-Samson",
-   "note": "L’acte de mariage de sa fille Marie, en 1751, le nomme comme son père. En février 1763, il est à l’enterrement de son petit-fils Joseph, deux ans. L’acte dit « grand-père ». Sept enfants sont trouvés entre 1721 et 1733, en plus de Marie. L’aîné trouvé, Mathurin, naît le 2 septembre 1721. Vincent se marie à environ vingt-quatre ans. Son père est mort, il lui faut un décret de justice. Ses frères Louis et Mathurin sont présents.",
+   "note": "L’acte de mariage de sa fille Marie, en 1751, le nomme comme son père. En février 1763, il est à l’enterrement de son petit-fils Joseph, deux ans. L’acte dit « grand-père ». Sept enfants sont trouvés entre 1721 et 1733, en plus de Marie. L’aîné trouvé, Mathurin, naît le 2 septembre 1721. Vincent se marie à environ vingt-quatre ans. Son père est mort, il lui faut un décret de justice. Ses frères Louis et Mathurin sont présents. Il est encore enfant à la mort de son père, en 1702. Son baptême n’est pas trouvé dans les registres lus de 1691 à 1699. Ceux de 1698 et de 1700 sont perdus : il y est peut-être né, un peu plus tard que son âge au mariage ne le dit.",
    "sources": [
     {
      "nom": "Acte de mariage de Vincent Michart et Olive Herpe, Saint-Samson, 9 février 1719 (archives du Morbihan)",
@@ -5553,10 +5563,14 @@
     {
      "nom": "Acte de sépulture d’Yves, Saint-Samson, 29 novembre 1728 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/604"
+    },
+    {
+     "nom": "Acte de sépulture de Marc Michart, Saint-Samson, 29 juillet 1702 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/440"
     }
    ],
    "preuve": "acte",
-   "fratrie": "Mathurin, Louis",
+   "fratrie": "Mathurine (1691-1691), Louis (1693), Mathurine (1694-1694), Louise (1696-1697), Mathurin",
    "mariage": "9 février 1719 à Saint-Samson, Morbihan",
    "naissance": "vers 1695"
   },
@@ -5566,7 +5580,7 @@
    "nom": "Herpe",
    "deces": "après mars 1758",
    "bref": "De la Vieille Ville, à Saint-Samson",
-   "note": "L’acte de mariage de sa fille Marie, en 1751, la nomme comme sa mère. Elle est la marraine de son petit-fils Gilles, en 1754. En 1758, un autre baptême la dit épouse de Vincent Michart. Sept enfants sont trouvés entre 1721 et 1733, en plus de Marie. L’aîné trouvé, Mathurin, naît le 2 septembre 1721. Elle a environ vingt-huit ans à son mariage. Elle a déjà eu un fils, Vincent Busson. Il meurt en août 1718, à environ quatre ans, et elle est à son enterrement avec son père.",
+   "note": "L’acte de mariage de sa fille Marie, en 1751, la nomme comme sa mère. Elle est la marraine de son petit-fils Gilles, en 1754. En 1758, un autre baptême la dit épouse de Vincent Michart. Sept enfants sont trouvés entre 1721 et 1733, en plus de Marie. L’aîné trouvé, Mathurin, naît le 2 septembre 1721. Elle a environ vingt-huit ans à son mariage. C’est son second mariage. Le 9 novembre 1713, elle a épousé Pierre Busson, du village de Grégaulé. Il meurt le 20 août 1714, à environ vingt-trois ans. Leur fils Vincent naît le 15 novembre, trois mois après. Il meurt en août 1718, à trois ans. Elle est à son enterrement avec son père. Son propre baptême n’est pas dans les registres de 1691 et 1692. Une Olive, fille des mêmes parents, naît en juin 1695 : ce n’est sans doute pas elle, elle aurait dix-huit ans en 1713 et l’acte en dit vingt-deux.",
    "sources": [
     {
      "nom": "Acte de mariage de Vincent Michart et Olive Herpe, Saint-Samson, 9 février 1719 (archives du Morbihan)",
@@ -5623,10 +5637,26 @@
     {
      "nom": "Acte de sépulture de Vincent Busson, son fils, Saint-Samson, 6 août 1718 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/537"
+    },
+    {
+     "nom": "Acte de mariage d’Olive Herpe et Pierre Busson, Saint-Samson, 9 novembre 1713 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/506"
+    },
+    {
+     "nom": "Acte de sépulture de Pierre Busson, son premier mari, Saint-Samson, août 1714 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/514"
+    },
+    {
+     "nom": "Acte de baptême de Vincent Busson, son fils, Saint-Samson, 15 novembre 1714 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/515"
+    },
+    {
+     "nom": "Acte de baptême d’une autre Olive, Saint-Samson, 2 juin 1695 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/390"
     }
    ],
    "preuve": "acte",
-   "fratrie": "Catherine, Marie",
+   "fratrie": "François (1692-1696), Olive (1695), Marie (1697), Catherine",
    "mariage": "9 février 1719 à Saint-Samson, Morbihan",
    "naissance": "vers 1691"
   },
@@ -5638,7 +5668,7 @@
    "deces": "1er septembre 1721",
    "lieu_deces": "Saint-Samson, Morbihan",
    "bref": "De la Vieille Ville, à Saint-Samson",
-   "note": "Elle meurt à environ soixante ans. Ses fils Vincent, Mathurin et Louis Michart sont à son enterrement, avec son beau-frère Julien Michart. Le même jour, le 2 septembre, Vincent fait baptiser son fils Mathurin. Elle est au mariage de Vincent en 1719. L’acte la nomme comme sa mère.",
+   "note": "Elle meurt à environ soixante ans. Ses fils Vincent, Mathurin et Louis Michart sont à son enterrement, avec son beau-frère Julien Michart. Le même jour, le 2 septembre, Vincent fait baptiser son fils Mathurin. Elle est au mariage de Vincent en 1719. L’acte la nomme comme sa mère. Elle est veuve à environ quarante ans, en 1702. Trois de ses filles sont mortes bébés.",
    "sources": [
     {
      "nom": "Acte de sépulture, Saint-Samson, 2 septembre 1721 (archives du Morbihan)",
@@ -5647,6 +5677,34 @@
     {
      "nom": "Acte de mariage de Vincent Michart et Olive Herpe, Saint-Samson, 9 février 1719 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/540"
+    },
+    {
+     "nom": "Acte de sépulture de Marc Michart, Saint-Samson, 29 juillet 1702 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/440"
+    },
+    {
+     "nom": "Acte de baptême d’une première Mathurine, Saint-Samson, 19 janvier 1691 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/341"
+    },
+    {
+     "nom": "Acte de baptême de Louis, Saint-Samson, avril 1693 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/368"
+    },
+    {
+     "nom": "Acte de baptême de Mathurine, Saint-Samson, 23 décembre 1694 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/383"
+    },
+    {
+     "nom": "Acte de baptême de Louise, Saint-Samson, février 1696 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/396"
+    },
+    {
+     "nom": "Acte de sépulture de Louise, Saint-Samson, février 1697 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/410"
+    },
+    {
+     "nom": "Acte de sépulture de son père, Saint-Samson, juillet 1697 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/412"
     }
    ],
    "preuve": "acte"
@@ -5659,7 +5717,7 @@
    "deces": "17 février 1727",
    "lieu_deces": "Saint-Samson, Morbihan",
    "bref": "De Couesquelan, à Saint-Samson",
-   "note": "Il meurt à environ soixante-cinq ans. En février 1719, il est au mariage de sa fille Olive. L’acte le nomme comme son père. Sa femme Marie Hanri et ses filles Catherine et Marie sont à son enterrement. Son frère Jean meurt en janvier 1723, sa sœur Renée en octobre.",
+   "note": "Il meurt à environ soixante-cinq ans. En février 1719, il est au mariage de sa fille Olive. L’acte le nomme comme son père. Sa femme Marie Hanri et ses filles Catherine et Marie sont à son enterrement. Son frère Jean meurt en janvier 1723, sa sœur Renée en octobre. Un fils, François, meurt en octobre 1696 à environ quatre ans.",
    "fratrie": "Renée (vers 1648-1723), Jean (vers 1657-1723)",
    "sources": [
     {
@@ -5677,6 +5735,18 @@
     {
      "nom": "Acte de mariage de Vincent Michart et Olive Herpe, Saint-Samson, 9 février 1719 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/540"
+    },
+    {
+     "nom": "Acte de baptême d’un fils, Saint-Samson, décembre 1692 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/363"
+    },
+    {
+     "nom": "Acte de sépulture de François, leur fils, Saint-Samson, octobre 1696 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/404"
+    },
+    {
+     "nom": "Acte de baptême de Marie, leur fille, Saint-Samson, 15 septembre 1697 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/413"
     }
    ],
    "preuve": "acte"
@@ -5686,8 +5756,8 @@
    "prenoms": "Marie",
    "nom": "Hanri",
    "deces": "après juin 1727",
-   "bref": "Femme de Vincent Herpe",
-   "note": "En juin 1727, elle est la marraine d’une fille d’Olive Herpe. L’acte la dit « grand-mère » de l’enfant. Quatre mois plus tôt, elle est à l’enterrement de Vincent Herpe, son mari.",
+   "bref": "De Couesquelan, à Saint-Samson",
+   "note": "En juin 1727, elle est la marraine d’une fille d’Olive Herpe. L’acte la dit « grand-mère » de l’enfant. Quatre mois plus tôt, elle est à l’enterrement de Vincent Herpe, son mari. Quatre autres enfants sont trouvés : un fils en 1692, sans doute François, Olive en 1695, Marie en 1697, et Catherine.",
    "sources": [
     {
      "nom": "Acte de baptême de Marie Michart, Saint-Samson, 24 juin 1727 (archives du Morbihan)",
@@ -5696,9 +5766,22 @@
     {
      "nom": "Acte de sépulture de Vincent Herpe, Saint-Samson, 18 février 1727 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/594"
+    },
+    {
+     "nom": "Acte de baptême d’un fils, Saint-Samson, décembre 1692 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/363"
+    },
+    {
+     "nom": "Acte de sépulture de François, leur fils, Saint-Samson, octobre 1696 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/404"
+    },
+    {
+     "nom": "Acte de baptême de Marie, leur fille, Saint-Samson, 15 septembre 1697 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/413"
     }
    ],
-   "preuve": "acte"
+   "preuve": "acte",
+   "fratrie": "Michelle"
   },
   {
    "sosa": 1584,
@@ -5708,7 +5791,7 @@
    "deces": "5 février 1718",
    "lieu_deces": "Saint-Samson, Morbihan",
    "bref": "De la Brousse, à Saint-Samson",
-   "note": "Il meurt à environ soixante-quatorze ans. Ses fils Gilles, Pierre et Louis sont à son enterrement. Il vit à la Brousse, comme notre Gilles Glais. Un Pierre Glais de la Brousse est aussi le parrain d’un fils de Gilles, en 1726. C’est ce qui permet de les rattacher : aucun acte ne le dit mot pour mot.",
+   "note": "Il meurt à environ soixante-quatorze ans. Ses fils Gilles, Pierre et Louis sont à son enterrement. Sa femme est Michelle Le Rétif. Leur fils Gilles est baptisé en novembre 1694, à la Brousse. Notre Gilles Glais vit dans ce village, et un Pierre Glais de la Brousse est le parrain de son fils en 1726. C’est ce qui dit que c’est le même homme : aucun acte ne le dit mot pour mot.",
    "sources": [
     {
      "nom": "Acte de sépulture, Saint-Samson, 7 février 1718 (archives du Morbihan)",
@@ -5717,6 +5800,18 @@
     {
      "nom": "Acte de baptême de Joseph Glais, Saint-Samson, 9 novembre 1726 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/590"
+    },
+    {
+     "nom": "Acte de baptême de Gilles Glais, Saint-Samson, novembre 1694 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/382"
+    },
+    {
+     "nom": "Acte de mariage de Mathurine Glais, Saint-Samson, 1er mars 1696 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/396"
+    },
+    {
+     "nom": "Acte de sépulture de Michelle Le Rétif, Saint-Samson, 8 janvier 1699 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/418"
     }
    ],
    "preuve": "recoupe"
@@ -5725,9 +5820,9 @@
    "sosa": 1588,
    "prenoms": "Marc",
    "nom": "Michart",
-   "deces": "avant février 1719",
-   "bref": "Père de Vincent Michart",
-   "note": "L’acte de mariage de son fils Vincent, en 1719, le nomme et dit qu’il est mort. Son frère Julien Michart est à l’enterrement de Françoise Robert, sa femme, en 1721.",
+   "deces": "27 juillet 1702",
+   "bref": "De la Vieille Ville, à Saint-Samson",
+   "note": "Il meurt à environ trente-huit ans. Son frère Julien Michart est à son enterrement. En 1719, l’acte de mariage de son fils Vincent le nomme et dit qu’il est mort. Quatre autres enfants sont trouvés : une Mathurine en 1691, Louis en 1693, une seconde Mathurine en 1694 et Louise en 1696. Les trois filles meurent bébés.",
    "fratrie": "Julien",
    "sources": [
     {
@@ -5737,9 +5832,96 @@
     {
      "nom": "Acte de sépulture de Françoise Robert, Saint-Samson, 2 septembre 1721 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/557"
+    },
+    {
+     "nom": "Acte de sépulture de Marc Michart, Saint-Samson, 29 juillet 1702 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/440"
+    },
+    {
+     "nom": "Acte de baptême d’une première Mathurine, Saint-Samson, 19 janvier 1691 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/341"
+    },
+    {
+     "nom": "Acte de baptême de Louis, Saint-Samson, avril 1693 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/368"
+    },
+    {
+     "nom": "Acte de baptême de Mathurine, Saint-Samson, 23 décembre 1694 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/383"
+    },
+    {
+     "nom": "Acte de baptême de Louise, Saint-Samson, février 1696 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/396"
+    },
+    {
+     "nom": "Acte de sépulture de Louise, Saint-Samson, février 1697 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/410"
     }
    ],
-   "preuve": "acte"
+   "preuve": "acte",
+   "naissance": "vers 1664",
+   "lieu_deces": "Saint-Samson, Morbihan"
+  },
+  {
+   "sosa": 1585,
+   "prenoms": "Michelle",
+   "nom": "Le Rétif",
+   "naissance": "vers 1654",
+   "deces": "7 janvier 1699",
+   "lieu_deces": "Saint-Samson, Morbihan",
+   "bref": "De la Brousse, à Saint-Samson",
+   "note": "Elle meurt à environ quarante-cinq ans. Son mari Laurent Glais et ses enfants Mathurine et Louis sont à son enterrement. En 1696, l’acte de mariage de Mathurine la nomme comme sa mère. Le baptême de Gilles, en 1694, est déchiré : il reste le nom « Rétif ».",
+   "sources": [
+    {
+     "nom": "Acte de sépulture de Michelle Le Rétif, Saint-Samson, 8 janvier 1699 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/418"
+    },
+    {
+     "nom": "Acte de mariage de Mathurine Glais, Saint-Samson, 1er mars 1696 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/396"
+    },
+    {
+     "nom": "Acte de baptême de Gilles Glais, Saint-Samson, novembre 1694 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/382"
+    }
+   ],
+   "preuve": "recoupe"
+  },
+  {
+   "sosa": 3178,
+   "prenoms": "Pierre (?)",
+   "nom": "Robert",
+   "naissance": "vers 1627",
+   "deces": "4 juillet 1697",
+   "lieu_deces": "Saint-Samson, Morbihan",
+   "bref": "Père probable de Françoise Robert",
+   "note": "Il meurt à environ soixante-dix ans. La page est déchirée. De son prénom, il reste la fin, « re » : Pierre est une supposition. Sa veuve Louise Busson est à son enterrement, avec Julien et Marc Michart. Le mot qui les relie au mort commence par « ge », sans doute « gendres ». Marc est le mari de Françoise Robert, et la femme de Julien s’appelle aussi Robert.",
+   "sources": [
+    {
+     "nom": "Acte de sépulture, Saint-Samson, 5 juillet 1697 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/412"
+    },
+    {
+     "nom": "Acte de baptême d’une fille de Julien Michart, Saint-Samson, 8 novembre 1691 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/349"
+    }
+   ],
+   "preuve": "recoupe"
+  },
+  {
+   "sosa": 3179,
+   "prenoms": "Louise",
+   "nom": "Busson",
+   "deces": "après juillet 1697",
+   "bref": "Mère probable de Françoise Robert",
+   "note": "Elle est à l’enterrement de son mari, en juillet 1697. L’acte la dit veuve du mort. Rien ne dit qu’elle est sa première femme.",
+   "sources": [
+    {
+     "nom": "Acte de sépulture de son mari, Saint-Samson, 5 juillet 1697 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/412"
+    }
+   ],
+   "preuve": "recoupe"
   }
  ],
  "pistes": [
@@ -5772,6 +5954,11 @@
    "titre": "Les parents de Louis Rouillard",
    "sosa": 392,
    "texte": "Le mariage de Louis avec Hélène Ferteux les nommerait. Le couple a une fille à Bréhan en avril 1762 : le mariage est peut-être dans le registre 1731-1761. Il dirait aussi si les deux familles Rouillard de Quenvray sont cousines."
+  },
+  {
+   "titre": "Les parents de Françoise Garault",
+   "sosa": 793,
+   "texte": "Jean Garaud et Françoise Robin, de la Potinaye, ont une fille Françoise en novembre 1697. Il faut un acte qui relie cette famille à Gilles Glais : un parrain, une marraine ou un enterrement."
   }
  ],
  "parcours": [
@@ -6524,6 +6711,11 @@
      "sosa": 394,
      "titre": "Joseph Nicolazo présente sa petite-fille à la mairie, en 1794",
      "texte": "Il a 53 ans et vient de Couesquelan, à Saint-Samson. L’acte de Bréhan le nomme « grand père de l’enfant »."
+    },
+    {
+     "sosa": 795,
+     "titre": "Olive Herpe est veuve enceinte à environ vingt-trois ans, en 1714",
+     "texte": "Pierre Busson, son premier mari, meurt neuf mois après leur mariage. Leur fils Vincent naît trois mois plus tard. Elle épouse Vincent Michart en 1719."
     }
    ]
   },
@@ -6654,6 +6846,11 @@
      "sosa": 238,
      "titre": "« Fils de Nihil » : le maire ne connaît pas les parents d’Alexandre Minier, en 1807",
      "texte": "Nihil veut dire « rien » en latin. Alexandre meurt au Plessis, à Saint-Gonlay, à cinquante-huit ans. Sa seconde femme, Jeanne, déclare sa mort."
+    },
+    {
+     "sosa": 794,
+     "titre": "Quatre années de Saint-Samson sont perdues : 1698, 1700, 1715 et 1731",
+     "texte": "Une note des archives remplace trois de ces registres : « Lacune définitive ». Trois actes de la famille y sont peut-être : la naissance de Vincent Michart, celle de sa fille Marie et le mariage de Gilles Glais."
     }
    ]
   }
