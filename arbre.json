@@ -7642,6 +7642,13 @@
      "texte": "Sa fille a 33 ans et vit à Paris. Sa mère, blanchisseuse à la Sicaudais, donne son accord devant le notaire de Vue, le 16 décembre 1902.",
      "document": "Mariage de Mathurin Guéhenneux et Marie Modeste Leray, 14 février 1903",
      "lien": "actes/1903-mariage-guehenneux-leray-paris-15e.jpg"
+    },
+    {
+     "sosa": 9,
+     "titre": "Le maire qui marie Pierre Le Goff et Louise Sohier, en 1921, est né à la Corbinais comme la grand-mère de Louise",
+     "texte": "Joseph Gastard naît à la Corbinais en 1864. La grand-mère de Louise, Marie Louise Androuet, y naît en 1838. Il est maire de Brignac pendant plus de trente ans et le préfet demande pour lui la Légion d’honneur en 1937. La mère de Marie Louise s’appelle aussi Gastard, mais aucun document lu ne relie les deux familles.",
+     "document": "Légion d’honneur de Jean Joseph Gastard, maire de Brignac, 20 mai 1937",
+     "lien": "actes/1937-legion-honneur-jean-joseph-gastard-brignac.jpg"
     }
    ]
   },
@@ -9114,6 +9121,14 @@
    "dit": "En bas de la page de droite, n°8. Pierre meurt à cinq heures du matin, vingt-sept jours après sa femme. Son fils Pierre déclare sa mort et signe.",
    "fichier": "actes/1935-deces-pierre-marie-le-goff-brignac.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta90ef3e9cb385e737/daogrp/0/129"
+  },
+  {
+   "date": "20 mai 1937",
+   "titre": "Légion d’honneur de Jean Joseph Gastard, maire de Brignac",
+   "commune": "Brignac",
+   "dit": "Le préfet demande la Légion d’honneur pour le maire de Brignac. Il est maire depuis le 25 novembre 1906. C’est lui qui marie Pierre Le Goff et Louise Sohier en 1921. Source : Archives nationales, base Léonore, LH//1084/49.",
+   "fichier": "actes/1937-legion-honneur-jean-joseph-gastard-brignac.jpg",
+   "lien": "https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/155895"
   }
  ]
 }
