@@ -2,8 +2,10 @@
 
 L'arbre des ancêtres de Sébastien Le Goff, remonté aux archives départementales du Morbihan en décembre 2026.
 
-- `index.html` : la page, en ligne sur https://goffle.github.io/genealogie-le-goff/. L'arbre, la liste des personnes, la carte des communes, les soldats, les faits, les actes, les journaux et ce qui reste à trouver.
+- `index.html` : la page, en ligne sur https://goffle.github.io/genealogie-le-goff/. Le récit, qui s'ouvre en premier, l'arbre, la liste des personnes, la carte des communes, les soldats, les faits, les actes, les journaux et ce qui reste à trouver.
 - `arbre.json` : toutes les personnes. Chacune porte son numéro Sosa (1 pour Sébastien, le père d'une personne n est 2n, sa mère 2n+1), ses dates, les lieux, ses sources et la façon dont le lien a été établi.
+- `recit.json` : une seule histoire suivie, en chapitres, chacun avec une photo libre. Dans un texte, `[mots](cle)` relie un passage au fait qui porte cette `cle` : la page ouvre le fait, et le fait ramène au passage.
+- Chaque fait de `arbre.json` a une `cle`, une `image`, une `legende` et, quand il y en a, un `credit` et un `credit_url`. L'image est d'abord celle de l'acte, dans `actes/`. Sinon, c'est une photo ou un dessin de `recit/`. Les photos viennent de Wikimedia Commons, avec leur auteur et leur licence. Les dessins sont faits par une intelligence artificielle et la légende le dit.
 - `actes/` : les images des actes lus, coupées autour de l'acte. La liste est dans `arbre.json`.
 - `journaux/` : les articles de presse cités.
 
