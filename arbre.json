@@ -3679,11 +3679,15 @@
    "deces": "3 novembre 1821",
    "lieu_deces": "Saint-Méen-le-Grand, Ille-et-Vilaine",
    "metier": "laboureur",
-   "note": "Il naît au village de la Haye. Plus tard, il habite la Ménais, à Saint-Méen. En 1813, il déclare la mort de sa femme et dit ne pas savoir signer. Il a aussi un fils François, laboureur, qui déclare sa mort en 1821. L’acte de décès lui donne soixante-douze ans, il en a soixante et onze.",
+   "note": "Il naît au village de la Haye. Plus tard, il habite la Ménais, à Saint-Méen. Il signe à son mariage, en 1775. En 1813, il déclare la mort de sa femme et dit ne pas savoir signer. Il a aussi un fils François, laboureur, qui déclare sa mort en 1821. L’acte de décès lui donne soixante-douze ans, il en a soixante et onze.",
    "sources": [
     {
      "nom": "Acte de baptême, Saint-Méen-le-Grand, 11 mars 1750 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227882&idfic=269480&ref=227882&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de mariage, Saint-Méen-le-Grand, 14 novembre 1775 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227907&idfic=269505&ref=227907&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     },
     {
      "nom": "Acte de baptême de sa fille Jeanne, Saint-Méen-le-Grand, 28 décembre 1791 (archives d’Ille-et-Vilaine)",
@@ -3703,7 +3707,8 @@
     }
    ],
    "preuve": "recoupe",
-   "bref": "Laboureur à la Ménais, à Saint-Méen"
+   "bref": "Laboureur à la Ménais, à Saint-Méen",
+   "mariage": "14 novembre 1775 à Saint-Méen-le-Grand, Ille-et-Vilaine"
   },
   {
    "sosa": 227,
@@ -3713,8 +3718,12 @@
    "deces": "10 octobre 1813",
    "lieu_deces": "Saint-Méen-le-Grand, Ille-et-Vilaine",
    "metier": "cultivatrice",
-   "note": "Elle meurt à six heures du matin, chez elle, à soixante et un ans.",
+   "note": "Ses deux parents sont morts quand elle se marie. Elle est mineure : un juge autorise le mariage. Elle meurt à six heures du matin, chez elle, à soixante et un ans.",
    "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Méen-le-Grand, 14 novembre 1775 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227907&idfic=269505&ref=227907&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
     {
      "nom": "Acte de baptême de sa fille Jeanne, Saint-Méen-le-Grand, 28 décembre 1791 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227923&idfic=269521&ref=227923&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
@@ -3729,7 +3738,8 @@
     }
    ],
    "preuve": "recoupe",
-   "bref": "Cultivatrice à la Ménais, à Saint-Méen"
+   "bref": "Cultivatrice à la Ménais, à Saint-Méen",
+   "mariage": "14 novembre 1775 à Saint-Méen-le-Grand, Ille-et-Vilaine"
   },
   {
    "sosa": 232,
@@ -5026,6 +5036,10 @@
    "note": "Il habite le village de la Haye, à Saint-Méen. Il a deux fils en onze mois : Joseph Jean en avril 1749, puis François en mars 1750.",
    "sources": [
     {
+     "nom": "Acte de mariage de son fils François, Saint-Méen-le-Grand, 14 novembre 1775 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227907&idfic=269505&ref=227907&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
      "nom": "Acte de baptême de son fils François, Saint-Méen-le-Grand, 11 mars 1750 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227882&idfic=269480&ref=227882&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     },
@@ -5039,7 +5053,8 @@
     }
    ],
    "preuve": "recoupe",
-   "bref": "Père de François Brard"
+   "bref": "Père de François Brard",
+   "deces": "avant septembre 1775"
   },
   {
    "sosa": 453,
@@ -5048,6 +5063,10 @@
    "note": "Elle habite le village de la Haye, à Saint-Méen. Son nom est difficile à lire sur l’acte de décès de François. Les baptêmes de ses deux fils l’écrivent clairement.",
    "sources": [
     {
+     "nom": "Acte de mariage de son fils François, Saint-Méen-le-Grand, 14 novembre 1775 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227907&idfic=269505&ref=227907&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
      "nom": "Acte de baptême de son fils François, Saint-Méen-le-Grand, 11 mars 1750 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227882&idfic=269480&ref=227882&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     },
@@ -5061,7 +5080,8 @@
     }
    ],
    "preuve": "recoupe",
-   "bref": "Mère de François Brard"
+   "bref": "Mère de François Brard",
+   "deces": "avant septembre 1775"
   },
   {
    "sosa": 454,
@@ -5069,26 +5089,37 @@
    "nom": "Camus",
    "sources": [
     {
-     "nom": "Acte de décès, Saint-Méen-le-Grand, 10 octobre 1813 (archives d’Ille-et-Vilaine)",
-     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227514&idfic=269112&ref=227514&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
-    }
-   ],
-   "preuve": "recoupe",
-   "bref": "Père de Marie Christine Camus"
-  },
-  {
-   "sosa": 455,
-   "prenoms": "Jeanne",
-   "nom": "Grandière",
-   "note": "Son nom n’est lu que sur l’acte de décès de sa fille.",
-   "sources": [
+     "nom": "Acte de mariage de sa fille Marie Christine, Saint-Méen-le-Grand, 14 novembre 1775 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227907&idfic=269505&ref=227907&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
     {
      "nom": "Acte de décès, Saint-Méen-le-Grand, 10 octobre 1813 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227514&idfic=269112&ref=227514&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "recoupe",
-   "bref": "Mère de Marie Christine Camus"
+   "bref": "Père de Marie Christine Camus",
+   "deces": "avant septembre 1775",
+   "note": "Il est mort avant les fiançailles de sa fille, en septembre 1775."
+  },
+  {
+   "sosa": 455,
+   "prenoms": "Jeanne",
+   "nom": "Grandière",
+   "note": "Elle est morte avant les fiançailles de sa fille, en septembre 1775. L’acte de 1775 et l’acte de décès de sa fille, en 1813, écrivent tous deux Grandière.",
+   "sources": [
+    {
+     "nom": "Acte de mariage de sa fille Marie Christine, Saint-Méen-le-Grand, 14 novembre 1775 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227907&idfic=269505&ref=227907&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de décès, Saint-Méen-le-Grand, 10 octobre 1813 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227514&idfic=269112&ref=227514&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "recoupe",
+   "bref": "Mère de Marie Christine Camus",
+   "deces": "avant septembre 1775"
   },
   {
    "sosa": 466,
@@ -8261,6 +8292,13 @@
      "texte": "Elle est cultivatrice et a trente ans. Lui est laboureur, il en a vingt et un.",
      "document": "Mariage de Jean Bouillet et Jeanne Brard, 18 mai 1822",
      "lien": "actes/1822-mariage-bouillet-brard-saint-meen.jpg"
+    },
+    {
+     "sosa": 226,
+     "titre": "François Brard signe à son mariage, en 1775, puis dit ne pas savoir signer en 1813",
+     "texte": "Il a vingt-cinq ans et écrit « françois brar ». Trente-huit ans plus tard, il déclare la mort de sa femme et dit ne pas savoir signer.",
+     "document": "Mariage de François Brard et Marie Christine Camus, 14 novembre 1775",
+     "lien": "actes/1775-mariage-brard-camus-saint-meen.jpg"
     }
    ]
   },
@@ -8839,6 +8877,22 @@
    "dit": "Vue 4, page de gauche. François naît la veille à Iffendic. Il est baptisé à La Nouaye « par nécessité ». Le parrain est François Bedel, la marraine Ollive Denouard. Archives départementales d’Ille-et-Vilaine, 10 NUM 35203 135.",
    "fichier": "actes/1770-bapteme-francois-denouard-la-nouaye.jpg",
    "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=373470&idfic=465301&ref=373470&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
+   "date": "19 septembre 1775",
+   "titre": "Fiançailles de François Brard et Marie Christine Camus",
+   "commune": "Saint-Méen-le-Grand",
+   "dit": "Les parents des deux fiancés sont morts. Elle est mineure : un juge a autorisé son mariage le jour même. François signe « françois brar ». Archives départementales d’Ille-et-Vilaine, 10 NUM 35297 609.",
+   "fichier": "actes/1775-fiancailles-brard-camus-saint-meen.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227907&idfic=269505&ref=227907&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
+   "date": "14 novembre 1775",
+   "titre": "Mariage de François Brard et Marie Christine Camus",
+   "commune": "Saint-Méen-le-Grand",
+   "dit": "Deux morceaux de l’acte. En haut, le début. En bas, les signatures, avec « françois brar ». Les mariés sont orphelins de père et de mère. Archives départementales d’Ille-et-Vilaine, 10 NUM 35297 609.",
+   "fichier": "actes/1775-mariage-brard-camus-saint-meen.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227907&idfic=269505&ref=227907&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
   },
   {
    "date": "9 juin 1778",
