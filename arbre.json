@@ -3069,7 +3069,7 @@
    "preuve": "acte",
    "metier": "sabotier",
    "fratrie": "Joseph, sabotier ; Mathurine, morte à cinq ans ; Noël, né en 1783",
-   "note": "Le relevé de son mariage lui donne trente-trois ans et le dit de Malansac. Il se marie le même jour que son frère Joseph, qui épouse la sœur d’Yvonne. En 1796, il est sabotier au village de la Ville Derré, à Brignac. Il meurt à quarante-six ans. Son dernier fils, Jean François, naît onze semaines après sa mort. En 1796, l’acte de naissance de son fils Pierre dit que tous les présents sont sabotiers, sa belle-sœur Suzanne Le Bescon comprise.",
+   "note": "Le relevé de son mariage lui donne trente-trois ans et le dit de Malansac. Il se marie le même jour que son frère Joseph, qui épouse la sœur d’Yvonne. En 1796, il est sabotier au village de la Ville Derré, à Brignac. Il meurt à quarante-six ans. Son dernier fils, Jean François, naît onze semaines après sa mort. En 1796, l’acte de naissance de son neveu Pierre Joseph dit que tous les présents sont sabotiers, sa belle-sœur Suzanne Le Bescon comprise.",
    "bref": "Son dernier fils naît après sa mort",
    "naissance": "vers 1760",
    "lieu_naissance": "Malansac, Morbihan",
@@ -8769,97 +8769,183 @@
      "sosa": 8,
      "titre": "Pierre Le Goff s’évade d’Allemagne dix jours avant l’armistice, en 1918",
      "texte": "Il est fait prisonnier aux Éparges le 20 février 1915. Il s’évade le 1er novembre 1918, après plus de trois ans et huit mois de captivité. Sa fiche ne dit ni d’où, ni comment.",
-     "document": "Fiche militaire de Pierre Le Goff, classe 1914",
-     "lien": "actes/1914-fiche-militaire-pierre-le-goff.jpg",
      "cle": "pierre-le-goff-s-evade-d-allemagne-dix-jours-avant-l-armistice-en-1918",
      "image": "actes/1914-fiche-militaire-pierre-le-goff.jpg",
      "legende": "Fiche militaire de Pierre Le Goff, classe 1914",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta294416b09aaa8292/daoloc/0/1"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta294416b09aaa8292/daoloc/0/1",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Fiche militaire de Pierre Le Goff",
+       "date": "classe 1914",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta294416b09aaa8292/daoloc/0/1"
+      }
+     ]
     },
     {
      "sosa": 8,
      "titre": "Pierre Le Goff rentre de la guerre avec un bras plus court de 3 cm",
-     "texte": "Il a été touché au bras gauche en 1915. Son épaule reste raide. En 1923, l’armée fixe son invalidité à 20 %.",
-     "document": "Fiche militaire de Pierre Le Goff, classe 1914",
-     "lien": "actes/1914-fiche-militaire-pierre-le-goff.jpg",
+     "texte": "Sa fiche note une blessure de guerre au bras gauche. Son épaule reste raide. En 1923, l’armée fixe son invalidité à 20 %.",
      "cle": "pierre-le-goff-rentre-de-la-guerre-avec-un-bras-plus-court-de-3-cm",
      "image": "actes/1914-fiche-militaire-pierre-le-goff.jpg",
      "legende": "Fiche militaire de Pierre Le Goff, classe 1914",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta294416b09aaa8292/daoloc/0/1"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta294416b09aaa8292/daoloc/0/1",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Fiche militaire de Pierre Le Goff",
+       "date": "classe 1914",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta294416b09aaa8292/daoloc/0/1"
+      }
+     ]
     },
     {
      "sosa": 12,
      "titre": "Mathurin Rouillard passe quatre ans et demi aux armées, sans blessure notée",
-     "texte": "Il part le 9 août 1914 et quitte les armées le 3 mars 1919. Sa division passe par la Marne, l’Artois, l’Argonne et deux fois par Verdun.",
-     "document": "Fiche militaire de Mathurin Rouillard, classe 1905",
-     "lien": "actes/1905-fiche-militaire-mathurin-rouillard.jpg",
+     "texte": "Il part le 9 août 1914 et quitte les armées le 3 mars 1919. Sa fiche ne note aucune blessure.",
      "cle": "mathurin-rouillard-passe-quatre-ans-et-demi-aux-armees-sans-blessure-notee",
      "image": "actes/1905-fiche-militaire-mathurin-rouillard.jpg",
      "legende": "Fiche militaire de Mathurin Rouillard, classe 1905",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta04ce10718501b8bd/daogrp/0/1"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta04ce10718501b8bd/daogrp/0/1",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Fiche militaire de Mathurin Rouillard",
+       "date": "classe 1905",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta04ce10718501b8bd/daogrp/0/1"
+      }
+     ]
     },
     {
      "sosa": 14,
      "titre": "Mathurin Bouillet est jugé trop faible pour la guerre, quatre ans de suite",
      "texte": "Il est ajourné chaque année de 1915 à 1918, puis exempté en 1920.",
-     "document": "Fiche militaire de Mathurin Bouillet, classe 1916",
-     "lien": "actes/1916-fiche-militaire-mathurin-bouillet.jpg",
      "cle": "mathurin-bouillet-est-juge-trop-faible-pour-la-guerre-quatre-ans-de-suite",
      "image": "actes/1916-fiche-militaire-mathurin-bouillet.jpg",
      "legende": "Fiche militaire de Mathurin Bouillet, classe 1916",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf653cb70aa567f92/daoloc/0/1"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf653cb70aa567f92/daoloc/0/1",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Fiche militaire de Mathurin Bouillet",
+       "date": "classe 1916",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf653cb70aa567f92/daoloc/0/1"
+      }
+     ]
     },
     {
      "sosa": 10,
      "titre": "Joseph Groseil, cultivateur à Brignac, part pour le Levant à vingt ans, en 1921",
      "texte": "Il embarque à Marseille le 28 octobre 1921, pour la Syrie et le Liban. Il repart de Beyrouth le 12 décembre 1922 et rentre par la Tunisie.",
-     "document": "Fiche militaire de Joseph Groseil, classe 1921",
-     "lien": "actes/1921-fiche-militaire-joseph-groseil.jpg",
      "cle": "joseph-groseil-cultivateur-a-brignac-part-pour-le-levant-a-vingt-ans-en-1921",
      "image": "actes/1921-fiche-militaire-joseph-groseil.jpg",
      "legende": "Fiche militaire de Joseph Groseil, classe 1921",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta59de07597c032594/daoloc/0/1"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta59de07597c032594/daoloc/0/1",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Fiche militaire de Joseph Groseil",
+       "date": "classe 1921",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta59de07597c032594/daoloc/0/1"
+      }
+     ]
     },
     {
      "sosa": 14,
-     "titre": "Les quatre arrière-grands-pères de Sébastien mesurent entre 1 m 59 et 1 m 66",
-     "texte": "Leurs fiches militaires donnent 1 m 59 pour Mathurin Rouillard, 1 m 60 pour Pierre Le Goff, 1 m 61 pour Joseph Groseil et 1 m 66 pour Mathurin Bouillet, le plus grand.",
-     "document": "Fiche militaire de Mathurin Bouillet, classe 1916",
-     "lien": "actes/1916-fiche-militaire-mathurin-bouillet.jpg",
+     "titre": "Les quatre arrière-grands-pères de Sébastien mesurent environ 1 m 60",
+     "texte": "Leurs fiches militaires donnent 1 m 59 pour Mathurin Rouillard, 1 m 60 pour Pierre Le Goff et 1 m 61 pour Joseph Groseil. Celle de Mathurin Bouillet porte trois tailles : 1 m 67, corrigé en 1 m 65, puis 1 m 66.",
      "cle": "les-quatre-arriere-grands-peres-de-sebastien-mesurent-entre-1-m-59-et-1-m-66",
      "image": "actes/1916-fiche-militaire-mathurin-bouillet.jpg",
      "legende": "Fiche militaire de Mathurin Bouillet, classe 1916",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf653cb70aa567f92/daoloc/0/1"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf653cb70aa567f92/daoloc/0/1",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Fiche militaire de Mathurin Rouillard",
+       "date": "classe 1905",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta04ce10718501b8bd/daogrp/0/1"
+      },
+      {
+       "document": "Fiche militaire de Pierre Le Goff",
+       "date": "classe 1914",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta294416b09aaa8292/daoloc/0/1"
+      },
+      {
+       "document": "Fiche militaire de Joseph Groseil",
+       "date": "classe 1921",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta59de07597c032594/daoloc/0/1"
+      },
+      {
+       "document": "Fiche militaire de Mathurin Bouillet",
+       "date": "classe 1916",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf653cb70aa567f92/daoloc/0/1"
+      }
+     ]
     },
     {
      "sosa": 8,
      "titre": "Aux Éparges, il manque des outils et des sacs de terre le jour où Pierre Le Goff est pris",
      "texte": "Le journal du 67e régiment raconte le 20 février 1915. Les Allemands reviennent par un grand boyau. Les soldats n’ont pas de quoi le boucher, alors que 600 sacs avaient été demandés la veille.",
-     "document": "Journal du 67e régiment, 20 février 1915, 26 N 657 bis/18, images 13 et 14",
-     "lien": "https://www.memoiredeshommes.defense.gouv.fr/conflits-et-operations-2/premiere-guerre-mondiale/journaux-des-unites-engagees-dans-la-premiere-guerre-mondiale/faire-une-recherche",
      "cle": "aux-eparges-il-manque-des-outils-et-des-sacs-de-terre-le-jour-ou-pierre-le-goff-est-pris",
      "image": "recit/eparges.jpg",
      "legende": "Le terrain retourné par les obus aux Éparges, en septembre 1919",
      "credit": "Fernand Cuville, CC0, Wikimedia Commons",
-     "credit_url": "https://commons.wikimedia.org/wiki/File:France,_Les_Eparges,_Terrain_boulevers%C3%A9_par_les_Obus_-_A18016.jpg"
+     "credit_url": "https://commons.wikimedia.org/wiki/File:France,_Les_Eparges,_Terrain_boulevers%C3%A9_par_les_Obus_-_A18016.jpg",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Journal de marche du 67e régiment d’infanterie, image 14",
+       "date": "20 février 1915",
+       "archives": "Mémoire des hommes, 26 N 657 bis/18",
+       "lien": "https://www.memoiredeshommes.defense.gouv.fr/conflits-et-operations-2/premiere-guerre-mondiale/journaux-des-unites-engagees-dans-la-premiere-guerre-mondiale/faire-une-recherche"
+      },
+      {
+       "document": "Fiche militaire de Pierre Le Goff",
+       "date": "classe 1914",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta294416b09aaa8292/daoloc/0/1"
+      }
+     ]
     },
     {
      "sosa": 28,
      "titre": "Mathurin Bouillet, le père, est réformé pour un genou bloqué, en 1895",
      "texte": "Il a trente-deux ans. L’armée écrit « ankylose complète du genou gauche ». Son fils, né l’année suivante, ne fera pas la guerre non plus.",
-     "document": "Fiche militaire de Mathurin Bouillet, classe 1882",
-     "lien": "actes/1882-fiche-militaire-mathurin-bouillet.jpg",
      "cle": "mathurin-bouillet-le-pere-est-reforme-pour-un-genou-bloque-en-1895",
      "image": "actes/1882-fiche-militaire-mathurin-bouillet.jpg",
      "legende": "Fiche militaire de Mathurin Bouillet, classe 1882",
      "credit": "Archives départementales d’Ille-et-Vilaine",
-     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=THOPDESC_573034&idfic=836148&ref=573034&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=THOPDESC_573034&idfic=836148&ref=573034&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Fiche militaire de Mathurin Bouillet, le père",
+       "date": "classe 1882",
+       "archives": "Archives départementales d’Ille-et-Vilaine",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=THOPDESC_573034&idfic=836148&ref=573034&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Fiche militaire de Mathurin Bouillet",
+       "date": "classe 1916",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf653cb70aa567f92/daoloc/0/1"
+      }
+     ]
     }
    ]
   },
@@ -8870,277 +8956,654 @@
      "sosa": 65,
      "titre": "Françoise Groseil est orpheline à seize ans et mariée à dix-sept, en 1819",
      "texte": "Son père meurt quand elle a deux ans. Sa mère meurt en août 1818. Huit mois plus tard, elle épouse le sabotier Pierre Le Goff, avec l’accord de son tuteur.",
-     "document": "Mariage de Pierre Le Goff et Françoise Groseil, 19 avril 1819",
-     "lien": "actes/1819-mariage-le-goff-groseil-brignac.jpg",
      "cle": "francoise-groseil-est-orpheline-a-seize-ans-et-mariee-a-dix-sept-en-1819",
      "image": "actes/1819-mariage-le-goff-groseil-brignac.jpg",
      "legende": "Mariage de Pierre Le Goff et Françoise Groseil, 19 avril 1819",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/249"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/249",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de Pierre Le Goff et Françoise Groseil, Brignac",
+       "date": "19 avril 1819",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/249"
+      }
+     ]
     },
     {
      "sosa": 5,
      "titre": "Un Le Goff épouse une Groseil deux fois, en 1819 puis au vingtième siècle",
      "texte": "Pierre Le Goff épouse Françoise Groseil à Brignac en 1819. Leur descendant Pierre, le grand-père de Sébastien, épouse Lucienne Groseil, née à Brignac elle aussi. Aucun acte lu ne relie les deux familles Groseil.",
-     "document": "Mariage de Pierre Le Goff et Françoise Groseil, 19 avril 1819",
-     "lien": "actes/1819-mariage-le-goff-groseil-brignac.jpg",
      "cle": "un-le-goff-epouse-une-groseil-deux-fois-en-1819-puis-au-vingtieme-siecle",
      "image": "actes/1819-mariage-le-goff-groseil-brignac.jpg",
      "legende": "Mariage de Pierre Le Goff et Françoise Groseil, 19 avril 1819",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/249"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/249",
+     "confiance": "probable",
+     "sources": [
+      {
+       "document": "Mariage de Pierre Le Goff et Françoise Groseil, Brignac",
+       "date": "19 avril 1819",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/249"
+      },
+      {
+       "document": "Avis de décès de Lucienne Le Goff, née Groseil",
+       "date": "4 mars 2022",
+       "archives": "Ouest-France",
+       "lien": "https://avis-de-deces.ouest-france.fr/20220307/lucienne-legoff-2033041/"
+      },
+      {
+       "document": "Recensement de Brignac, la Corbinais",
+       "date": "1931",
+       "archives": "Archives départementales du Morbihan, 6 M 63/1931",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3541741/daogrp/0/4"
+      }
+     ]
     },
     {
      "sosa": 18,
      "titre": "Un sabotier nommé Pierre Marie Le Goff est témoin au mariage de Prosper Sohier, en 1894",
      "texte": "C’est sans doute l’arrière-arrière-grand-père de Sébastien, qui a le même nom et le même métier. Vingt-sept ans plus tard, son fils Pierre épouse Louise, la fille de Prosper.",
-     "document": "Mariage de Prosper Sohier et Françoise Sotinel, 4 juillet 1894",
-     "lien": "actes/1894-mariage-sohier-sotinel-brignac.jpg",
      "cle": "un-sabotier-nomme-pierre-marie-le-goff-est-temoin-au-mariage-de-prosper-sohier-en-1894",
      "image": "actes/1894-mariage-sohier-sotinel-brignac.jpg",
      "legende": "Mariage de Prosper Sohier et Françoise Sotinel, 4 juillet 1894",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544c35ae0453d/daogrp/0/105"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544c35ae0453d/daogrp/0/105",
+     "confiance": "probable",
+     "sources": [
+      {
+       "document": "Mariage de Prosper Sohier et Françoise Sotinel, Brignac",
+       "date": "4 juillet 1894",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544c35ae0453d/daogrp/0/105"
+      },
+      {
+       "document": "Mariage de Pierre Marie Le Goff et Jeanne Marie Françoise Lemarchand, Sérent",
+       "date": "18 juillet 1893",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta9eb8cef219c63275/daogrp/0/125"
+      },
+      {
+       "document": "Mariage de Pierre Le Goff et Louise Sohier, Brignac",
+       "date": "19 juillet 1921",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa615e3de735ca8df/daogrp/0/68"
+      }
+     ]
     },
     {
      "sosa": 33,
      "titre": "Françoise Hameon épouse un voisin, Pierre Le Goff, en 1858",
      "texte": "Elle est née à la Touche Margla, un village de Brignac. Pierre y habite avec ses parents. La mère de Pierre y est née aussi, en 1802.",
-     "document": "Mariage de Pierre Marie Le Goff et Françoise Marie Hameon, 22 novembre 1858",
-     "lien": "actes/1858-mariage-le-goff-hameon-brignac.jpg",
      "cle": "francoise-hameon-epouse-un-voisin-pierre-le-goff-en-1858",
      "image": "actes/1858-mariage-le-goff-hameon-brignac.jpg",
      "legende": "Mariage de Pierre Marie Le Goff et Françoise Marie Hameon, 22 novembre 1858",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/359"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/359",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de Pierre Marie Le Goff et Françoise Marie Hameon, Brignac",
+       "date": "22 novembre 1858",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/359"
+      },
+      {
+       "document": "Mariage de Pierre Le Goff et Françoise Groseil, Brignac",
+       "date": "19 avril 1819",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/249"
+      }
+     ]
     },
     {
      "sosa": 41,
      "titre": "Anne Marie Souasbaud est encore mineure quand elle se marie, en 1863",
-     "texte": "Elle a sans doute dix-huit ans : la fin de son année de naissance est cachée par la reliure du registre. Son mari, Louis Groseil, en a trente.",
-     "document": "Mariage de Louis Mathurin Groseil et Anne Marie Souasbaud, 25 mai 1863",
-     "lien": "actes/1863-mariage-groseil-souasbaud-brignac.jpg",
+     "texte": "L’acte lui donne dix-neuf ans. La fin de son année de naissance est cachée par la reliure du registre. Son mari, Louis Groseil, en a trente.",
      "cle": "anne-marie-souasbaud-est-encore-mineure-quand-elle-se-marie-en-1863",
      "image": "actes/1863-mariage-groseil-souasbaud-brignac.jpg",
      "legende": "Mariage de Louis Mathurin Groseil et Anne Marie Souasbaud, 25 mai 1863",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/417"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/417",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de Louis Mathurin Groseil et Anne Marie Souasbaud, Brignac",
+       "date": "25 mai 1863",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/417"
+      }
+     ]
     },
     {
      "sosa": 43,
      "titre": "Marie Anne Blain, domestique, se marie à trente-huit ans, en 1869",
      "texte": "Elle épouse Joseph Tempier, un veuf de quarante-deux ans. Leur fille Anne Marie naît cinq ans plus tard.",
-     "document": "Mariage de Joseph Marie Tempier et Marie Anne Blain, 25 juin 1869",
-     "lien": "actes/1869-mariage-tempier-blain-guilliers.jpg",
      "cle": "marie-anne-blain-domestique-se-marie-a-trente-huit-ans-en-1869",
      "image": "actes/1869-mariage-tempier-blain-guilliers.jpg",
      "legende": "Mariage de Joseph Marie Tempier et Marie Anne Blain, 25 juin 1869",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e6c88740/daogrp/0/32"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e6c88740/daogrp/0/32",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de Joseph Marie Tempier et Marie Anne Blain, Guilliers",
+       "date": "25 juin 1869",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e6c88740/daogrp/0/32"
+      },
+      {
+       "document": "Mariage de Louis Henri Groseil et Anne Marie Tempier, Brignac",
+       "date": "28 mai 1900",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544c35ae0453d/daogrp/0/131"
+      }
+     ]
     },
     {
      "sosa": 49,
      "titre": "Marie Anne Rouillard épouse un Rouillard, en 1854",
      "texte": "Le père de son mari, Yves, et le sien, Mathurin, sont nés dans le même village de Bréhan, Quenvray, à cinq jours d’écart : les 6 et 11 juillet 1795. Leurs pères, Jean et Joseph, ne sont pas frères. Un cousinage plus ancien reste possible.",
-     "document": "Mariage de Louis Marie Rouillard et Marie Anne Rouillard, 31 décembre 1854",
-     "lien": "actes/1854-mariage-rouillard-rouillard-credin.jpg",
      "cle": "marie-anne-rouillard-epouse-un-rouillard-en-1854",
      "image": "actes/1854-mariage-rouillard-rouillard-credin.jpg",
      "legende": "Mariage de Louis Marie Rouillard et Marie Anne Rouillard, 31 décembre 1854",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5b3095ab7ed08884/daogrp/0/330"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5b3095ab7ed08884/daogrp/0/330",
+     "confiance": "probable",
+     "sources": [
+      {
+       "document": "Mariage de Louis Marie Rouillard et Marie Anne Rouillard, Crédin",
+       "date": "31 décembre 1854",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5b3095ab7ed08884/daogrp/0/330"
+      },
+      {
+       "document": "Naissance d’Yves Rouillard, Bréhan",
+       "date": "7 juillet 1795",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5639a1125916d566/daogrp/0/144"
+      },
+      {
+       "document": "Naissance de Mathurin Rouillard, Bréhan",
+       "date": "11 juillet 1795",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5639a1125916d566/daogrp/0/145"
+      },
+      {
+       "document": "Mariage de Jean Rouillard et Yvonne Briand, Bréhan",
+       "date": "17 septembre 1781",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/50"
+      },
+      {
+       "document": "Mariage de Joseph Rouillard et Marie Nicolazo, Saint-Samson",
+       "date": "22 novembre 1791",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0124ecf29c13919/daogrp/0/618"
+      }
+     ]
     },
     {
      "sosa": 118,
      "titre": "François Denouard, veuf de cinquante et un ans, épouse Noëlle Minier, trente ans, en 1822",
      "texte": "Leur fille Rose naît trois ans plus tard, quand il a cinquante-quatre ans. Il assiste au mariage de Rose en 1846. Il meurt en 1849, à soixante-dix-neuf ans. Son acte de décès lui en donne quatre-vingt-deux.",
-     "document": "Mariage de François Denouard et Noëlle Minier, 8 août 1822",
-     "lien": "actes/1822-mariage-denouard-minier-iffendic.jpg",
      "cle": "francois-denouard-veuf-de-cinquante-et-un-ans-epouse-noelle-minier-trente-ans-en-1822",
      "image": "actes/1822-mariage-denouard-minier-iffendic.jpg",
      "legende": "Mariage de François Denouard et Noëlle Minier, 8 août 1822",
      "credit": "Archives départementales d’Ille-et-Vilaine",
-     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265517&idfic=307602&ref=265517&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265517&idfic=307602&ref=265517&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de François Denouard et Noëlle Minier, Iffendic",
+       "date": "8 août 1822",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35133 419",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265517&idfic=307602&ref=265517&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Naissance de Rose Perrine Denouard, Iffendic",
+       "date": "26 juin 1825",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35133 422",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265520&idfic=307605&ref=265520&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Baptême de François Denouard, La Nouaye",
+       "date": "23 octobre 1770",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35203 135",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=373470&idfic=465301&ref=373470&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Mariage de Joseph Guillaume Lenormand et Rose Perrine Denouard, Iffendic",
+       "date": "19 juillet 1846",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35133 267",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265365&idfic=307450&ref=265365&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Décès de François Denouard, Iffendic",
+       "date": "17 décembre 1849",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35133 206",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265304&idfic=307389&ref=265304&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      }
+     ]
     },
     {
      "sosa": 117,
      "titre": "Jeanne Perrine Odye se marie à vingt et un ans avec Jean Lenormand, trente-huit ans, en 1816",
      "texte": "Elle meurt en 1830, à trente-cinq ans. Leur fils Joseph Guillaume a dix ans.",
-     "document": "Mariage de Jean Lenormand et Jeanne Perrine Odye, 23 juin 1816",
-     "lien": "actes/1816-mariage-lenormand-odye-iffendic.jpg",
      "cle": "jeanne-perrine-odye-se-marie-a-vingt-et-un-ans-avec-jean-lenormand-trente-huit-ans-en-1816",
      "image": "actes/1816-mariage-lenormand-odye-iffendic.jpg",
      "legende": "Mariage de Jean Lenormand et Jeanne Perrine Odye, 23 juin 1816",
      "credit": "Archives départementales d’Ille-et-Vilaine",
-     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265362&idfic=307447&ref=265362&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265362&idfic=307447&ref=265362&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de Jean Lenormand et Jeanne Perrine Odye, Iffendic",
+       "date": "23 juin 1816",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35133 264",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265362&idfic=307447&ref=265362&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Décès de Jeanne Odye, Iffendic",
+       "date": "15 mars 1830",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35133 427",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265525&idfic=307610&ref=265525&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Naissance de Joseph Guillaume Lenormand, Iffendic",
+       "date": "1er mars 1820",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35133 417",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265515&idfic=307600&ref=265515&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      }
+     ]
     },
     {
      "sosa": 200,
      "titre": "Trois couples d’ancêtres se marient à Bréhan la même année, en 1781",
      "texte": "Jérôme Michard et Marie Raulo le 6 février, Joseph Chatel et Mathurine Le Texier le 21 février, Jean Rouillard et Yvonne Briand le 17 septembre. Les enfants des deux premiers couples se marient ensemble trente ans plus tard.",
-     "document": "Mariage de Jérôme Michard et Marie Raulo, 6 février 1781",
-     "lien": "actes/1781-mariage-michard-raulo-brehan.jpg",
      "cle": "trois-couples-d-ancetres-se-marient-a-brehan-la-meme-annee-en-1781",
      "image": "actes/1781-mariage-michard-raulo-brehan.jpg",
      "legende": "Mariage de Jérôme Michard et Marie Raulo, 6 février 1781",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/37"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/37",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de Jérôme Michard et Marie Raulo, Bréhan",
+       "date": "6 février 1781",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/37"
+      },
+      {
+       "document": "Mariage de Joseph Chatel et Mathurine Le Texier, Bréhan",
+       "date": "21 février 1781",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/39"
+      },
+      {
+       "document": "Mariage de Jean Rouillard et Yvonne Briand, Bréhan",
+       "date": "17 septembre 1781",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/50"
+      },
+      {
+       "document": "Mariage de François Marie Michard et Jeanne Louise Chatel, Bréhan",
+       "date": "19 février 1811",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtacf376ddb8eda90fc/daogrp/0/155"
+      }
+     ]
     },
     {
      "sosa": 199,
      "titre": "Il faut un décret de justice pour marier Anne Boschet, en 1784",
      "texte": "Elle a 22 ans, elle est mineure et son père est mort. La juridiction donne son accord le 16 février. Elle épouse Gilles Glais à Bréhan le même jour.",
-     "document": "Mariage de Gilles Glais et Anne Boschet, 16 février 1784",
-     "lien": "actes/1784-mariage-glais-boschet-brehan.jpg",
      "cle": "il-faut-un-decret-de-justice-pour-marier-anne-boschet-en-1784",
      "image": "actes/1784-mariage-glais-boschet-brehan.jpg",
      "legende": "Mariage de Gilles Glais et Anne Boschet, 16 février 1784",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/131"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/131",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de Gilles Glais et Anne Boschet, Bréhan",
+       "date": "16 février 1784",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/131"
+      }
+     ]
     },
     {
      "sosa": 396,
      "titre": "Hyacinthe Glais se marie à quinze ans, en 1751",
      "texte": "L’acte lui donne « environ seize ans », comme à sa femme Marie Michart. Il est né le 12 mars 1735 : il les aura un mois plus tard. C’est le 16 février. Leur fils Gilles se marie aussi un 16 février, trente-trois ans plus tard.",
-     "document": "Mariage de Hyacinthe Glais et Marie Michart, 16 février 1751",
-     "lien": "actes/1751-mariage-glais-michart-saint-samson.jpg",
      "cle": "hyacinthe-glais-se-marie-a-quinze-ans-en-1751",
      "image": "actes/1751-mariage-glais-michart-saint-samson.jpg",
      "legende": "Mariage de Hyacinthe Glais et Marie Michart, 16 février 1751",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0124ecf29c13919/daogrp/0/120"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0124ecf29c13919/daogrp/0/120",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de Hyacinthe Glais et Marie Michart, Saint-Samson",
+       "date": "16 février 1751",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0124ecf29c13919/daogrp/0/120"
+      },
+      {
+       "document": "Baptême de Hyacinthe Joseph Glais, Saint-Samson",
+       "date": "12 mars 1735",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/654"
+      },
+      {
+       "document": "Mariage de Gilles Glais et Anne Boschet, Bréhan",
+       "date": "16 février 1784",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/131"
+      }
+     ]
     },
     {
      "sosa": 8,
      "titre": "Pierre Le Goff vit chez sa belle-mère à la Corbinais, en 1931",
      "texte": "Le recensement de 1931 met Françoise Sotinel à la tête de la maison, à la Corbinais. Son gendre Pierre Le Goff et sa fille Louise habitent avec elle.",
-     "document": "Recensement de Brignac, 1931",
-     "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3541741",
      "cle": "pierre-le-goff-vit-chez-sa-belle-mere-a-la-corbinais-en-1931",
      "image": "recit/brignac.jpg",
      "legende": "La rue des Échoppes à Brignac, en 2016",
      "credit": "Pymouss, CC BY-SA 4.0, Wikimedia Commons",
-     "credit_url": "https://commons.wikimedia.org/wiki/File:Brignac_56_-_Rue_des_%C3%89choppes.jpg"
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Brignac_56_-_Rue_des_%C3%89choppes.jpg",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Recensement de Brignac, la Corbinais",
+       "date": "1931",
+       "archives": "Archives départementales du Morbihan, 6 M 63/1931",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3541741/daogrp/0/4"
+      }
+     ]
     },
     {
      "sosa": 48,
      "titre": "Louis Marie Rouillard se marie le 31 décembre, en 1854",
      "texte": "L’acte dit à une heure de l’après-midi, à Crédin. D’autres couples se marient plus tôt ou plus tard : sept heures du matin en 1858, six heures du soir en 1846.",
-     "document": "Mariage de Louis Marie Rouillard et Marie Anne Rouillard, 31 décembre 1854",
-     "lien": "actes/1854-mariage-rouillard-rouillard-credin.jpg",
      "cle": "louis-marie-rouillard-se-marie-le-31-decembre-en-1854",
      "image": "actes/1854-mariage-rouillard-rouillard-credin.jpg",
      "legende": "Mariage de Louis Marie Rouillard et Marie Anne Rouillard, 31 décembre 1854",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5b3095ab7ed08884/daogrp/0/330"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5b3095ab7ed08884/daogrp/0/330",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de Louis Marie Rouillard et Marie Anne Rouillard, Crédin",
+       "date": "31 décembre 1854",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5b3095ab7ed08884/daogrp/0/330"
+      },
+      {
+       "document": "Mariage de Pierre Marie Le Goff et Françoise Marie Hameon, Brignac",
+       "date": "22 novembre 1858",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/359"
+      },
+      {
+       "document": "Mariage de Joseph Guillaume Lenormand et Rose Perrine Denouard, Iffendic",
+       "date": "19 juillet 1846",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35133 267",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265365&idfic=307450&ref=265365&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      }
+     ]
     },
     {
      "sosa": 116,
      "titre": "Marie Hervault, la seconde femme de Jean Lenormand, épouse ensuite Pierre Odye",
      "texte": "En 1846, le recensement les montre à la Ville Jehan. Ils élèvent les enfants de Jean, mort neuf ans plus tôt, et leur fille Marie, six ans.",
-     "document": "Recensement de la Ville Jehan : Joseph Lenormand, 1846",
-     "lien": "actes/1846-recensement-ville-jehan-iffendic.jpg",
      "cle": "marie-hervault-la-seconde-femme-de-jean-lenormand-epouse-ensuite-pierre-odye",
      "image": "actes/1846-recensement-ville-jehan-iffendic.jpg",
      "legende": "Recensement de la Ville Jehan : Joseph Lenormand, 1846",
      "credit": "Archives départementales d’Ille-et-Vilaine",
-     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=543351&idfic=702861&ref=543351&appliCindoc=THOPDESC&resX=1500&resY=900&init=1&visionneuseHTML5=1"
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=543351&idfic=702861&ref=543351&appliCindoc=THOPDESC&resX=1500&resY=900&init=1&visionneuseHTML5=1",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Recensement de la Ville Jehan : Joseph Lenormand, Iffendic",
+       "date": "1846",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 11 NUM 35133 3",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=543351&idfic=702861&ref=543351&appliCindoc=THOPDESC&resX=1500&resY=900&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Décès de Jean Lenormand, Iffendic",
+       "date": "8 avril 1837",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35133 434",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265532&idfic=307617&ref=265532&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Décès de Jeanne Odye, Iffendic",
+       "date": "15 mars 1830",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35133 427",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265525&idfic=307610&ref=265525&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      }
+     ]
     },
     {
      "sosa": 58,
-     "titre": "Joseph Lenormand et Rose Denouard s’installent chez le père de la mariée",
+     "titre": "Joseph Lenormand et Rose Denouard s’installent au village de la mariée",
      "texte": "En 1846, Joseph vit à la Ville Jehan et Rose à la Ville Riou, avec son père François. Ils se marient en juillet. En 1851, le couple habite la Ville Riou.",
-     "document": "Recensement de la Ville Riou : François et Rose Denouard, 1846",
-     "lien": "actes/1846-recensement-ville-riou-iffendic.jpg",
      "cle": "joseph-lenormand-et-rose-denouard-s-installent-chez-le-pere-de-la-mariee",
      "image": "actes/1846-recensement-ville-riou-iffendic.jpg",
      "legende": "Recensement de la Ville Riou : François et Rose Denouard, 1846",
      "credit": "Archives départementales d’Ille-et-Vilaine",
-     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=543351&idfic=702861&ref=543351&appliCindoc=THOPDESC&resX=1500&resY=900&init=1&visionneuseHTML5=1"
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=543351&idfic=702861&ref=543351&appliCindoc=THOPDESC&resX=1500&resY=900&init=1&visionneuseHTML5=1",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Recensement de la Ville Jehan : Joseph Lenormand, Iffendic",
+       "date": "1846",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 11 NUM 35133 3",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=543351&idfic=702861&ref=543351&appliCindoc=THOPDESC&resX=1500&resY=900&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Recensement de la Ville Riou : François et Rose Denouard, Iffendic",
+       "date": "1846",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 11 NUM 35133 3",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=543351&idfic=702861&ref=543351&appliCindoc=THOPDESC&resX=1500&resY=900&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Mariage de Joseph Guillaume Lenormand et Rose Perrine Denouard, Iffendic",
+       "date": "19 juillet 1846",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35133 267",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265365&idfic=307450&ref=265365&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Recensement de la Ville Riou : Joseph Lenormand et Rose Denouard, Iffendic",
+       "date": "1851",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 11 NUM 35133 4",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=543352&idfic=702863&ref=543352&appliCindoc=THOPDESC&resX=1500&resY=900&init=1&visionneuseHTML5=1"
+      }
+     ]
     },
     {
      "sosa": 31,
      "titre": "Marie Modeste Leray se marie à Paris quatorze mois avant la naissance de sa fille",
      "texte": "Le 14 février 1903, elle épouse Mathurin Guéhenneux, garçon grainetier, né à Ploërmel. L’acte de naissance de sa fille, en avril 1904, ne parle pas de lui et dit que le père n’est pas nommé.",
-     "document": "Mariage de Mathurin Guéhenneux et Marie Modeste Leray, 14 février 1903",
-     "lien": "actes/1903-mariage-guehenneux-leray-paris-15e.jpg",
      "cle": "marie-modeste-leray-se-marie-a-paris-quatorze-mois-avant-la-naissance-de-sa-fille",
      "image": "actes/1903-mariage-guehenneux-leray-paris-15e.jpg",
      "legende": "Mariage de Mathurin Guéhenneux et Marie Modeste Leray, 14 février 1903",
      "credit": "Archives de Paris",
-     "credit_url": "https://archives.paris.fr/archives-numerisees/etat-civil-de-paris/etat-civil-a-partir-de-1860/consulter-les-actes-detat-civil"
+     "credit_url": "https://archives.paris.fr/archives-numerisees/etat-civil-de-paris/etat-civil-a-partir-de-1860/consulter-les-actes-detat-civil",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de Mathurin Guéhenneux et Marie Modeste Leray, Paris 15e",
+       "date": "14 février 1903",
+       "archives": "Archives de Paris, registre 15M 171",
+       "lien": "actes/1903-mariage-guehenneux-leray-paris-15e.jpg"
+      },
+      {
+       "document": "Naissance de Jeanne Leray, Paris 14e",
+       "date": "2 mai 1904",
+       "archives": "Archives de Paris, registre 14N 357",
+       "lien": "actes/1904-naissance-jeanne-leray-paris.jpg"
+      }
+     ]
     },
     {
      "sosa": 63,
      "titre": "Anne Bichon passe chez le notaire pour le mariage de sa fille",
      "texte": "Sa fille a 33 ans et vit à Paris. Sa mère, blanchisseuse à la Sicaudais, donne son accord devant le notaire de Vue, le 16 décembre 1902.",
-     "document": "Mariage de Mathurin Guéhenneux et Marie Modeste Leray, 14 février 1903",
-     "lien": "actes/1903-mariage-guehenneux-leray-paris-15e.jpg",
      "cle": "anne-bichon-passe-chez-le-notaire-pour-le-mariage-de-sa-fille",
      "image": "actes/1903-mariage-guehenneux-leray-paris-15e.jpg",
      "legende": "Mariage de Mathurin Guéhenneux et Marie Modeste Leray, 14 février 1903",
      "credit": "Archives de Paris",
-     "credit_url": "https://archives.paris.fr/archives-numerisees/etat-civil-de-paris/etat-civil-a-partir-de-1860/consulter-les-actes-detat-civil"
+     "credit_url": "https://archives.paris.fr/archives-numerisees/etat-civil-de-paris/etat-civil-a-partir-de-1860/consulter-les-actes-detat-civil",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de Mathurin Guéhenneux et Marie Modeste Leray, Paris 15e",
+       "date": "14 février 1903",
+       "archives": "Archives de Paris, registre 15M 171",
+       "lien": "actes/1903-mariage-guehenneux-leray-paris-15e.jpg"
+      }
+     ]
     },
     {
      "sosa": 9,
      "titre": "Le maire qui marie Pierre Le Goff et Louise Sohier, en 1921, est né à la Corbinais comme la grand-mère de Louise",
      "texte": "Joseph Gastard naît à la Corbinais en 1864. La grand-mère de Louise, Marie Louise Androuet, y naît en 1838. Il est maire de Brignac pendant plus de trente ans et le préfet demande pour lui la Légion d’honneur en 1937. La mère de Marie Louise s’appelle aussi Gastard, mais aucun document lu ne relie les deux familles.",
-     "document": "Légion d’honneur de Jean Joseph Gastard, maire de Brignac, 20 mai 1937",
-     "lien": "actes/1937-legion-honneur-jean-joseph-gastard-brignac.jpg",
      "cle": "le-maire-qui-marie-pierre-le-goff-et-louise-sohier-en-1921-est-ne-a-la-corbinais-comme-la-grand-mere-de-louise",
      "image": "actes/1937-legion-honneur-jean-joseph-gastard-brignac.jpg",
      "legende": "Légion d’honneur de Jean Joseph Gastard, maire de Brignac, 20 mai 1937",
      "credit": "Archives nationales, base Léonore",
-     "credit_url": "https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/155895"
+     "credit_url": "https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/155895",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Légion d’honneur de Jean Joseph Gastard, maire de Brignac",
+       "date": "20 mai 1937",
+       "archives": "Archives nationales, base Léonore, LH//1084/49",
+       "lien": "https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/155895"
+      },
+      {
+       "document": "Naissance de Marie Louise Androuet, Brignac",
+       "date": "18 avril 1838",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/165"
+      },
+      {
+       "document": "Mariage de Pierre Le Goff et Louise Sohier, Brignac",
+       "date": "19 juillet 1921",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa615e3de735ca8df/daogrp/0/68"
+      }
+     ]
     },
     {
      "sosa": 449,
      "titre": "Louise Pellouais marie deux fils en une semaine, en juillet 1790",
      "texte": "Mathurin se marie le 1er juillet à Saint-Méen-le-Grand, Jean le 8 juillet au Crouais. Mathurin est présent au mariage de son frère.",
-     "document": "Mariage de Mathurin Bouillet et Catherine Maladrie, 1er juillet 1790",
-     "lien": "actes/1790-mariage-bouillet-maladrie-saint-meen.jpg",
      "cle": "louise-pellouais-marie-deux-fils-en-une-semaine-en-juillet-1790",
      "image": "actes/1790-mariage-bouillet-maladrie-saint-meen.jpg",
      "legende": "Mariage de Mathurin Bouillet et Catherine Maladrie, 1er juillet 1790",
      "credit": "Archives départementales d’Ille-et-Vilaine",
-     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227922&idfic=269520&ref=227922&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227922&idfic=269520&ref=227922&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de Mathurin Bouillet et Catherine Maladrie, Saint-Méen-le-Grand",
+       "date": "1er juillet 1790",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35297 624",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227922&idfic=269520&ref=227922&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Mariage de Jean Bouillet et Marguerite Gérard, Le Crouais",
+       "date": "8 juillet 1790",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35091 41",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=362112&idfic=453943&ref=362112&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      }
+     ]
     },
     {
      "sosa": 128,
      "titre": "Deux frères Le Goff épousent deux sœurs Le Bescon le même jour, en 1793",
      "texte": "Le 8 mai 1793, à La Ferrière, Mathurin épouse Yvonne et Joseph épouse Marie. Les frères ont trente-trois et trente ans et viennent de Malansac. Les sœurs ont vingt-deux et vingt-quatre ans et viennent de Moncontour. D’après le relevé Généarmor : l’acte lui-même n’a pas encore été lu.",
-     "document": "Mariage de Mathurin Le Goff et Yvonne Le Bescon, La Ferrière, 8 mai 1793 (relevé Généarmor)",
-     "lien": "https://genearmor.cotesdarmor.fr/mariage/personne/225831",
      "cle": "deux-freres-le-goff-epousent-deux-soeurs-le-bescon-le-meme-jour-en-1793",
      "image": "recit/moncontour.jpg",
      "legende": "Les murs de Moncontour, dessinés par Albert Robida vers 1900",
      "credit": "Albert Robida, domaine public, Wikimedia Commons",
-     "credit_url": "https://commons.wikimedia.org/wiki/File:Moncontour_vers_1900.jpg"
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Moncontour_vers_1900.jpg",
+     "confiance": "a_verifier",
+     "sources": [
+      {
+       "document": "Mariage de Mathurin Le Goff et Yvonne Le Bescon, La Ferrière (relevé Généarmor)",
+       "date": "8 mai 1793",
+       "archives": "Généarmor",
+       "lien": "https://genearmor.cotesdarmor.fr/mariage/personne/225831"
+      },
+      {
+       "document": "Mariage de Joseph Le Goff et Marie Le Bescon, La Ferrière (relevé Généarmor)",
+       "date": "8 mai 1793",
+       "archives": "Généarmor",
+       "lien": "https://genearmor.cotesdarmor.fr/mariage/personne/225830"
+      }
+     ]
     },
     {
      "sosa": 219,
      "titre": "Deux couples d’ancêtres se marient à Plumieux le même jour, en 1777",
      "texte": "Le 10 février 1777, Joseph Thomas épouse Olive Quinio, et Joseph Le Borgne épouse Périne Amiault. Trente-six ans plus tard, le 23 février 1813, Pierre Thomas, le fils des uns, épouse Mathurine Le Borgne, la fille des autres. D’après le relevé Généarmor : l’acte lui-même n’a pas encore été lu.",
-     "document": "Mariage de Pierre Thomas et Mathurine Le Borgne, Plumieux, 23 février 1813 (relevé Généarmor)",
-     "lien": "https://genearmor.cotesdarmor.fr/mariage/personne/779925",
      "cle": "deux-couples-d-ancetres-se-marient-a-plumieux-le-meme-jour-en-1777",
      "image": "recit/plumieux.jpg",
      "legende": "La place de Plumieux, au début du vingtième siècle",
      "credit": "Gillard, domaine public, Wikimedia Commons",
-     "credit_url": "https://commons.wikimedia.org/wiki/File:Plumieux_Place_centrale_d%C3%A9but_XXe.jpg"
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Plumieux_Place_centrale_d%C3%A9but_XXe.jpg",
+     "confiance": "a_verifier",
+     "sources": [
+      {
+       "document": "Mariage de Joseph Thomas et Olive Quinio, Plumieux (relevé Généarmor)",
+       "date": "10 février 1777",
+       "archives": "Généarmor",
+       "lien": "https://genearmor.cotesdarmor.fr/mariage/personne/778924"
+      },
+      {
+       "document": "Mariage de Joseph Le Borgne et Périne Amiault, Plumieux (relevé Généarmor)",
+       "date": "10 février 1777",
+       "archives": "Généarmor",
+       "lien": "https://genearmor.cotesdarmor.fr/mariage/personne/778917"
+      },
+      {
+       "document": "Mariage de Pierre Thomas et Mathurine Le Borgne, Plumieux (relevé Généarmor)",
+       "date": "23 février 1813",
+       "archives": "Généarmor",
+       "lien": "https://genearmor.cotesdarmor.fr/mariage/personne/779925"
+      }
+     ]
     },
     {
      "sosa": 28,
      "titre": "Mathurin Bouillet et Marie Louise Lenormand se marient à Loscouët-sur-Meu, en 1885",
      "texte": "Le 17 mai 1885, ils ont vingt-deux ans tous les deux. Il est de Plumaugat, elle est d’Iffendic. Leur fils Joseph naît moins d’un an plus tard, le 7 mai 1886. D’après le relevé Généarmor : l’acte lui-même n’a pas encore été lu.",
-     "document": "Mariage de Mathurin Bouillet et Marie Louise Lenormand, Loscouët-sur-Meu, 17 mai 1885 (relevé Généarmor)",
-     "lien": "https://genearmor.cotesdarmor.fr/mariage/personne/369170",
      "cle": "mathurin-bouillet-et-marie-louise-lenormand-se-marient-a-loscouet-sur-meu-en-1885",
      "image": "recit/loscouet.jpg",
      "legende": "L’école de Loscouët-sur-Meu, vers 1902. Ce n’est pas la famille.",
      "credit": "auteur inconnu, domaine public, Wikimedia Commons",
-     "credit_url": "https://commons.wikimedia.org/wiki/File:Loscou%C3%ABt-sur-Meu_%C3%A9cole_vers_1902.jpg"
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Loscou%C3%ABt-sur-Meu_%C3%A9cole_vers_1902.jpg",
+     "confiance": "a_verifier",
+     "sources": [
+      {
+       "document": "Mariage de Mathurin Bouillet et Marie Louise Lenormand, Loscouët-sur-Meu (relevé Généarmor)",
+       "date": "17 mai 1885",
+       "archives": "Généarmor",
+       "lien": "https://genearmor.cotesdarmor.fr/mariage/personne/369170"
+      },
+      {
+       "document": "Naissance de Joseph Marie François Bouillet, Loscouët-sur-Meu (relevé Généarmor)",
+       "date": "7 mai 1886",
+       "archives": "Généarmor",
+       "lien": "https://genearmor.cotesdarmor.fr/naissance/personne/2413497"
+      }
+     ]
     }
    ]
   },
@@ -9151,167 +9614,397 @@
      "sosa": 128,
      "titre": "Le dernier fils de Mathurin Le Goff naît onze semaines après la mort de son père, en 1806",
      "texte": "Mathurin meurt à Illifaut le 12 mars 1806. Sa veuve, Yvonne Le Bescon, a environ trente-quatre ans. L’enfant s’appelle Jean François.",
-     "document": "Naissance de Jean François Le Goff, 30 mai 1806",
-     "lien": "actes/1806-naissance-jean-francois-le-goff-brignac.jpg",
      "cle": "le-dernier-fils-de-mathurin-le-goff-nait-onze-semaines-apres-la-mort-de-son-pere-en-1806",
      "image": "actes/1806-naissance-jean-francois-le-goff-brignac.jpg",
      "legende": "Naissance de Jean François Le Goff, 30 mai 1806",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/66"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/66",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Naissance de Jean François Le Goff, Brignac",
+       "date": "30 mai 1806",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/66"
+      },
+      {
+       "document": "Mariage de Pierre Le Goff et Françoise Groseil, Brignac",
+       "date": "19 avril 1819",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/249"
+      }
+     ]
     },
     {
      "sosa": 15,
      "titre": "Jeanne Leray naît à Paris en 1904, sa mère la reconnaît neuf ans plus tard",
      "texte": "Sa mère est domestique. L’acte de naissance dit que le père n’est pas nommé. Elle reconnaît sa fille le 9 décembre 1913, à la mairie du 12e arrondissement.",
-     "document": "Reconnaissance de Jeanne Leray par sa mère, 9 décembre 1913",
-     "lien": "actes/1913-reconnaissance-jeanne-leray-paris-12e.jpg",
      "cle": "jeanne-leray-nait-a-paris-en-1904-sa-mere-la-reconnait-neuf-ans-plus-tard",
      "image": "actes/1913-reconnaissance-jeanne-leray-paris-12e.jpg",
      "legende": "Reconnaissance de Jeanne Leray par sa mère, 9 décembre 1913",
      "credit": "Archives de Paris",
-     "credit_url": "https://archives.paris.fr/archives-numerisees/etat-civil-de-paris/etat-civil-a-partir-de-1860/consulter-les-actes-detat-civil"
+     "credit_url": "https://archives.paris.fr/archives-numerisees/etat-civil-de-paris/etat-civil-a-partir-de-1860/consulter-les-actes-detat-civil",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Naissance de Jeanne Leray, Paris 14e",
+       "date": "2 mai 1904",
+       "archives": "Archives de Paris, registre 14N 357",
+       "lien": "actes/1904-naissance-jeanne-leray-paris.jpg"
+      },
+      {
+       "document": "Reconnaissance de Jeanne Leray par sa mère, Paris 12e",
+       "date": "9 décembre 1913",
+       "archives": "Archives de Paris, registre 12N 263",
+       "lien": "actes/1913-reconnaissance-jeanne-leray-paris-12e.jpg"
+      }
+     ]
     },
     {
      "sosa": 43,
      "titre": "Marie Anne Blain a sa fille Anne Marie à quarante-trois ans, en 1874",
      "texte": "Marie Anne est née le 22 juillet 1830. Anne Marie naît à Guilliers le 6 juillet 1874.",
-     "document": "Mariage de Joseph Marie Tempier et Marie Anne Blain, 25 juin 1869",
-     "lien": "actes/1869-mariage-tempier-blain-guilliers.jpg",
      "cle": "marie-anne-blain-a-sa-fille-anne-marie-a-quarante-trois-ans-en-1874",
      "image": "actes/1869-mariage-tempier-blain-guilliers.jpg",
      "legende": "Mariage de Joseph Marie Tempier et Marie Anne Blain, 25 juin 1869",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e6c88740/daogrp/0/32"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e6c88740/daogrp/0/32",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de Joseph Marie Tempier et Marie Anne Blain, Guilliers",
+       "date": "25 juin 1869",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e6c88740/daogrp/0/32"
+      },
+      {
+       "document": "Mariage de Louis Henri Groseil et Anne Marie Tempier, Brignac",
+       "date": "28 mai 1900",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544c35ae0453d/daogrp/0/131"
+      }
+     ]
     },
     {
      "sosa": 66,
      "titre": "Au moins huit ancêtres sont nés sous le calendrier de la Révolution",
      "texte": "Marie Jeanne Briand naît le 21 prairial an II, Yves Rouillard le 18 messidor an III, Françoise Groseil le 29 pluviôse an X et Joseph Hameon le 13 floréal an XIII. Pour nous, c’est juin 1794, juillet 1795, février 1802 et mai 1805.",
-     "document": "Naissance d’Yves Rouillard, 7 juillet 1795",
-     "lien": "actes/1795-naissance-yves-rouillard-brehan.jpg",
      "cle": "au-moins-huit-ancetres-sont-nes-sous-le-calendrier-de-la-revolution",
      "image": "actes/1795-naissance-yves-rouillard-brehan.jpg",
      "legende": "Naissance d’Yves Rouillard, 7 juillet 1795",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5639a1125916d566/daogrp/0/144"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5639a1125916d566/daogrp/0/144",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de François Le Guernic et Marie Jeanne Françoise Briand, Bréhan",
+       "date": "17 janvier 1816",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad87af7e5761b86cb/daogrp/0/3"
+      },
+      {
+       "document": "Naissance d’Yves Rouillard, Bréhan",
+       "date": "7 juillet 1795",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5639a1125916d566/daogrp/0/144"
+      },
+      {
+       "document": "Mariage de Pierre Le Goff et Françoise Groseil, Brignac",
+       "date": "19 avril 1819",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/249"
+      },
+      {
+       "document": "Mariage de Joseph Marie Hameon et Mathurine Coudrais, Brignac",
+       "date": "23 mai 1828",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/60"
+      },
+      {
+       "document": "Naissance de Mathurin Rouillard, Bréhan",
+       "date": "11 juillet 1795",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5639a1125916d566/daogrp/0/145"
+      },
+      {
+       "document": "Naissance d’Yvonne Glais, Bréhan",
+       "date": "7 avril 1796",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5639a1125916d566/daogrp/0/196"
+      },
+      {
+       "document": "Naissance de Pierre Le Goff, Brignac",
+       "date": "juillet 1796",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/19"
+      },
+      {
+       "document": "Naissance de Jean Bouillet, Le Crouais",
+       "date": "23 février 1801",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35091 272",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=362343&idfic=454174&ref=362343&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      }
+     ]
     },
     {
      "sosa": 394,
-     "titre": "Joseph Nicolazo présente sa petite-fille à la mairie, en 1794",
-     "texte": "Il a 53 ans et vient de Couesquelan, à Saint-Samson. L’acte de Bréhan le nomme « grand père de l’enfant ».",
-     "document": "Naissance de Guillemette Mathurine Rouillard, 25 février 1794",
-     "lien": "actes/1794-naissance-guillemette-rouillard-brehan.jpg",
+     "titre": "Joseph Nicolazo accompagne sa petite-fille à la mairie, en 1794",
+     "texte": "Le père présente l’enfant et le grand-père l’assiste. Il a 53 ans et vient de Couesquelan, à Saint-Samson. L’acte de Bréhan le nomme « grand père de l’enfant ».",
      "cle": "joseph-nicolazo-presente-sa-petite-fille-a-la-mairie-en-1794",
      "image": "actes/1794-naissance-guillemette-rouillard-brehan.jpg",
      "legende": "Naissance de Guillemette Mathurine Rouillard, 25 février 1794",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5639a1125916d566/daogrp/0/22"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5639a1125916d566/daogrp/0/22",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Naissance de Guillemette Mathurine Rouillard, Bréhan",
+       "date": "25 février 1794",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5639a1125916d566/daogrp/0/22"
+      }
+     ]
     },
     {
      "sosa": 795,
      "titre": "Olive Herpe est veuve enceinte à environ vingt-trois ans, en 1714",
      "texte": "Pierre Busson, son premier mari, meurt neuf mois après leur mariage. Leur fils Vincent naît trois mois plus tard. Elle épouse Vincent Michart en 1719.",
-     "document": "Baptême de Vincent Busson, fils d’Olive Herpe, 15 novembre 1714",
-     "lien": "actes/1714-bapteme-vincent-busson-saint-samson.jpg",
      "cle": "olive-herpe-est-veuve-enceinte-a-environ-vingt-trois-ans-en-1714",
      "image": "actes/1714-bapteme-vincent-busson-saint-samson.jpg",
      "legende": "Baptême de Vincent Busson, fils d’Olive Herpe, 15 novembre 1714",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/515"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/515",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Premier mariage d’Olive Herpe, avec Pierre Busson, Saint-Samson",
+       "date": "9 novembre 1713",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/506"
+      },
+      {
+       "document": "Sépulture de Pierre Busson, premier mari d’Olive Herpe, Saint-Samson",
+       "date": "21 août 1714",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/514"
+      },
+      {
+       "document": "Baptême de Vincent Busson, fils d’Olive Herpe, Saint-Samson",
+       "date": "15 novembre 1714",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/515"
+      },
+      {
+       "document": "Mariage de Vincent Michart et Olive Herpe, Saint-Samson",
+       "date": "9 février 1719",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/540"
+      }
+     ]
     },
     {
      "sosa": 11,
      "titre": "Trois générations de Groseil vivent à la Ville-ès-Moreux, en 1931",
      "texte": "Le recensement y montre Louis Groseil et sa femme Marie Tempier, puis leur fils Joseph et sa femme Léontine Hue, avec leur petite fille.",
-     "document": "Recensement de Brignac, 1931",
-     "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3541741",
      "cle": "trois-generations-de-groseil-vivent-a-la-ville-es-moreux-en-1931",
      "image": "recit/brignac-eglise.jpg",
      "legende": "Le porche de l’église de Brignac, en 2016",
      "credit": "Pymouss, CC BY-SA 4.0, Wikimedia Commons",
-     "credit_url": "https://commons.wikimedia.org/wiki/File:Brignac_56_-_%C3%89glise_2.jpg"
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Brignac_56_-_%C3%89glise_2.jpg",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Recensement de Brignac, la Ville-ès-Moreux",
+       "date": "1931",
+       "archives": "Archives départementales du Morbihan, 6 M 63/1931",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3541741/daogrp/0/7"
+      }
+     ]
     },
     {
      "sosa": 39,
      "titre": "La même famille vit à la Corbinais, à Brignac, de 1808 à 1931",
      "texte": "Marie Françoise Gastard y naît en 1808. Son père Guillaume y meurt en 1858. Sa fille Marie Louise Androuet y naît en 1838 et y meurt en 1910. Prosper Sohier, le gendre de Marie Louise, y meurt en 1928. En 1931, Pierre Le Goff y vit avec sa belle-mère.",
-     "document": "Naissance de Marie Françoise Gastard, 2 mai 1808",
-     "lien": "actes/1808-naissance-marie-francoise-gastard-brignac.jpg",
      "cle": "la-meme-famille-vit-a-la-corbinais-a-brignac-de-1808-a-1931",
      "image": "actes/1808-naissance-marie-francoise-gastard-brignac.jpg",
      "legende": "Naissance de Marie Françoise Gastard, 2 mai 1808",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/167"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/167",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Naissance de Marie Françoise Gastard, Brignac",
+       "date": "2 mai 1808",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/167"
+      },
+      {
+       "document": "Décès de Guillaume Gastard, Brignac",
+       "date": "8 août 1858",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/358"
+      },
+      {
+       "document": "Naissance de Marie Louise Androuet, Brignac",
+       "date": "18 avril 1838",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/165"
+      },
+      {
+       "document": "Décès de Marie Louise Androuet, Brignac",
+       "date": "23 avril 1910",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/106"
+      },
+      {
+       "document": "Décès de Prosper Marie Sohier, Brignac",
+       "date": "27 mai 1928",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta90ef3e9cb385e737/daogrp/0/91"
+      },
+      {
+       "document": "Recensement de Brignac, la Corbinais",
+       "date": "1931",
+       "archives": "Archives départementales du Morbihan, 6 M 63/1931",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3541741/daogrp/0/4"
+      }
+     ]
     },
     {
      "sosa": 15,
      "titre": "Jeanne Leray naît chez la sage-femme, 11 rue Focillon, à Paris, en 1904",
      "texte": "C’est la sage-femme, Elisabeth Evrard, cinquante-huit ans, qui déclare la naissance. Les deux témoins sont une artiste, Louise Cuvinot, et une ménagère, Marie Ragel.",
-     "document": "Naissance de Jeanne Leray, 2 mai 1904",
-     "lien": "actes/1904-naissance-jeanne-leray-paris.jpg",
      "cle": "jeanne-leray-nait-chez-la-sage-femme-11-rue-focillon-a-paris-en-1904",
      "image": "actes/1904-naissance-jeanne-leray-paris.jpg",
      "legende": "Naissance de Jeanne Leray, 2 mai 1904",
      "credit": "Archives de Paris",
-     "credit_url": "https://archives.paris.fr/archives-numerisees/etat-civil-de-paris/etat-civil-a-partir-de-1860/consulter-les-actes-detat-civil"
+     "credit_url": "https://archives.paris.fr/archives-numerisees/etat-civil-de-paris/etat-civil-a-partir-de-1860/consulter-les-actes-detat-civil",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Naissance de Jeanne Leray, Paris 14e",
+       "date": "2 mai 1904",
+       "archives": "Archives de Paris, registre 14N 357",
+       "lien": "actes/1904-naissance-jeanne-leray-paris.jpg"
+      }
+     ]
     },
     {
      "sosa": 100,
      "titre": "François Marie Michard a pour parrain son cousin notaire, qui avait environ dix ans",
      "texte": "François Marie Anne Guillemot est notaire à Bréhan. En 1811, à trente-neuf ans, il est témoin au mariage de son filleul, qui en a vingt-huit.",
-     "document": "Mariage de François Marie Michard et Jeanne Louise Chatel, 19 février 1811",
-     "lien": "actes/1811-mariage-michard-chatel-brehan.jpg",
      "cle": "francois-marie-michard-a-pour-parrain-son-cousin-notaire-qui-avait-environ-dix-ans",
      "image": "actes/1811-mariage-michard-chatel-brehan.jpg",
      "legende": "Mariage de François Marie Michard et Jeanne Louise Chatel, 19 février 1811",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtacf376ddb8eda90fc/daogrp/0/155"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtacf376ddb8eda90fc/daogrp/0/155",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de François Marie Michard et Jeanne Louise Chatel, Bréhan",
+       "date": "19 février 1811",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtacf376ddb8eda90fc/daogrp/0/155"
+      }
+     ]
     },
     {
      "sosa": 29,
      "titre": "Marie Louise Lenormand a pour parrain un oncle né d’un second mariage",
      "texte": "Jean Lenormand a vingt-huit ans en 1863. Il est né après la mort de Jeanne Odye, la première femme de son père. En 1861, le recensement le dit fils de Marie Hervault, la seconde femme : c’est un demi-frère de Joseph.",
-     "document": "Naissance de Marie Louise Lenormand, 17 janvier 1863",
-     "lien": "actes/1863-naissance-marie-louise-lenormand-iffendic.jpg",
      "cle": "marie-louise-lenormand-a-pour-parrain-un-oncle-ne-d-un-second-mariage",
      "image": "actes/1863-naissance-marie-louise-lenormand-iffendic.jpg",
      "legende": "Naissance de Marie Louise Lenormand, 17 janvier 1863",
      "credit": "Archives départementales d’Ille-et-Vilaine",
-     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265456&idfic=307541&ref=265456&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265456&idfic=307541&ref=265456&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+     "confiance": "probable",
+     "sources": [
+      {
+       "document": "Naissance de Marie Louise Lenormand, Iffendic",
+       "date": "17 janvier 1863",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35133 358",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265456&idfic=307541&ref=265456&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Décès de Jeanne Odye, Iffendic",
+       "date": "15 mars 1830",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35133 427",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265525&idfic=307610&ref=265525&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Recensement de la Ville Riou : Joseph Lenormand, Rose Denouard et leurs cinq enfants, Iffendic",
+       "date": "1861",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 11 NUM 35133 6",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=543354&idfic=702867&ref=543354&appliCindoc=THOPDESC&resX=1500&resY=900&init=1&visionneuseHTML5=1"
+      }
+     ]
     },
     {
      "sosa": 31,
      "titre": "Marie Modeste Leray naît dans la ferme de sa grand-mère, à la Boisserpière",
      "texte": "Sa grand-mère, Anne Hamon, y vit avec ses parents quand elle se marie, en 1834. Marie Modeste y naît en 1869, trente-cinq ans plus tard.",
-     "document": "Naissance de Marie Modeste Leray, 5 septembre 1869",
-     "lien": "actes/1869-naissance-marie-modeste-leray-saint-pere-en-retz.jpg",
      "cle": "marie-modeste-leray-nait-dans-la-ferme-de-sa-grand-mere-a-la-boisserpiere",
      "image": "recit/retz.jpg",
      "legende": "La mairie de Saint-Père-en-Retz, en 2015",
      "credit": "Pymouss, CC BY-SA 4.0, Wikimedia Commons",
-     "credit_url": "https://commons.wikimedia.org/wiki/File:Saint-P%C3%A8re-en-Retz_-_Mairie.jpg"
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Saint-P%C3%A8re-en-Retz_-_Mairie.jpg",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de Joseph Bichon et Anne Marie Françoise Hamon, Saint-Père-en-Retz",
+       "date": "16 juin 1834",
+       "archives": "Archives départementales de Loire-Atlantique",
+       "lien": "actes/1834-mariage-bichon-hamon-saint-pere-en-retz.jpg"
+      },
+      {
+       "document": "Naissance de Marie Modeste Leray, Saint-Père-en-Retz",
+       "date": "5 septembre 1869",
+       "archives": "Archives départementales de Loire-Atlantique",
+       "lien": "actes/1869-naissance-marie-modeste-leray-saint-pere-en-retz.jpg"
+      }
+     ]
     },
     {
      "sosa": 56,
      "titre": "Aimé Bouillet naît une demi-heure avant sa sœur jumelle, en 1828",
      "texte": "Il naît à neuf heures du soir, Anne Marie à neuf heures et demie, au village de la Ménais, à Saint-Méen-le-Grand.",
-     "document": "Naissance d’Aimé Désiré et Anne Marie Bouillet, 11 septembre 1828",
-     "lien": "actes/1828-naissance-jumeaux-bouillet-saint-meen.jpg",
      "cle": "aime-bouillet-nait-une-demi-heure-avant-sa-soeur-jumelle-en-1828",
      "image": "actes/1828-naissance-jumeaux-bouillet-saint-meen.jpg",
      "legende": "Naissance d’Aimé Désiré et Anne Marie Bouillet, 11 septembre 1828",
      "credit": "Archives départementales d’Ille-et-Vilaine",
-     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227795&idfic=269393&ref=227795&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227795&idfic=269393&ref=227795&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Naissance d’Aimé Désiré Bouillet et de sa sœur jumelle, Anne Marie, Saint-Méen-le-Grand",
+       "date": "11 septembre 1828",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35297 493",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227795&idfic=269393&ref=227795&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      }
+     ]
     },
     {
      "sosa": 256,
      "titre": "Les parents de Mathurin Le Goff perdent une fille et ont un fils à quatre semaines d’écart, en 1783",
      "texte": "À Plémet, Mathurine meurt le 10 août 1783, à cinq ans. Son frère Noël naît le 6 septembre. D’après le relevé Généarmor : l’acte lui-même n’a pas encore été lu.",
-     "document": "Décès de Mathurine Le Goff, Plémet, 10 août 1783 (relevé Généarmor)",
-     "lien": "https://genearmor.cotesdarmor.fr/deces/personne/1512289",
      "cle": "les-parents-de-mathurin-le-goff-perdent-une-fille-et-ont-un-fils-a-quatre-semaines-d-ecart-en-1783",
      "image": "recit/berceau.jpg",
-     "legende": "Dessin fait par une intelligence artificielle pour évoquer l’époque. Ce n’est ni la famille, ni un lieu réel."
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l’époque. Ce n’est ni la famille, ni un lieu réel.",
+     "confiance": "a_verifier",
+     "sources": [
+      {
+       "document": "Décès de Mathurine Le Goff, Plémet (relevé Généarmor)",
+       "date": "10 août 1783",
+       "archives": "Généarmor",
+       "lien": "https://genearmor.cotesdarmor.fr/deces/personne/1512289"
+      },
+      {
+       "document": "Naissance de Noël Le Goff, Plémet (relevé Généarmor)",
+       "date": "6 septembre 1783",
+       "archives": "Généarmor",
+       "lien": "https://genearmor.cotesdarmor.fr/naissance/personne/2995189"
+      }
+     ]
     }
    ]
   },
@@ -9322,131 +10015,297 @@
      "sosa": 64,
      "titre": "Cinq Pierre Le Goff de suite, de 1796 à 1926",
      "texte": "Ils naissent en 1796, 1830, 1863, 1894 et 1926. Le père de Sébastien, Jean-Pierre, garde la moitié du prénom.",
-     "document": "Naissance de Pierre Le Goff, juillet 1796",
-     "lien": "actes/1796-naissance-pierre-le-goff-brignac.jpg",
      "cle": "cinq-pierre-le-goff-de-suite-de-1796-a-1926",
      "image": "actes/1796-naissance-pierre-le-goff-brignac.jpg",
      "legende": "Naissance de Pierre Le Goff, juillet 1796",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/19"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/19",
+     "confiance": "probable",
+     "sources": [
+      {
+       "document": "Naissance de Pierre Le Goff, Brignac",
+       "date": "juillet 1796",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/19"
+      },
+      {
+       "document": "Mariage de Pierre Marie Le Goff et Françoise Marie Hameon, Brignac",
+       "date": "22 novembre 1858",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/359"
+      },
+      {
+       "document": "Mariage de Pierre Marie Le Goff et Jeanne Marie Françoise Lemarchand, Sérent",
+       "date": "18 juillet 1893",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta9eb8cef219c63275/daogrp/0/125"
+      },
+      {
+       "document": "Fiche militaire de Pierre Le Goff",
+       "date": "classe 1914",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta294416b09aaa8292/daoloc/0/1"
+      },
+      {
+       "document": "Recensement de Brignac, la Corbinais",
+       "date": "1931",
+       "archives": "Archives départementales du Morbihan, 6 M 63/1931",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3541741/daogrp/0/4"
+      }
+     ]
     },
     {
      "sosa": 3512,
      "titre": "Un autre Sébastien dans l’arbre, né vers 1599",
      "texte": "Sébastien Chausson naît sous Henri IV. C’est le plus ancien ancêtre daté de l’arbre, et le seul autre Sébastien. Ces dates viennent d’un arbre d’amateur, pas d’un acte.",
-     "document": "Arbre de Patricia Henry, publié sur Geneanet",
-     "lien": "https://gw.geneanet.org/fanou77?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie",
      "cle": "un-autre-sebastien-dans-l-arbre-ne-vers-1599",
      "image": "recit/berceau.jpg",
-     "legende": "Dessin fait par une intelligence artificielle pour évoquer l’époque. Ce n’est ni la famille, ni un lieu réel."
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l’époque. Ce n’est ni la famille, ni un lieu réel.",
+     "confiance": "a_verifier",
+     "sources": [
+      {
+       "document": "Fiche de Sébastien Chausson (arbre de Patricia Henry)",
+       "archives": "Geneanet",
+       "lien": "https://gw.geneanet.org/fanou77?lang=fr&n=chausson&p=sebastien"
+      }
+     ]
     },
     {
      "sosa": 132,
      "titre": "Julien Hameon signe au mariage de son fils, en 1828, les mariés ne savent pas",
      "texte": "Julien est laboureur à Merdrignac. Il signe l’acte de sa main. Son fils Joseph et sa belle-fille Mathurine Coudrais déclarent ne pas savoir.",
-     "document": "Mariage de Joseph Marie Hameon et Mathurine Coudrais, 23 mai 1828",
-     "lien": "actes/1828-mariage-hameon-coudrais-brignac.jpg",
      "cle": "julien-hameon-signe-au-mariage-de-son-fils-en-1828-les-maries-ne-savent-pas",
      "image": "actes/1828-mariage-hameon-coudrais-brignac.jpg",
      "legende": "Mariage de Joseph Marie Hameon et Mathurine Coudrais, 23 mai 1828",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/60"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/60",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de Joseph Marie Hameon et Mathurine Coudrais, Brignac",
+       "date": "23 mai 1828",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/60"
+      }
+     ]
     },
     {
      "sosa": 41,
      "titre": "Souasbaud, Soisbaut, Soibeaux ou Soibaud, selon l’acte",
      "texte": "C’est la même Anne Marie. Son nom change entre son mariage et celui de son fils Louis. Son père est « Soisbaut » en 1867. Elle est « Soibaud » en 1904.",
-     "document": "Mariage de Louis Mathurin Groseil et Anne Marie Souasbaud, 25 mai 1863",
-     "lien": "actes/1863-mariage-groseil-souasbaud-brignac.jpg",
      "cle": "souasbaud-soisbaut-soibeaux-ou-soibaud-selon-l-acte",
      "image": "actes/1863-mariage-groseil-souasbaud-brignac.jpg",
      "legende": "Mariage de Louis Mathurin Groseil et Anne Marie Souasbaud, 25 mai 1863",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/417"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/417",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de Louis Mathurin Groseil et Anne Marie Souasbaud, Brignac",
+       "date": "25 mai 1863",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/417"
+      },
+      {
+       "document": "Décès de Joseph Souasbaud, Brignac",
+       "date": "16 mai 1867",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/498"
+      },
+      {
+       "document": "Mariage de Louis Henri Groseil et Anne Marie Tempier, Brignac",
+       "date": "28 mai 1900",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544c35ae0453d/daogrp/0/131"
+      },
+      {
+       "document": "Décès d’Anne Marie Souasbaud, Brignac",
+       "date": "23 avril 1904",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/67"
+      }
+     ]
     },
     {
      "sosa": 200,
      "titre": "Les deux pères signent au mariage de 1811, pas les mariés",
      "texte": "François Marie Michard épouse Jeanne Louise Chatel à Bréhan. L’acte dit que les pères, Jérôme Michard et Joseph Chatel, ont signé. Les époux et leurs mères ont déclaré ne pas savoir.",
-     "document": "Mariage de François Marie Michard et Jeanne Louise Chatel, 19 février 1811",
-     "lien": "actes/1811-mariage-michard-chatel-brehan.jpg",
      "cle": "les-deux-peres-signent-au-mariage-de-1811-pas-les-maries",
      "image": "actes/1811-mariage-michard-chatel-brehan.jpg",
      "legende": "Mariage de François Marie Michard et Jeanne Louise Chatel, 19 février 1811",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtacf376ddb8eda90fc/daogrp/0/155"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtacf376ddb8eda90fc/daogrp/0/155",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de François Marie Michard et Jeanne Louise Chatel, Bréhan",
+       "date": "19 février 1811",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtacf376ddb8eda90fc/daogrp/0/155"
+      }
+     ]
     },
     {
      "sosa": 78,
      "titre": "Joseph Androuet et son beau-père signent au mariage de 1829",
      "texte": "Marie Françoise Gastard, la mariée, déclare ne pas savoir signer. Neuf ans plus tard, les deux hommes signent encore à la naissance de Marie Louise.",
-     "document": "Mariage de Joseph Mathurin Androuet et Marie Françoise Gastard, 12 février 1829",
-     "lien": "actes/1829-mariage-joseph-androuet-marie-francoise-gastard-brignac.jpg",
      "cle": "joseph-androuet-et-son-beau-pere-signent-au-mariage-de-1829",
      "image": "actes/1829-mariage-joseph-androuet-marie-francoise-gastard-brignac.jpg",
      "legende": "Mariage de Joseph Mathurin Androuet et Marie Françoise Gastard, 12 février 1829",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/69"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/69",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de Joseph Mathurin Androuet et Marie Françoise Gastard, Brignac",
+       "date": "12 février 1829",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/69"
+      },
+      {
+       "document": "Naissance de Marie Louise Androuet, Brignac",
+       "date": "18 avril 1838",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/165"
+      }
+     ]
     },
     {
      "sosa": 118,
      "titre": "François Denouard dit ne pas savoir signer en 1803 et en 1825, il signe en 1834",
      "texte": "En 1803, il déclare la mort de son père Eustache. En 1825, il déclare la naissance de sa fille Rose. En 1834, il déclare la mort de sa femme Noëlle Minier et écrit « Denouard » en bas de l’acte.",
-     "document": "Décès de Noëlle Minier, 10 mars 1834",
-     "lien": "actes/1834-deces-noelle-minier-iffendic.jpg",
      "cle": "francois-denouard-dit-ne-pas-savoir-signer-en-1803-et-en-1825-il-signe-en-1834",
      "image": "actes/1834-deces-noelle-minier-iffendic.jpg",
      "legende": "Décès de Noëlle Minier, 10 mars 1834",
      "credit": "Archives départementales d’Ille-et-Vilaine",
-     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=788868&idfic=1681041&ref=788868&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=788868&idfic=1681041&ref=788868&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Décès d’Eustache Denouard, Iffendic",
+       "date": "5 octobre 1803",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35133 262",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265360&idfic=307445&ref=265360&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Naissance de Rose Perrine Denouard, Iffendic",
+       "date": "26 juin 1825",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35133 422",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265520&idfic=307605&ref=265520&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Décès de Noëlle Minier, Iffendic",
+       "date": "10 mars 1834",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35133 431",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=788868&idfic=1681041&ref=788868&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      }
+     ]
     },
     {
      "sosa": 21,
      "titre": "Anne Marie Tempier signe « Madame Groseil » le jour même de son mariage, en 1900",
      "texte": "Elle épouse Louis Groseil à Brignac, le 28 mai. Son mari signe à côté d’elle. Son cousin Désiré Tempier, garde champêtre, signe aussi.",
-     "document": "Mariage de Louis Henri Groseil et Anne Marie Tempier, 28 mai 1900",
-     "lien": "actes/1900-mariage-groseil-tempier-brignac.jpg",
      "cle": "anne-marie-tempier-signe-madame-groseil-le-jour-meme-de-son-mariage-en-1900",
      "image": "actes/1900-mariage-groseil-tempier-brignac.jpg",
      "legende": "Mariage de Louis Henri Groseil et Anne Marie Tempier, 28 mai 1900",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544c35ae0453d/daogrp/0/131"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544c35ae0453d/daogrp/0/131",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de Louis Henri Groseil et Anne Marie Tempier, Brignac",
+       "date": "28 mai 1900",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544c35ae0453d/daogrp/0/131"
+      }
+     ]
     },
     {
      "sosa": 31,
      "titre": "En 1904, Marie Modeste Leray est inscrite sous un autre prénom",
      "texte": "L’acte de naissance de sa fille l’appelle Jeanne et lui donne 32 ans. Elle en a 34. Elle donne son vrai prénom en 1913.",
-     "document": "Naissance de Jeanne Leray, 2 mai 1904",
-     "lien": "actes/1904-naissance-jeanne-leray-paris.jpg",
      "cle": "en-1904-marie-modeste-leray-est-inscrite-sous-un-autre-prenom",
      "image": "actes/1904-naissance-jeanne-leray-paris.jpg",
      "legende": "Naissance de Jeanne Leray, 2 mai 1904",
      "credit": "Archives de Paris",
-     "credit_url": "https://archives.paris.fr/archives-numerisees/etat-civil-de-paris/etat-civil-a-partir-de-1860/consulter-les-actes-detat-civil"
+     "credit_url": "https://archives.paris.fr/archives-numerisees/etat-civil-de-paris/etat-civil-a-partir-de-1860/consulter-les-actes-detat-civil",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Naissance de Jeanne Leray, Paris 14e",
+       "date": "2 mai 1904",
+       "archives": "Archives de Paris, registre 14N 357",
+       "lien": "actes/1904-naissance-jeanne-leray-paris.jpg"
+      },
+      {
+       "document": "Reconnaissance de Jeanne Leray par sa mère, Paris 12e",
+       "date": "9 décembre 1913",
+       "archives": "Archives de Paris, registre 12N 263",
+       "lien": "actes/1913-reconnaissance-jeanne-leray-paris-12e.jpg"
+      },
+      {
+       "document": "Naissance de Marie Modeste Leray, Saint-Père-en-Retz",
+       "date": "5 septembre 1869",
+       "archives": "Archives départementales de Loire-Atlantique",
+       "lien": "actes/1869-naissance-marie-modeste-leray-saint-pere-en-retz.jpg"
+      }
+     ]
     },
     {
      "sosa": 113,
      "titre": "Jeanne Brard signe à son mariage, en 1822, pas son mari",
-     "texte": "Elle est cultivatrice et a trente ans. Lui est laboureur, il en a vingt et un.",
-     "document": "Mariage de Jean Bouillet et Jeanne Brard, 18 mai 1822",
-     "lien": "actes/1822-mariage-bouillet-brard-saint-meen.jpg",
+     "texte": "Elle est cultivatrice et a trente ans. Lui est laboureur, il en a vingt et un, même si l’acte écrit vingt.",
      "cle": "jeanne-brard-signe-a-son-mariage-en-1822-pas-son-mari",
      "image": "actes/1822-mariage-bouillet-brard-saint-meen.jpg",
      "legende": "Mariage de Jean Bouillet et Jeanne Brard, 18 mai 1822",
      "credit": "Archives départementales d’Ille-et-Vilaine",
-     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227789&idfic=269387&ref=227789&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227789&idfic=269387&ref=227789&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de Jean Bouillet et Jeanne Brard, Saint-Méen-le-Grand",
+       "date": "18 mai 1822",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35297 487",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227789&idfic=269387&ref=227789&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Naissance de Jean Bouillet, Le Crouais",
+       "date": "23 février 1801",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35091 272",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=362343&idfic=454174&ref=362343&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      }
+     ]
     },
     {
      "sosa": 226,
      "titre": "François Brard signe à son mariage, en 1775, puis dit ne pas savoir signer en 1813",
      "texte": "Il a vingt-cinq ans et écrit « françois brar ». Trente-huit ans plus tard, il déclare la mort de sa femme et dit ne pas savoir signer.",
-     "document": "Mariage de François Brard et Marie Christine Camus, 14 novembre 1775",
-     "lien": "actes/1775-mariage-brard-camus-saint-meen.jpg",
      "cle": "francois-brard-signe-a-son-mariage-en-1775-puis-dit-ne-pas-savoir-signer-en-1813",
      "image": "actes/1775-mariage-brard-camus-saint-meen.jpg",
      "legende": "Mariage de François Brard et Marie Christine Camus, 14 novembre 1775",
      "credit": "Archives départementales d’Ille-et-Vilaine",
-     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227907&idfic=269505&ref=227907&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227907&idfic=269505&ref=227907&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Naissance de François Brard, Saint-Méen-le-Grand",
+       "date": "11 mars 1750",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35297 584",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227882&idfic=269480&ref=227882&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Mariage de François Brard et Marie Christine Camus, Saint-Méen-le-Grand",
+       "date": "14 novembre 1775",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35297 609",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227907&idfic=269505&ref=227907&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Décès de Marie Christine Camus, Saint-Méen-le-Grand",
+       "date": "10 octobre 1813",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35297 197",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227514&idfic=269112&ref=227514&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      }
+     ]
     }
    ]
   },
@@ -9457,97 +10316,219 @@
      "sosa": 16,
      "titre": "Les Le Goff sont sabotiers pendant cinq générations",
      "texte": "En 1796, à Brignac, Pierre est sabotier à soixante-sept ans. Son fils Mathurin l’est aussi. Après eux, trois Pierre de suite font le même métier. Le suivant, né en 1894, est cultivateur.",
-     "document": "Naissance de Pierre Le Goff, juillet 1796",
-     "lien": "actes/1796-naissance-pierre-le-goff-brignac.jpg",
      "cle": "les-le-goff-sont-sabotiers-pendant-quatre-generations",
-     "image": "actes/1796-naissance-pierre-le-goff-brignac.jpg",
-     "legende": "Naissance de Pierre Le Goff, juillet 1796",
+     "image": "actes/1796-naissance-pierre-joseph-le-goff-brignac.jpg",
+     "legende": "Naissance de Pierre Joseph Le Goff, 3 juillet 1796",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/19"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/19",
+     "confiance": "probable",
+     "sources": [
+      {
+       "document": "Naissance de Pierre Joseph Le Goff, Brignac",
+       "date": "3 juillet 1796",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/17"
+      },
+      {
+       "document": "Naissance de Pierre Le Goff, Brignac",
+       "date": "juillet 1796",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/19"
+      },
+      {
+       "document": "Mariage de Pierre Le Goff et Françoise Groseil, Brignac",
+       "date": "19 avril 1819",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/249"
+      },
+      {
+       "document": "Mariage de Pierre Marie Le Goff et Françoise Marie Hameon, Brignac",
+       "date": "22 novembre 1858",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/359"
+      },
+      {
+       "document": "Mariage de Pierre Marie Le Goff et Jeanne Marie Françoise Lemarchand, Sérent",
+       "date": "18 juillet 1893",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta9eb8cef219c63275/daogrp/0/125"
+      },
+      {
+       "document": "Fiche militaire de Pierre Le Goff",
+       "date": "classe 1914",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta294416b09aaa8292/daoloc/0/1"
+      }
+     ]
     },
     {
      "sosa": 37,
      "titre": "Louise Uguet tient un cabaret au bourg de Brignac, son mari est bottier",
      "texte": "Elle meurt vers trente-huit ans, en janvier 1864. Son fils Prosper a quatre ans.",
-     "document": "Décès de Louise Uguet, 12 janvier 1864",
-     "lien": "actes/1864-deces-louise-uguet-brignac.jpg",
      "cle": "louise-uguet-tient-un-cabaret-au-bourg-de-brignac-son-mari-est-bottier",
      "image": "actes/1864-deces-louise-uguet-brignac.jpg",
      "legende": "Décès de Louise Uguet, 12 janvier 1864",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/444"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/444",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Décès de Louise Uguet, Brignac",
+       "date": "12 janvier 1864",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/444"
+      },
+      {
+       "document": "Naissance de Prosper Marie Sohier, Brignac",
+       "date": "1er novembre 1859",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/370"
+      }
+     ]
     },
     {
      "sosa": 129,
-     "titre": "Yvonne Le Bescon file la laine ou le lin pour vivre",
-     "texte": "L’acte la dit filandière. Elle est veuve d’un sabotier, Mathurin Le Goff, depuis 1806.",
-     "document": "Mariage de Pierre Le Goff et Françoise Groseil, 19 avril 1819",
-     "lien": "actes/1819-mariage-le-goff-groseil-brignac.jpg",
+     "titre": "Yvonne Le Bescon est filandière : elle file pour vivre",
+     "texte": "C’est le métier que lui donne l’acte de mariage de son fils, en 1819. Elle est veuve d’un sabotier, Mathurin Le Goff, depuis 1806.",
      "cle": "yvonne-le-bescon-file-la-laine-ou-le-lin-pour-vivre",
      "image": "actes/1819-mariage-le-goff-groseil-brignac.jpg",
      "legende": "Mariage de Pierre Le Goff et Françoise Groseil, 19 avril 1819",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/249"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/249",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de Pierre Le Goff et Françoise Groseil, Brignac",
+       "date": "19 avril 1819",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/249"
+      },
+      {
+       "document": "Naissance de Jean François Le Goff, Brignac",
+       "date": "30 mai 1806",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/66"
+      }
+     ]
     },
     {
      "sosa": 17,
      "titre": "Jeanne Lemarchand est cuisinière dans un château quand elle épouse un sabotier, en 1893",
      "texte": "Elle travaille au château de la Salle, à Sérent. Elle a vingt-six ans et vient de Landéhen, dans les Côtes-d’Armor. Pierre Marie Le Goff est sabotier au bourg de Brignac.",
-     "document": "Mariage de Pierre Marie Le Goff et Jeanne Marie Françoise Lemarchand, 18 juillet 1893",
-     "lien": "actes/1893-mariage-le-goff-lemarchand-serent.jpg",
      "cle": "jeanne-lemarchand-est-cuisiniere-dans-un-chateau-quand-elle-epouse-un-sabotier-en-1893",
      "image": "actes/1893-mariage-le-goff-lemarchand-serent.jpg",
      "legende": "Mariage de Pierre Marie Le Goff et Jeanne Marie Françoise Lemarchand, 18 juillet 1893",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta9eb8cef219c63275/daogrp/0/125"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta9eb8cef219c63275/daogrp/0/125",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de Pierre Marie Le Goff et Jeanne Marie Françoise Lemarchand, Sérent",
+       "date": "18 juillet 1893",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta9eb8cef219c63275/daogrp/0/125"
+      }
+     ]
     },
     {
      "sosa": 158,
      "titre": "Guillaume Gastard, laboureur, meurt rentier, en 1858",
      "texte": "Il est cultivateur à la Corbinais en 1808, à la naissance de sa fille. Il est encore laboureur en 1838. Son acte de décès, à soixante-quatorze ans, le dit rentier.",
-     "document": "Décès de Guillaume Gastard, 8 août 1858",
-     "lien": "actes/1858-deces-guillaume-gastard-brignac.jpg",
      "cle": "guillaume-gastard-laboureur-meurt-rentier-en-1858",
      "image": "actes/1858-deces-guillaume-gastard-brignac.jpg",
      "legende": "Décès de Guillaume Gastard, 8 août 1858",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/358"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/358",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Naissance de Marie Françoise Gastard, Brignac",
+       "date": "2 mai 1808",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/167"
+      },
+      {
+       "document": "Naissance de Marie Louise Androuet, Brignac",
+       "date": "18 avril 1838",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/165"
+      },
+      {
+       "document": "Décès de Guillaume Gastard, Brignac",
+       "date": "8 août 1858",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/358"
+      }
+     ]
     },
     {
      "sosa": 128,
      "titre": "Une femme sabotière à la Ville Derré, en 1796",
      "texte": "Suzanne Le Bescon, vingt-deux ans, est témoin d’une naissance chez les Le Goff. L’acte range tout le monde parmi les sabotiers, elle aussi.",
-     "document": "Naissance de Pierre Le Goff, juillet 1796",
-     "lien": "actes/1796-naissance-pierre-le-goff-brignac.jpg",
      "cle": "une-femme-sabotiere-a-la-ville-derre-en-1796",
-     "image": "actes/1796-naissance-pierre-le-goff-brignac.jpg",
-     "legende": "Naissance de Pierre Le Goff, juillet 1796",
+     "image": "actes/1796-naissance-pierre-joseph-le-goff-brignac.jpg",
+     "legende": "Naissance de Pierre Joseph Le Goff, 3 juillet 1796",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/19"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/19",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Naissance de Pierre Joseph Le Goff, Brignac",
+       "date": "3 juillet 1796",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/17"
+      }
+     ]
     },
     {
      "sosa": 36,
      "titre": "Désiré Sohier est bottier, et tient aussi l’auberge et le tabac de Brignac",
      "texte": "L’acte de décès de sa femme, en 1864, le dit aubergiste et buraliste. Il est bottier en 1859 et en 1894.",
-     "document": "Décès de Louise Uguet, 12 janvier 1864",
-     "lien": "actes/1864-deces-louise-uguet-brignac.jpg",
      "cle": "desire-sohier-est-bottier-et-tient-aussi-l-auberge-et-le-tabac-de-brignac",
      "image": "actes/1864-deces-louise-uguet-brignac.jpg",
      "legende": "Décès de Louise Uguet, 12 janvier 1864",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/444"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/444",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Décès de Louise Uguet, Brignac",
+       "date": "12 janvier 1864",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/444"
+      },
+      {
+       "document": "Naissance de Prosper Marie Sohier, Brignac",
+       "date": "1er novembre 1859",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/370"
+      },
+      {
+       "document": "Mariage de Prosper Sohier et Françoise Sotinel, Brignac",
+       "date": "4 juillet 1894",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544c35ae0453d/daogrp/0/105"
+      }
+     ]
     },
     {
      "sosa": 17,
      "titre": "Un gendarme et un cordonnier sont témoins au mariage de Pierre Marie Le Goff, en 1893",
      "texte": "Le gendarme est le frère de la mariée, en poste à Villedieu, dans la Manche. Le cordonnier, Louis Chérel, est le beau-frère du marié.",
-     "document": "Mariage de Pierre Marie Le Goff et Jeanne Marie Françoise Lemarchand, 18 juillet 1893",
-     "lien": "actes/1893-mariage-le-goff-lemarchand-serent.jpg",
      "cle": "un-gendarme-et-un-cordonnier-sont-temoins-au-mariage-de-pierre-marie-le-goff-en-1893",
      "image": "actes/1893-mariage-le-goff-lemarchand-serent.jpg",
      "legende": "Mariage de Pierre Marie Le Goff et Jeanne Marie Françoise Lemarchand, 18 juillet 1893",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta9eb8cef219c63275/daogrp/0/125"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta9eb8cef219c63275/daogrp/0/125",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de Pierre Marie Le Goff et Jeanne Marie Françoise Lemarchand, Sérent",
+       "date": "18 juillet 1893",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta9eb8cef219c63275/daogrp/0/125"
+      }
+     ]
     }
    ]
   },
@@ -9558,205 +10539,490 @@
      "sosa": 3511,
      "titre": "Jeanne Bazin meurt vers quatre-vingt-quinze ans, en 1733",
      "texte": "C’est l’âge le plus élevé de l’arbre. Isidore Rouillard, le grand-père de Sébastien, arrive deuxième : quatre-vingt-douze ans. Les dates de Jeanne viennent d’un arbre d’amateur, pas d’un acte.",
-     "document": "Arbre de Patricia Henry, publié sur Geneanet",
-     "lien": "https://gw.geneanet.org/fanou77?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie",
      "cle": "jeanne-bazin-meurt-vers-quatre-vingt-quinze-ans-en-1733",
      "image": "recit/registre.jpg",
-     "legende": "Dessin fait par une intelligence artificielle pour évoquer l’époque. Ce n’est ni la famille, ni un lieu réel."
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l’époque. Ce n’est ni la famille, ni un lieu réel.",
+     "confiance": "a_verifier",
+     "sources": [
+      {
+       "document": "Fiche de Jeanne Bazin (arbre de Patricia Henry)",
+       "archives": "Geneanet",
+       "lien": "https://gw.geneanet.org/fanou77?lang=fr&n=bazin&p=jeanne&oc=1"
+      },
+      {
+       "document": "Fichier des décès de l’INSEE, Isidore Rouillard",
+       "archives": "INSEE, par matchID",
+       "lien": "https://deces.matchid.io/"
+      }
+     ]
     },
     {
      "sosa": 1750,
      "titre": "Au moins six couples de l’arbre meurent la même année",
      "texte": "Pierre Marie Le Goff et Jeanne Lemarchand en 1935, d’après leurs actes. Et avant eux, d’après un arbre d’amateur : Henri Goueche et Yvonne Louedon en 1708, Yves Glay et Marie Angoujart en 1724, Joseph Chausson et Françoise Glay en 1743, Louis Collet et Jeanne Cherel en 1761, Jacques Quinio et Anne Collet en 1775.",
-     "document": "Arbre de Patricia Henry, publié sur Geneanet",
-     "lien": "https://gw.geneanet.org/fanou77?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie",
      "cle": "au-moins-six-couples-de-l-arbre-meurent-la-meme-annee",
      "image": "recit/archives.jpg",
-     "legende": "Dessin fait par une intelligence artificielle pour évoquer l’époque. Ce n’est ni la famille, ni un lieu réel."
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l’époque. Ce n’est ni la famille, ni un lieu réel.",
+     "confiance": "a_verifier",
+     "sources": [
+      {
+       "document": "Décès de Jeanne Marie Françoise Lemarchand, Brignac",
+       "date": "3 novembre 1935",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta90ef3e9cb385e737/daogrp/0/129"
+      },
+      {
+       "document": "Décès de Pierre Marie Le Goff, Brignac",
+       "date": "30 novembre 1935",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta90ef3e9cb385e737/daogrp/0/129"
+      },
+      {
+       "document": "Fiche d’Henri Goueche (arbre de Patricia Henry)",
+       "archives": "Geneanet",
+       "lien": "https://gw.geneanet.org/fanou77?lang=fr&n=goueche&p=henri"
+      },
+      {
+       "document": "Fiches d’Yves Glay (arbre de Patricia Henry)",
+       "archives": "Geneanet",
+       "lien": "https://gw.geneanet.org/fanou77?lang=fr&m=S&n=glay&p=yves"
+      },
+      {
+       "document": "Fiche de Joseph Chausson (arbre de Patricia Henry)",
+       "archives": "Geneanet",
+       "lien": "https://gw.geneanet.org/fanou77?lang=fr&n=chausson&p=joseph"
+      },
+      {
+       "document": "Fiche de Louis Collet (arbre de Patricia Henry)",
+       "archives": "Geneanet",
+       "lien": "https://gw.geneanet.org/fanou77?lang=fr&n=collet&p=louis"
+      },
+      {
+       "document": "Fiche de Jacques Quinio (arbre de Patricia Henry)",
+       "archives": "Geneanet",
+       "lien": "https://gw.geneanet.org/fanou77?lang=fr&n=quinio&p=jacques"
+      }
+     ]
     },
     {
      "sosa": 206,
      "titre": "À Bréhan, le curé note la sécheresse de 1785 et la misère qui suit",
      "texte": "Il compte 135 enterrements dans l’année. Il écrit : « une sécheresse extraordinaire pendant le printemps & l’été qui a fait manquer les bleds ». Michel Briand et Louise Chevé, mariés là deux ans plus tard, sont de la paroisse.",
-     "document": "Registre de Bréhan, note du curé à la fin de 1785",
-     "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/209",
      "cle": "a-brehan-le-cure-note-la-secheresse-de-1785-et-la-misere-qui-suit",
      "image": "recit/brehan-josselin.jpg",
      "legende": "La route de Josselin à Bréhan, vers 1910",
      "credit": "auteur inconnu, domaine public, Wikimedia Commons",
-     "credit_url": "https://commons.wikimedia.org/wiki/File:Br%C3%A9han-Loud%C3%A9ac_Route_de_Josselin.jpg"
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Br%C3%A9han-Loud%C3%A9ac_Route_de_Josselin.jpg",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Note du curé dans le registre de Bréhan",
+       "date": "fin 1785",
+       "archives": "Archives départementales du Morbihan, 1 MiEC024_R06",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/209"
+      },
+      {
+       "document": "Mariage de Michel Briand et Louise Chevé, Bréhan",
+       "date": "23 novembre 1787",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/248"
+      }
+     ]
     },
     {
      "sosa": 192,
      "titre": "En 1786, le curé de Bréhan écrit que « la misère a occasionné bien des morts »",
      "texte": "Il compte 130 enterrements et aucune épidémie. Jean Rouillard et Yvonne Briand vivent à Bréhan. Leur fille Marie Françoise est baptisée le 8 janvier 1787.",
-     "document": "Registre de Bréhan, note du curé à la fin de 1786",
-     "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/234",
      "cle": "en-1786-le-cure-de-brehan-ecrit-que-la-misere-a-occasionne-bien-des-morts",
      "image": "recit/brehan-eglise.jpg",
      "legende": "La rue de Rohan et l’église de Bréhan, vers 1910",
      "credit": "A. Waron, domaine public, Wikimedia Commons",
-     "credit_url": "https://commons.wikimedia.org/wiki/File:Br%C3%A9han-Loud%C3%A9ac_Rue_de_Rohan_et_l%27%C3%A9glise.jpg"
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Br%C3%A9han-Loud%C3%A9ac_Rue_de_Rohan_et_l%27%C3%A9glise.jpg",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Note du curé dans le registre de Bréhan",
+       "date": "fin 1786",
+       "archives": "Archives départementales du Morbihan, 1 MiEC024_R06",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/234"
+      },
+      {
+       "document": "Baptême de Marie Françoise Rouillard, Bréhan",
+       "date": "8 janvier 1787",
+       "archives": "Archives départementales du Morbihan, 1 MiEC024_R06",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/235"
+      }
+     ]
     },
     {
      "sosa": 396,
      "titre": "Hyacinthe Glais est enterré dans l’église de Saint-Samson, en 1784",
      "texte": "Il meurt au village de la Brousse, à « cinquante et quelques années ». Son fils Gilles est là : il s’est marié huit mois plus tôt.",
-     "document": "Sépulture de Hyacinthe Glais, 20 octobre 1784",
-     "lien": "actes/1784-sepulture-hyacinthe-glais-saint-samson.jpg",
      "cle": "hyacinthe-glais-est-enterre-dans-l-eglise-de-saint-samson-en-1784",
      "image": "actes/1784-sepulture-hyacinthe-glais-saint-samson.jpg",
      "legende": "Sépulture de Hyacinthe Glais, 20 octobre 1784",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0124ecf29c13919/daogrp/0/520"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0124ecf29c13919/daogrp/0/520",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Sépulture de Hyacinthe Glais, Saint-Samson",
+       "date": "20 octobre 1784",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0124ecf29c13919/daogrp/0/520"
+      },
+      {
+       "document": "Mariage de Gilles Glais et Anne Boschet, Bréhan",
+       "date": "16 février 1784",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/131"
+      }
+     ]
     },
     {
      "sosa": 1589,
      "titre": "Françoise Robert est enterrée le jour du baptême de son petit-fils, en 1721",
      "texte": "Elle meurt le 1er septembre, à environ soixante ans. Le 2, son fils Vincent Michart est à son enterrement. Le même jour, il fait baptiser son fils Mathurin dans la même église.",
-     "document": "Sépulture de Françoise Robert et baptême de son petit-fils, 2 septembre 1721",
-     "lien": "actes/1721-sepulture-robert-bapteme-michart-saint-samson.jpg",
      "cle": "francoise-robert-est-enterree-le-jour-du-bapteme-de-son-petit-fils-en-1721",
      "image": "actes/1721-sepulture-robert-bapteme-michart-saint-samson.jpg",
      "legende": "Sépulture de Françoise Robert et baptême de son petit-fils, 2 septembre 1721",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/557"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/557",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Sépulture de Françoise Robert et baptême de son petit-fils, Saint-Samson",
+       "date": "2 septembre 1721",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/557"
+      }
+     ]
     },
     {
      "sosa": 33,
      "titre": "Françoise Hameon meurt deux jours après sa fille, en janvier 1871",
      "texte": "L’enfant s’appelle Marie Joseph. L’acte dit qu’elle a vécu deux minutes, le 15 janvier. Françoise meurt le 17, à trente-six ans. Les deux actes se suivent sur la même page. Son fils Pierre Marie a sept ans.",
-     "document": "Décès de Françoise Hameon, 17 janvier 1871",
-     "lien": "actes/1871-deces-francoise-hameon-brignac.jpg",
      "cle": "francoise-hameon-meurt-deux-jours-apres-sa-fille-en-janvier-1871",
      "image": "actes/1871-deces-francoise-hameon-brignac.jpg",
      "legende": "Décès de Françoise Hameon, 17 janvier 1871",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/579"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/579",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Décès de Françoise Hameon, Brignac",
+       "date": "17 janvier 1871",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/579"
+      },
+      {
+       "document": "Décès de Marie Joseph Le Goff, deux minutes, Brignac",
+       "date": "15 janvier 1871",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/579"
+      },
+      {
+       "document": "Mariage de Pierre Marie Le Goff et Jeanne Marie Françoise Lemarchand, Sérent",
+       "date": "18 juillet 1893",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta9eb8cef219c63275/daogrp/0/125"
+      }
+     ]
     },
     {
      "sosa": 16,
      "titre": "Pierre Marie Le Goff meurt vingt-sept jours après sa femme, en 1935",
      "texte": "Jeanne Lemarchand meurt le 3 novembre 1935, Pierre Marie le 30. Ils étaient mariés depuis quarante-deux ans. Leur fils Pierre déclare la mort de son père et signe.",
-     "document": "Décès de Pierre Marie Le Goff, 30 novembre 1935",
-     "lien": "actes/1935-deces-pierre-marie-le-goff-brignac.jpg",
      "cle": "pierre-marie-le-goff-meurt-vingt-sept-jours-apres-sa-femme-en-1935",
      "image": "actes/1935-deces-pierre-marie-le-goff-brignac.jpg",
      "legende": "Décès de Pierre Marie Le Goff, 30 novembre 1935",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta90ef3e9cb385e737/daogrp/0/129"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta90ef3e9cb385e737/daogrp/0/129",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Décès de Jeanne Marie Françoise Lemarchand, Brignac",
+       "date": "3 novembre 1935",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta90ef3e9cb385e737/daogrp/0/129"
+      },
+      {
+       "document": "Décès de Pierre Marie Le Goff, Brignac",
+       "date": "30 novembre 1935",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta90ef3e9cb385e737/daogrp/0/129"
+      },
+      {
+       "document": "Mariage de Pierre Marie Le Goff et Jeanne Marie Françoise Lemarchand, Sérent",
+       "date": "18 juillet 1893",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta9eb8cef219c63275/daogrp/0/125"
+      }
+     ]
     },
     {
      "sosa": 20,
      "titre": "Louis Groseil perd sa belle-mère et sa mère en trois mois, en 1904",
      "texte": "Marie Anne Blain meurt le 22 janvier, Anne Marie Souasbaud le 23 avril. Toutes les deux meurent à Coëffero, à Brignac. Louis déclare les deux décès et signe les deux actes.",
-     "document": "Décès d’Anne Marie Souasbaud, 23 avril 1904",
-     "lien": "actes/1904-deces-anne-souasbaud-brignac.jpg",
      "cle": "louis-groseil-perd-sa-belle-mere-et-sa-mere-en-trois-mois-en-1904",
      "image": "actes/1904-deces-anne-souasbaud-brignac.jpg",
      "legende": "Décès d’Anne Marie Souasbaud, 23 avril 1904",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/67"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/67",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Décès de Marie Anne Blain, Brignac",
+       "date": "22 janvier 1904",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/65"
+      },
+      {
+       "document": "Décès d’Anne Marie Souasbaud, Brignac",
+       "date": "23 avril 1904",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/67"
+      }
+     ]
     },
     {
      "sosa": 40,
      "titre": "Louis Mathurin Groseil enterre ses deux beaux-parents à la Noë Bénard",
      "texte": "Il déclare la mort de Joseph Souasbaud en 1867, puis celle de Marie Rose Marivin en 1885. Il meurt au même endroit, en 1901.",
-     "document": "Décès de Marie Rose Marivin, 3 octobre 1885",
-     "lien": "actes/1885-deces-marie-rose-marivin-brignac.jpg",
      "cle": "louis-mathurin-groseil-enterre-ses-deux-beaux-parents-a-la-noe-benard",
      "image": "actes/1885-deces-marie-rose-marivin-brignac.jpg",
      "legende": "Décès de Marie Rose Marivin, 3 octobre 1885",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a4ff442127/daogrp/0/75"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a4ff442127/daogrp/0/75",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Décès de Joseph Souasbaud, Brignac",
+       "date": "16 mai 1867",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/498"
+      },
+      {
+       "document": "Décès de Marie Rose Marivin, Brignac",
+       "date": "3 octobre 1885",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a4ff442127/daogrp/0/75"
+      },
+      {
+       "document": "Décès de Louis Mathurin Groseil, Brignac",
+       "date": "14 janvier 1901",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/47"
+      }
+     ]
     },
     {
      "sosa": 18,
      "titre": "Prosper Sohier perd un fils de trois mois, en 1903",
      "texte": "L’enfant porte son prénom. Il meurt à la Corbinais le 16 juin. Prosper meurt au même endroit vingt-cinq ans plus tard, et son gendre Pierre Le Goff déclare sa mort.",
-     "document": "Décès de Prosper Sohier, trois mois, 16 juin 1903",
-     "lien": "actes/1903-deces-prosper-sohier-fils-brignac.jpg",
      "cle": "prosper-sohier-perd-un-fils-de-trois-mois-en-1903",
      "image": "actes/1903-deces-prosper-sohier-fils-brignac.jpg",
      "legende": "Décès de Prosper Sohier, trois mois, 16 juin 1903",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/60"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/60",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Décès de Prosper Sohier, trois mois, Brignac",
+       "date": "16 juin 1903",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/60"
+      },
+      {
+       "document": "Décès de Prosper Marie Sohier, Brignac",
+       "date": "27 mai 1928",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta90ef3e9cb385e737/daogrp/0/91"
+      }
+     ]
     },
     {
      "sosa": 58,
      "titre": "Joseph Lenormand perd sa mère à dix ans et son père à dix-sept",
      "texte": "Jeanne Odye meurt en mars 1830, Jean Lenormand en avril 1837. Les deux meurent à la Ville Jehan, à Iffendic, où Joseph est né.",
-     "document": "Décès de Jean Lenormand, 8 avril 1837",
-     "lien": "actes/1837-deces-jean-lenormand-iffendic.jpg",
      "cle": "joseph-lenormand-perd-sa-mere-a-dix-ans-et-son-pere-a-dix-sept",
      "image": "actes/1837-deces-jean-lenormand-iffendic.jpg",
      "legende": "Décès de Jean Lenormand, 8 avril 1837",
      "credit": "Archives départementales d’Ille-et-Vilaine",
-     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265532&idfic=307617&ref=265532&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265532&idfic=307617&ref=265532&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Décès de Jeanne Odye, Iffendic",
+       "date": "15 mars 1830",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35133 427",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265525&idfic=307610&ref=265525&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Décès de Jean Lenormand, Iffendic",
+       "date": "8 avril 1837",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35133 434",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265532&idfic=307617&ref=265532&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Naissance de Joseph Guillaume Lenormand, Iffendic",
+       "date": "1er mars 1820",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35133 417",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265515&idfic=307600&ref=265515&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      }
+     ]
     },
     {
      "sosa": 126,
      "titre": "Joseph Bichon est orphelin à 5 ans",
      "texte": "Son père meurt en janvier 1812 et sa mère en février 1816. Il se marie à 24 ans, en 1834.",
-     "document": "Mariage de Joseph Bichon et Anne Marie Françoise Hamon, 16 juin 1834",
-     "lien": "actes/1834-mariage-bichon-hamon-saint-pere-en-retz.jpg",
      "cle": "joseph-bichon-est-orphelin-a-5-ans",
      "image": "recit/ferme.jpg",
-     "legende": "Dessin fait par une intelligence artificielle pour évoquer l’époque. Ce n’est ni la famille, ni un lieu réel."
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l’époque. Ce n’est ni la famille, ni un lieu réel.",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de Joseph Bichon et Anne Marie Françoise Hamon, Saint-Père-en-Retz",
+       "date": "16 juin 1834",
+       "archives": "Archives départementales de Loire-Atlantique",
+       "lien": "actes/1834-mariage-bichon-hamon-saint-pere-en-retz.jpg"
+      }
+     ]
     },
     {
      "sosa": 226,
      "titre": "François Brard meurt six mois avant le mariage de sa fille Jeanne, en 1821",
      "texte": "L’acte lui donne soixante-douze ans, il en a soixante et onze. Il meurt chez lui, à la Ménais, le village où ses petits-enfants jumeaux naîtront sept ans plus tard.",
-     "document": "Décès de François Brard, 3 novembre 1821",
-     "lien": "actes/1821-deces-francois-brard-saint-meen.jpg",
      "cle": "francois-brard-meurt-six-mois-avant-le-mariage-de-sa-fille-jeanne-en-1821",
      "image": "actes/1821-deces-francois-brard-saint-meen.jpg",
      "legende": "Décès de François Brard, 3 novembre 1821",
      "credit": "Archives départementales d’Ille-et-Vilaine",
-     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227788&idfic=269386&ref=227788&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227788&idfic=269386&ref=227788&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Décès de François Brard, Saint-Méen-le-Grand",
+       "date": "3 novembre 1821",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35297 486",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227788&idfic=269386&ref=227788&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Naissance de François Brard, Saint-Méen-le-Grand",
+       "date": "11 mars 1750",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35297 584",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227882&idfic=269480&ref=227882&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Mariage de Jean Bouillet et Jeanne Brard, Saint-Méen-le-Grand",
+       "date": "18 mai 1822",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35297 487",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227789&idfic=269387&ref=227789&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Naissance d’Aimé Désiré Bouillet et de sa sœur jumelle, Anne Marie, Saint-Méen-le-Grand",
+       "date": "11 septembre 1828",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35297 493",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227795&idfic=269393&ref=227795&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      }
+     ]
     },
     {
      "sosa": 258,
      "titre": "René Le Bescon meurt sans doute une semaine avant le double mariage de ses filles, en 1793",
      "texte": "Un René Le Bescon meurt à La Ferrière le 1er mai 1793, à soixante ans. Yvonne et Marie, filles de René Le Bescon, s’y marient le 8. Un doute reste : sa femme s’appelle Jeanne Le Blanc dans un relevé, et Anne Leblan dans l’autre.",
-     "document": "Décès de René Le Bescon, La Ferrière, 1er mai 1793 (relevé Généarmor)",
-     "lien": "https://genearmor.cotesdarmor.fr/deces/personne/660404",
      "cle": "rene-le-bescon-meurt-sans-doute-une-semaine-avant-le-double-mariage-de-ses-filles-en-1793",
      "image": "recit/la-ferriere.jpg",
      "legende": "La croix de la Noë, à La Ferrière, en 2019",
      "credit": "GFreihalter, CC BY-SA 3.0, Wikimedia Commons",
-     "credit_url": "https://commons.wikimedia.org/wiki/File:La_Ferri%C3%A8re_(C%C3%B4tes-d%E2%80%99Armor)_Croix_de_la_No%C3%AB_800.jpg"
+     "credit_url": "https://commons.wikimedia.org/wiki/File:La_Ferri%C3%A8re_(C%C3%B4tes-d%E2%80%99Armor)_Croix_de_la_No%C3%AB_800.jpg",
+     "confiance": "a_verifier",
+     "sources": [
+      {
+       "document": "Décès de René Le Bescon, La Ferrière (relevé Généarmor)",
+       "date": "1er mai 1793",
+       "archives": "Généarmor",
+       "lien": "https://genearmor.cotesdarmor.fr/deces/personne/660404"
+      },
+      {
+       "document": "Mariage de Mathurin Le Goff et Yvonne Le Bescon, La Ferrière (relevé Généarmor)",
+       "date": "8 mai 1793",
+       "archives": "Généarmor",
+       "lien": "https://genearmor.cotesdarmor.fr/mariage/personne/225831"
+      },
+      {
+       "document": "Mariage de Joseph Le Goff et Marie Le Bescon, La Ferrière (relevé Généarmor)",
+       "date": "8 mai 1793",
+       "archives": "Généarmor",
+       "lien": "https://genearmor.cotesdarmor.fr/mariage/personne/225830"
+      }
+     ]
     },
     {
      "sosa": 107,
      "titre": "Mathurine Cadoret perd six enfants en sept ans, de 1824 à 1831",
      "texte": "Elle a neuf enfants à La Ferrière. Mathurine meurt en juillet 1824, Yvonne en mai 1829, Marie Julienne en janvier 1830, François en février 1830, à cinq jours. Marie Louise et Joseph meurent à douze jours d’écart, en août 1831. Honorée, l’ancêtre de Sébastien, a sept ans. D’après le relevé Généarmor : l’acte lui-même n’a pas encore été lu.",
-     "document": "Mariage de Joseph Jouet et Mathurine Cadoret, La Ferrière, 8 novembre 1819 (relevé Généarmor)",
-     "lien": "https://genearmor.cotesdarmor.fr/mariage/personne/225972",
      "cle": "mathurine-cadoret-perd-six-enfants-en-sept-ans-de-1824-a-1831",
      "image": "recit/registre.jpg",
-     "legende": "Dessin fait par une intelligence artificielle pour évoquer l’époque. Ce n’est ni la famille, ni un lieu réel."
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l’époque. Ce n’est ni la famille, ni un lieu réel.",
+     "confiance": "a_verifier",
+     "sources": [
+      {
+       "document": "Mariage de Joseph Jouet et Mathurine Cadoret, La Ferrière (relevé Généarmor)",
+       "date": "8 novembre 1819",
+       "archives": "Généarmor",
+       "lien": "https://genearmor.cotesdarmor.fr/mariage/personne/225972"
+      },
+      {
+       "document": "Naissance d’Honorée Jouet, La Ferrière (relevé Généarmor)",
+       "date": "18 février 1824",
+       "archives": "Généarmor",
+       "lien": "https://genearmor.cotesdarmor.fr/naissance/personne/1874588"
+      },
+      {
+       "document": "Décès de six enfants Jouet, La Ferrière (relevé Généarmor)",
+       "date": "1824 à 1831",
+       "archives": "Généarmor"
+      }
+     ]
     },
     {
      "sosa": 45,
      "titre": "Les parents d’Aimé Hue perdent quatre enfants avant sa naissance, de 1864 à 1866",
      "texte": "À Merdrignac, Jean Marie Hue et Julienne Crambert perdent un enfant sans prénom en avril 1864, un autre en avril 1865, Aimée en février 1866 et Victoire en octobre 1866. Aimé naît le 16 mai 1867. Les quatre décès viennent du relevé Généarmor, la naissance est lue dans l’acte.",
-     "document": "Acte de naissance, Merdrignac, 17 mai 1867, n°40, vue 21 (archives des Côtes-d’Armor)",
-     "lien": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1867/N/",
      "cle": "les-parents-d-aime-hue-perdent-quatre-enfants-avant-sa-naissance-de-1864-a-1866",
      "image": "recit/archives.jpg",
-     "legende": "Dessin fait par une intelligence artificielle pour évoquer l’époque. Ce n’est ni la famille, ni un lieu réel."
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l’époque. Ce n’est ni la famille, ni un lieu réel.",
+     "confiance": "a_verifier",
+     "sources": [
+      {
+       "document": "Naissance d’Aimé Hue, n°40, Merdrignac",
+       "date": "17 mai 1867",
+       "archives": "Archives départementales des Côtes-d’Armor",
+       "lien": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1867/N/"
+      },
+      {
+       "document": "Décès de quatre enfants Hue, Merdrignac (relevé Généarmor)",
+       "date": "1864 à 1866",
+       "archives": "Généarmor"
+      }
+     ]
     },
     {
      "sosa": 91,
      "titre": "Louise Jamet perd ses deux parents en quelques jours, en janvier 1803",
      "texte": "Elle a treize ans. Son acte de mariage, à Merdrignac le 1er juillet 1813, date les deux décès du même mois de pluviôse an XI. Son mari, Joseph Crambert, est orphelin lui aussi. Il a vingt ans, et sa famille doit se réunir pour donner son accord.",
-     "document": "Acte de mariage, Merdrignac, 1er juillet 1813, n°29, vue 25 (archives des Côtes-d’Armor)",
-     "lien": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1813/M/",
      "cle": "louise-jamet-perd-ses-deux-parents-en-quelques-jours-en-janvier-1803",
      "image": "recit/ferme.jpg",
-     "legende": "Dessin fait par une intelligence artificielle pour évoquer l’époque. Ce n’est ni la famille, ni un lieu réel."
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l’époque. Ce n’est ni la famille, ni un lieu réel.",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de Joseph Crambert et Louise Jamet, n°29, Merdrignac",
+       "date": "1er juillet 1813",
+       "archives": "Archives départementales des Côtes-d’Armor",
+       "lien": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1813/M/"
+      }
+     ]
     }
    ]
   },
@@ -9767,225 +11033,506 @@
      "sosa": 80,
      "titre": "D’après son acte de mariage, Mathurin Groseil se marie à treize ans, en 1831",
      "texte": "L’acte le fait naître le 10 mars 1817. En 1863, un autre acte lui donne cinquante-sept ans : il est né vers 1806.",
-     "document": "Mariage de Mathurin François Groseil et Renée Adélaïde Tempier, 7 février 1831",
-     "lien": "actes/1831-mariage-groseil-tempier-brignac.jpg",
      "cle": "d-apres-son-acte-de-mariage-mathurin-groseil-se-marie-a-treize-ans-en-1831",
      "image": "actes/1831-mariage-groseil-tempier-brignac.jpg",
      "legende": "Mariage de Mathurin François Groseil et Renée Adélaïde Tempier, 7 février 1831",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/91"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/91",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de Mathurin François Groseil et Renée Adélaïde Tempier, Brignac",
+       "date": "7 février 1831",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/91"
+      },
+      {
+       "document": "Mariage de Louis Mathurin Groseil et Anne Marie Souasbaud, Brignac",
+       "date": "25 mai 1863",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/417"
+      }
+     ]
     },
     {
      "sosa": 5,
      "titre": "Lucienne Groseil a deux dates de décès : le 4 et le 5 mars 2022",
      "texte": "L’avis de décès dit le 4, l’INSEE dit le 5.",
-     "document": "Avis de décès de Lucienne, Ouest-France",
-     "lien": "https://avis-de-deces.ouest-france.fr/20220307/lucienne-legoff-2033041/",
      "cle": "lucienne-groseil-a-deux-dates-de-deces-le-4-et-le-5-mars-2022",
      "image": "recit/archives.jpg",
-     "legende": "Dessin fait par une intelligence artificielle pour évoquer l’époque. Ce n’est ni la famille, ni un lieu réel."
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l’époque. Ce n’est ni la famille, ni un lieu réel.",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Avis de décès de Lucienne Le Goff, née Groseil",
+       "date": "4 mars 2022",
+       "archives": "Ouest-France",
+       "lien": "https://avis-de-deces.ouest-france.fr/20220307/lucienne-legoff-2033041/"
+      },
+      {
+       "document": "Fichier des décès de l’INSEE, Lucienne Groseil",
+       "archives": "INSEE, par matchID",
+       "lien": "https://deces.matchid.io/"
+      }
+     ]
     },
     {
      "sosa": 10,
      "titre": "Joseph Groseil naît à Ménéac ou à Brignac, selon le papier",
      "texte": "Son acte de mariage, en 1925, dit Ménéac. L’INSEE, le recensement et sa fiche militaire disent Brignac.",
-     "document": "Mariage de Joseph Groseil et Léontine Hue, 5 novembre 1925",
-     "lien": "actes/1925-mariage-groseil-hue-meneac.jpg",
      "cle": "joseph-groseil-nait-a-meneac-ou-a-brignac-selon-le-papier",
      "image": "actes/1925-mariage-groseil-hue-meneac.jpg",
      "legende": "Mariage de Joseph Groseil et Léontine Hue, 5 novembre 1925",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta00a94744763417e8/daogrp/0/10"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta00a94744763417e8/daogrp/0/10",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de Joseph Groseil et Léontine Hue, Ménéac",
+       "date": "5 novembre 1925",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta00a94744763417e8/daogrp/0/10"
+      },
+      {
+       "document": "Fiche militaire de Joseph Groseil",
+       "date": "classe 1921",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta59de07597c032594/daoloc/0/1"
+      },
+      {
+       "document": "Recensement de Brignac, la Ville-ès-Moreux",
+       "date": "1931",
+       "archives": "Archives départementales du Morbihan, 6 M 63/1931",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3541741/daogrp/0/7"
+      },
+      {
+       "document": "Fichier des décès de l’INSEE, Joseph Groseil",
+       "archives": "INSEE, par matchID",
+       "lien": "https://deces.matchid.io/"
+      }
+     ]
     },
     {
      "sosa": 23,
      "titre": "Le recensement se trompe sur le lieu de naissance de Constance Courtel, en 1906",
-     "texte": "Il la dit née à Ménéac, où aucune table ne la montre. Son acte de naissance est à Merdrignac, le 10 janvier 1875.",
-     "document": "Recensement de Ménéac, 1906",
-     "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/1543408/daogrp/0/16",
+     "texte": "Il la dit née à Ménéac. Son acte de naissance est à Merdrignac, le 10 janvier 1875.",
      "cle": "constance-courtel-est-introuvable-dans-la-commune-ou-elle-serait-nee",
      "image": "recit/menec.jpg",
      "legende": "La rivière l’Hyvet à Ménéac, en 2016",
      "credit": "Pymouss, CC BY-SA 4.0, Wikimedia Commons",
-     "credit_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9n%C3%A9ac_-_Hyvet.jpg"
+     "credit_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9n%C3%A9ac_-_Hyvet.jpg",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Recensement de Ménéac",
+       "date": "1906",
+       "archives": "Archives départementales du Morbihan, 3 ES 129/1906",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/1543408/daogrp/0/16"
+      },
+      {
+       "document": "Naissance de Constance Courtel, n°5, Merdrignac",
+       "date": "10 janvier 1875",
+       "archives": "Archives départementales des Côtes-d’Armor",
+       "lien": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1875/N/"
+      }
+     ]
     },
     {
      "sosa": 29,
      "titre": "Deux Marie Louise Lenormand naissent à Iffendic la même année, en 1863",
      "texte": "L’une est fille d’un laboureur, l’autre d’un horloger. La fille de l’horloger épouse Alexis Rigourd en 1888. L’ancêtre de Sébastien est la fille du laboureur : le relevé de son mariage avec Mathurin Bouillet, en 1885, nomme ses parents.",
-     "document": "Naissance de Marie Louise Lenormand, 17 janvier 1863",
-     "lien": "actes/1863-naissance-marie-louise-lenormand-iffendic.jpg",
      "cle": "deux-marie-louise-lenormand-naissent-a-iffendic-la-meme-annee-en-1863",
      "image": "actes/1863-naissance-marie-louise-lenormand-iffendic.jpg",
      "legende": "Naissance de Marie Louise Lenormand, 17 janvier 1863",
      "credit": "Archives départementales d’Ille-et-Vilaine",
-     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265456&idfic=307541&ref=265456&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265456&idfic=307541&ref=265456&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+     "confiance": "a_verifier",
+     "sources": [
+      {
+       "document": "Naissance de Marie Louise Lenormand, Iffendic",
+       "date": "17 janvier 1863",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35133 358",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265456&idfic=307541&ref=265456&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Mariage d’Alexis Rigourd et Marie Louise Lenormand, n°17, Iffendic",
+       "date": "6 août 1888",
+       "archives": "Archives départementales d’Ille-et-Vilaine",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265407&idfic=307492&ref=265407&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Mariage de Mathurin Bouillet et Marie Louise Lenormand, Loscouët-sur-Meu (relevé Généarmor)",
+       "date": "17 mai 1885",
+       "archives": "Généarmor",
+       "lien": "https://genearmor.cotesdarmor.fr/mariage/personne/369170"
+      }
+     ]
     },
     {
      "sosa": 238,
-     "titre": "« Fils de Nihil » : le maire ne connaît pas les parents d’Alexandre Minier, en 1807",
-     "texte": "Nihil veut dire « rien » en latin. Alexandre meurt au Plessis, à Saint-Gonlay, à cinquante-huit ans. Sa seconde femme, Jeanne, déclare sa mort.",
-     "document": "Décès d’Alexandre Minier, mai 1807",
-     "lien": "actes/1807-deces-alexandre-minier-saint-gonlay.jpg",
+     "titre": "« Fils de Nihil » : l’acte ne nomme pas les parents d’Alexandre Minier, en 1807",
+     "texte": "Nihil veut dire « rien » en latin. Alexandre meurt au Plessis, à Saint-Gonlay, à cinquante-huit ans. Sa femme, Jeanne, déclare sa mort.",
      "cle": "fils-de-nihil-le-maire-ne-connait-pas-les-parents-d-alexandre-minier-en-1807",
      "image": "actes/1807-deces-alexandre-minier-saint-gonlay.jpg",
      "legende": "Décès d’Alexandre Minier, mai 1807",
      "credit": "Archives départementales d’Ille-et-Vilaine",
-     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=381576&idfic=473408&ref=381576&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=381576&idfic=473408&ref=381576&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Décès d’Alexandre Minier, Saint-Gonlay",
+       "date": "mai 1807",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35277 389",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=381576&idfic=473408&ref=381576&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      }
+     ]
     },
     {
      "sosa": 794,
      "titre": "Quatre années de Saint-Samson sont perdues : 1698, 1700, 1715 et 1731",
-     "texte": "Une note des archives remplace trois de ces registres : « Lacune définitive ». Trois actes de la famille y sont peut-être : la naissance de Vincent Michart, celle de sa fille Marie et le mariage de Gilles Glais.",
-     "document": "Registre de Saint-Samson, note « Lacune définitive » de 1715",
-     "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/516",
+     "texte": "Une note des archives remplace chacun de ces registres : « Lacune définitive ». Trois actes de la famille y sont peut-être : la naissance de Vincent Michart, celle de sa fille Marie et le mariage de Gilles Glais.",
      "cle": "quatre-annees-de-saint-samson-sont-perdues-1698-1700-1715-et-1731",
      "image": "recit/cassini.jpg",
      "legende": "Rohan et Saint-Samson sur la carte de Cassini, en 1787",
      "credit": "César-François Cassini de Thury, domaine public, Wikimedia Commons",
-     "credit_url": "https://commons.wikimedia.org/wiki/File:Cassini_Rohan.jpg"
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Cassini_Rohan.jpg",
+     "confiance": "probable",
+     "sources": [
+      {
+       "document": "Note « Lacune définitive » du registre de Saint-Samson",
+       "date": "1698",
+       "archives": "Archives départementales du Morbihan, 1 MiEC235_R01",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/417"
+      },
+      {
+       "document": "Note « Lacune définitive » du registre de Saint-Samson",
+       "date": "1700",
+       "archives": "Archives départementales du Morbihan, 1 MiEC235_R01",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/425"
+      },
+      {
+       "document": "Note « Lacune définitive » du registre de Saint-Samson",
+       "date": "1715",
+       "archives": "Archives départementales du Morbihan, 1 MiEC235_R01",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/516"
+      },
+      {
+       "document": "Note « Lacune définitive » du registre de Saint-Samson",
+       "date": "1731",
+       "archives": "Archives départementales du Morbihan, 1 MiEC235_R01",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/619"
+      }
+     ]
     },
     {
      "sosa": 11,
      "titre": "Le mariage de Léontine Hue est noté sur l’acte de naissance d’une voisine, en 1925",
      "texte": "À Ménéac, l’acte n°35 de 1902 est celui de Marie Simon, l’acte n°36 celui de Léontine Hue. Le mariage avec Joseph Groseil est écrit dans la marge du n°35. Marie Simon se retrouve avec deux maris.",
-     "document": "Le mariage de Joseph Groseil, noté sur le mauvais acte, 15 avril 1902",
-     "lien": "actes/1902-marge-mariage-groseil-meneac.jpg",
      "cle": "le-mariage-de-leontine-hue-est-note-sur-l-acte-de-naissance-d-une-voisine-en-1925",
      "image": "actes/1902-marge-mariage-groseil-meneac.jpg",
      "legende": "Le mariage de Joseph Groseil, noté sur le mauvais acte, 15 avril 1902",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta88d8a4bb060831ee/daogrp/0/172"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta88d8a4bb060831ee/daogrp/0/172",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Le mariage de Joseph Groseil, noté sur le mauvais acte, Ménéac",
+       "date": "15 avril 1902",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta88d8a4bb060831ee/daogrp/0/172"
+      },
+      {
+       "document": "Naissance de Léontine Marie Reine Hue, Ménéac",
+       "date": "16 avril 1902",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta88d8a4bb060831ee/daogrp/0/172"
+      },
+      {
+       "document": "Mariage de Joseph Groseil et Léontine Hue, Ménéac",
+       "date": "5 novembre 1925",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta00a94744763417e8/daogrp/0/10"
+      }
+     ]
     },
     {
      "sosa": 10,
      "titre": "Un autre couple signe sur l’acte de mariage de Joseph Groseil, en 1925",
-     "texte": "En bas de l’acte n°15 de Ménéac, on lit Eugénie Bazin et Joseph Gourier, mariés deux semaines plus tôt. Leurs signatures sont rayées, avec celles de leurs témoins. Joseph et Léontine signent à côté.",
-     "document": "Mariage de Joseph Groseil et Léontine Hue, 5 novembre 1925",
-     "lien": "actes/1925-mariage-groseil-hue-meneac.jpg",
+     "texte": "En bas de l’acte n°15 de Ménéac, on lit Eugénie Bazin et Joseph Gourier, mariés dans la même mairie le 19 octobre. Leurs signatures sont rayées, avec celles de leurs témoins. Joseph et Léontine signent à côté.",
      "cle": "un-autre-couple-signe-sur-l-acte-de-mariage-de-joseph-groseil-en-1925",
      "image": "actes/1925-mariage-groseil-hue-meneac.jpg",
      "legende": "Mariage de Joseph Groseil et Léontine Hue, 5 novembre 1925",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta00a94744763417e8/daogrp/0/10"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta00a94744763417e8/daogrp/0/10",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de Joseph Groseil et Léontine Hue, Ménéac",
+       "date": "5 novembre 1925",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta00a94744763417e8/daogrp/0/10"
+      },
+      {
+       "document": "Mariage de Joseph Gourier et Eugénie Bazin, n°13, Ménéac",
+       "date": "19 octobre 1925",
+       "archives": "Archives départementales du Morbihan, 4 E 129 41",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta00a94744763417e8/daogrp/0/9"
+      }
+     ]
     },
     {
      "sosa": 32,
      "titre": "Le maire donne à Pierre Le Goff la mère de sa femme, en 1904",
      "texte": "L’acte de décès de Pierre dit que sa mère est Françoise Coudray. Elle s’appelle Françoise Groseil. Coudrais est le nom de la mère de sa femme.",
-     "document": "Décès de Pierre Marie Le Goff, 18 mai 1904",
-     "lien": "actes/1904-deces-pierre-le-goff-brignac.jpg",
      "cle": "le-maire-donne-a-pierre-le-goff-la-mere-de-sa-femme-en-1904",
      "image": "actes/1904-deces-pierre-le-goff-brignac.jpg",
      "legende": "Décès de Pierre Marie Le Goff, 18 mai 1904",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/67"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/67",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Décès de Pierre Marie Le Goff, Brignac",
+       "date": "18 mai 1904",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/67"
+      },
+      {
+       "document": "Mariage de Pierre Marie Le Goff et Françoise Marie Hameon, Brignac",
+       "date": "22 novembre 1858",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/359"
+      },
+      {
+       "document": "Mariage de Joseph Marie Hameon et Mathurine Coudrais, Brignac",
+       "date": "23 mai 1828",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/60"
+      }
+     ]
     },
     {
      "sosa": 87,
      "titre": "Jeanne Chaumorcel meurt le 9 ou le 20 février 1838, selon l’acte",
      "texte": "Son acte de décès est du 20 février 1838, et il dit qu’elle est morte le jour même. L’acte de mariage de sa fille Marie Anne, en 1869, écrit le 9 février.",
-     "document": "Mariage de Joseph Marie Tempier et Marie Anne Blain, 25 juin 1869",
-     "lien": "actes/1869-mariage-tempier-blain-guilliers.jpg",
      "cle": "jeanne-chaumorcel-meurt-le-9-ou-le-20-fevrier-1838-selon-l-acte",
      "image": "actes/1869-mariage-tempier-blain-guilliers.jpg",
      "legende": "Mariage de Joseph Marie Tempier et Marie Anne Blain, 25 juin 1869",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e6c88740/daogrp/0/32"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e6c88740/daogrp/0/32",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Décès de Jeanne Chaumorcel, Guilliers",
+       "date": "20 février 1838",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e6992c92/daogrp/0/465"
+      },
+      {
+       "document": "Mariage de Joseph Marie Tempier et Marie Anne Blain, Guilliers",
+       "date": "25 juin 1869",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e6c88740/daogrp/0/32"
+      }
+     ]
     },
     {
      "sosa": 79,
      "titre": "Marie Françoise Gastard est dite majeure à vingt ans, en 1829",
      "texte": "Son acte de mariage donne sa date de naissance, mai 1808, et la dit « fille majeure ». La majorité est à vingt et un ans. Ses parents sont là et donnent leur accord.",
-     "document": "Mariage de Joseph Mathurin Androuet et Marie Françoise Gastard, 12 février 1829",
-     "lien": "actes/1829-mariage-joseph-androuet-marie-francoise-gastard-brignac.jpg",
      "cle": "marie-francoise-gastard-est-dite-majeure-a-vingt-ans-en-1829",
      "image": "actes/1829-mariage-joseph-androuet-marie-francoise-gastard-brignac.jpg",
      "legende": "Mariage de Joseph Mathurin Androuet et Marie Françoise Gastard, 12 février 1829",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/69"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/69",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de Joseph Mathurin Androuet et Marie Françoise Gastard, Brignac",
+       "date": "12 février 1829",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/69"
+      }
+     ]
     },
     {
      "sosa": 157,
      "titre": "Bibianne Guilloux meurt « le seize 1816 » : le mois manque",
      "texte": "Le maire de Brignac oublie le mois dans l’acte de mariage de son fils Joseph, en 1829.",
-     "document": "Mariage de Joseph Mathurin Androuet et Marie Françoise Gastard, 12 février 1829",
-     "lien": "actes/1829-mariage-joseph-androuet-marie-francoise-gastard-brignac.jpg",
      "cle": "bibianne-guilloux-meurt-le-seize-1816-le-mois-manque",
      "image": "actes/1829-mariage-joseph-androuet-marie-francoise-gastard-brignac.jpg",
      "legende": "Mariage de Joseph Mathurin Androuet et Marie Françoise Gastard, 12 février 1829",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/69"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/69",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de Joseph Mathurin Androuet et Marie Françoise Gastard, Brignac",
+       "date": "12 février 1829",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/69"
+      }
+     ]
     },
     {
      "sosa": 12,
      "titre": "L’acte de naissance de Mathurin Rouillard donne au père le prénom du bébé, en 1885",
      "texte": "L’employé écrit que Mathurin Marie Rouillard, vingt-six ans, vient déclarer son fils. Le père s’appelle Pierre Marie.",
-     "document": "Naissance de Mathurin Marie Rouillard, 17 janvier 1885",
-     "lien": "actes/1885-naissance-mathurin-rouillard-brehan.jpg",
      "cle": "l-acte-de-naissance-de-mathurin-rouillard-donne-au-pere-le-prenom-du-bebe-en-1885",
      "image": "actes/1885-naissance-mathurin-rouillard-brehan.jpg",
      "legende": "Naissance de Mathurin Marie Rouillard, 17 janvier 1885",
      "credit": "Archives départementales du Morbihan",
-     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaabdaf9bfc374d3f7/daogrp/0/98"
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaabdaf9bfc374d3f7/daogrp/0/98",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Naissance de Mathurin Marie Rouillard, Bréhan",
+       "date": "17 janvier 1885",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaabdaf9bfc374d3f7/daogrp/0/98"
+      },
+      {
+       "document": "Mariage de Pierre Marie Rouillard et Philomène Michard, Bréhan",
+       "date": "31 janvier 1883",
+       "archives": "Archives départementales du Morbihan",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaabdaf9bfc374d3f7/daogrp/0/25"
+      }
+     ]
     },
     {
      "sosa": 118,
      "titre": "La mère et la première femme de François Denouard changent toutes les deux de prénom, en 1849",
      "texte": "Son acte de mariage de 1822 les appelle Françoise. Son acte de décès les appelle Perrine.",
-     "document": "Décès de François Denouard, 17 décembre 1849",
-     "lien": "actes/1849-deces-francois-denouard-iffendic.jpg",
      "cle": "la-mere-et-la-premiere-femme-de-francois-denouard-changent-toutes-les-deux-de-prenom-en-1849",
      "image": "actes/1849-deces-francois-denouard-iffendic.jpg",
      "legende": "Décès de François Denouard, 17 décembre 1849",
      "credit": "Archives départementales d’Ille-et-Vilaine",
-     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265304&idfic=307389&ref=265304&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265304&idfic=307389&ref=265304&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Mariage de François Denouard et Noëlle Minier, Iffendic",
+       "date": "8 août 1822",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35133 419",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265517&idfic=307602&ref=265517&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Décès de François Denouard, Iffendic",
+       "date": "17 décembre 1849",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35133 206",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265304&idfic=307389&ref=265304&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      }
+     ]
     },
     {
      "sosa": 59,
      "titre": "Rose Denouard vieillit de onze ans en quinze ans",
      "texte": "Les recensements lui donnent vingt et un ans en 1846, vingt-sept en 1851 et trente-deux en 1861. Née en juin 1825, elle a trente-cinq ans en 1861.",
-     "document": "Recensement de la Ville Riou : Joseph Lenormand, Rose Denouard et leurs cinq enfants, 1861",
-     "lien": "actes/1861-recensement-ville-riou-iffendic.jpg",
      "cle": "rose-denouard-vieillit-de-onze-ans-en-quinze-ans",
      "image": "actes/1861-recensement-ville-riou-iffendic.jpg",
      "legende": "Recensement de la Ville Riou : Joseph Lenormand, Rose Denouard et leurs cinq enfants, 1861",
      "credit": "Archives départementales d’Ille-et-Vilaine",
-     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=543354&idfic=702867&ref=543354&appliCindoc=THOPDESC&resX=1500&resY=900&init=1&visionneuseHTML5=1"
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=543354&idfic=702867&ref=543354&appliCindoc=THOPDESC&resX=1500&resY=900&init=1&visionneuseHTML5=1",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Recensement de la Ville Riou : François et Rose Denouard, Iffendic",
+       "date": "1846",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 11 NUM 35133 3",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=543351&idfic=702861&ref=543351&appliCindoc=THOPDESC&resX=1500&resY=900&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Recensement de la Ville Riou : Joseph Lenormand et Rose Denouard, Iffendic",
+       "date": "1851",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 11 NUM 35133 4",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=543352&idfic=702863&ref=543352&appliCindoc=THOPDESC&resX=1500&resY=900&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Recensement de la Ville Riou : Joseph Lenormand, Rose Denouard et leurs cinq enfants, Iffendic",
+       "date": "1861",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 11 NUM 35133 6",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=543354&idfic=702867&ref=543354&appliCindoc=THOPDESC&resX=1500&resY=900&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Naissance de Rose Perrine Denouard, Iffendic",
+       "date": "26 juin 1825",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35133 422",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265520&idfic=307605&ref=265520&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      }
+     ]
     },
     {
      "sosa": 119,
      "titre": "Perrine Minier est domestique en 1846 et tante en 1851",
      "texte": "Elle vit dans la même maison, à la Ville Riou. Le recensement lui donne cinquante-cinq ans, puis soixante-douze ans cinq ans après. Elle porte le nom de Noëlle Minier, la mère de Rose.",
-     "document": "Recensement de la Ville Riou : Joseph Lenormand et Rose Denouard, 1851",
-     "lien": "actes/1851-recensement-ville-riou-iffendic.jpg",
      "cle": "perrine-minier-est-domestique-en-1846-et-tante-en-1851",
      "image": "actes/1851-recensement-ville-riou-iffendic.jpg",
      "legende": "Recensement de la Ville Riou : Joseph Lenormand et Rose Denouard, 1851",
      "credit": "Archives départementales d’Ille-et-Vilaine",
-     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=543352&idfic=702863&ref=543352&appliCindoc=THOPDESC&resX=1500&resY=900&init=1&visionneuseHTML5=1"
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=543352&idfic=702863&ref=543352&appliCindoc=THOPDESC&resX=1500&resY=900&init=1&visionneuseHTML5=1",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Recensement de la Ville Riou : François et Rose Denouard, Iffendic",
+       "date": "1846",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 11 NUM 35133 3",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=543351&idfic=702861&ref=543351&appliCindoc=THOPDESC&resX=1500&resY=900&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Recensement de la Ville Riou : Joseph Lenormand et Rose Denouard, Iffendic",
+       "date": "1851",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 11 NUM 35133 4",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=543352&idfic=702863&ref=543352&appliCindoc=THOPDESC&resX=1500&resY=900&init=1&visionneuseHTML5=1"
+      },
+      {
+       "document": "Naissance de Rose Perrine Denouard, Iffendic",
+       "date": "26 juin 1825",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35133 422",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265520&idfic=307605&ref=265520&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+      }
+     ]
     },
     {
      "sosa": 29,
      "titre": "En 1861, l’employé du recensement oublie une sœur de Marie Louise Lenormand",
      "texte": "Il l’ajoute plus bas, après le village suivant : Marie Sainte, six ans, « fille du n° 29 de la page précédente ».",
-     "document": "Recensement de la Ville Riou : Joseph Lenormand, Rose Denouard et leurs cinq enfants, 1861",
-     "lien": "actes/1861-recensement-ville-riou-iffendic.jpg",
      "cle": "en-1861-l-employe-du-recensement-oublie-une-soeur-de-marie-louise-lenormand",
      "image": "actes/1861-recensement-ville-riou-iffendic.jpg",
      "legende": "Recensement de la Ville Riou : Joseph Lenormand, Rose Denouard et leurs cinq enfants, 1861",
      "credit": "Archives départementales d’Ille-et-Vilaine",
-     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=543354&idfic=702867&ref=543354&appliCindoc=THOPDESC&resX=1500&resY=900&init=1&visionneuseHTML5=1"
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=543354&idfic=702867&ref=543354&appliCindoc=THOPDESC&resX=1500&resY=900&init=1&visionneuseHTML5=1",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Recensement de la Ville Riou : Joseph Lenormand, Rose Denouard et leurs cinq enfants, Iffendic",
+       "date": "1861",
+       "archives": "Archives départementales d’Ille-et-Vilaine, 11 NUM 35133 6",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=543354&idfic=702867&ref=543354&appliCindoc=THOPDESC&resX=1500&resY=900&init=1&visionneuseHTML5=1"
+      }
+     ]
     },
     {
      "sosa": 62,
      "titre": "L’acte de naissance de Marie Modeste Leray vieillit ses deux parents",
      "texte": "En 1869, il donne 43 ans à son père et 36 ans à sa mère. Leur acte de mariage donne leurs dates de naissance : ils ont 37 et 32 ans.",
-     "document": "Mariage de Pierre Leray et Anne Marie Bichon, 19 juin 1862",
-     "lien": "actes/1862-mariage-leray-bichon-arthon.jpg",
      "cle": "l-acte-de-naissance-de-marie-modeste-leray-vieillit-ses-deux-parents",
      "image": "recit/registre.jpg",
-     "legende": "Dessin fait par une intelligence artificielle pour évoquer l’époque. Ce n’est ni la famille, ni un lieu réel."
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l’époque. Ce n’est ni la famille, ni un lieu réel.",
+     "confiance": "sur",
+     "sources": [
+      {
+       "document": "Naissance de Marie Modeste Leray, Saint-Père-en-Retz",
+       "date": "5 septembre 1869",
+       "archives": "Archives départementales de Loire-Atlantique",
+       "lien": "actes/1869-naissance-marie-modeste-leray-saint-pere-en-retz.jpg"
+      },
+      {
+       "document": "Mariage de Pierre Leray et Anne Marie Bichon, Arthon-en-Retz",
+       "date": "19 juin 1862",
+       "archives": "Archives départementales de Loire-Atlantique",
+       "lien": "actes/1862-mariage-leray-bichon-arthon.jpg"
+      }
+     ]
     }
    ]
   }
