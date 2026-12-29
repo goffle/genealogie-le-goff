@@ -7466,37 +7466,51 @@
     {
      "sosa": 8,
      "titre": "Pierre Le Goff s’évade d’Allemagne dix jours avant l’armistice, en 1918",
-     "texte": "Il est fait prisonnier aux Éparges le 20 février 1915. Il s’évade le 1er novembre 1918, après plus de trois ans et huit mois de captivité. Sa fiche ne dit ni d’où, ni comment."
+     "texte": "Il est fait prisonnier aux Éparges le 20 février 1915. Il s’évade le 1er novembre 1918, après plus de trois ans et huit mois de captivité. Sa fiche ne dit ni d’où, ni comment.",
+     "document": "Fiche militaire de Pierre Le Goff, classe 1914",
+     "lien": "actes/1914-fiche-militaire-pierre-le-goff.jpg"
     },
     {
      "sosa": 8,
      "titre": "Pierre Le Goff rentre de la guerre avec un bras plus court de 3 cm",
-     "texte": "Il a été touché au bras gauche en 1915. Son épaule reste raide. En 1923, l’armée fixe son invalidité à 20 %."
+     "texte": "Il a été touché au bras gauche en 1915. Son épaule reste raide. En 1923, l’armée fixe son invalidité à 20 %.",
+     "document": "Fiche militaire de Pierre Le Goff, classe 1914",
+     "lien": "actes/1914-fiche-militaire-pierre-le-goff.jpg"
     },
     {
      "sosa": 12,
      "titre": "Mathurin Rouillard passe quatre ans et demi aux armées, sans blessure notée",
-     "texte": "Il part le 9 août 1914 et quitte les armées le 3 mars 1919. Sa division passe par la Marne, l’Artois, l’Argonne et deux fois par Verdun."
+     "texte": "Il part le 9 août 1914 et quitte les armées le 3 mars 1919. Sa division passe par la Marne, l’Artois, l’Argonne et deux fois par Verdun.",
+     "document": "Fiche militaire de Mathurin Rouillard, classe 1905",
+     "lien": "actes/1905-fiche-militaire-mathurin-rouillard.jpg"
     },
     {
      "sosa": 14,
      "titre": "Mathurin Bouillet est jugé trop faible pour la guerre, quatre ans de suite",
-     "texte": "Il est ajourné chaque année de 1915 à 1918, puis exempté en 1920."
+     "texte": "Il est ajourné chaque année de 1915 à 1918, puis exempté en 1920.",
+     "document": "Fiche militaire de Mathurin Bouillet, classe 1916",
+     "lien": "actes/1916-fiche-militaire-mathurin-bouillet.jpg"
     },
     {
      "sosa": 10,
      "titre": "Joseph Groseil, cultivateur à Brignac, part pour le Levant à vingt ans, en 1921",
-     "texte": "Il embarque à Marseille le 28 octobre 1921, pour la Syrie et le Liban. Il repart de Beyrouth le 12 décembre 1922 et rentre par la Tunisie."
+     "texte": "Il embarque à Marseille le 28 octobre 1921, pour la Syrie et le Liban. Il repart de Beyrouth le 12 décembre 1922 et rentre par la Tunisie.",
+     "document": "Fiche militaire de Joseph Groseil, classe 1921",
+     "lien": "actes/1921-fiche-militaire-joseph-groseil.jpg"
     },
     {
      "sosa": 14,
      "titre": "Les quatre arrière-grands-pères de Sébastien mesurent entre 1 m 59 et 1 m 66",
-     "texte": "Leurs fiches militaires donnent 1 m 59 pour Mathurin Rouillard, 1 m 60 pour Pierre Le Goff, 1 m 61 pour Joseph Groseil et 1 m 66 pour Mathurin Bouillet, le plus grand."
+     "texte": "Leurs fiches militaires donnent 1 m 59 pour Mathurin Rouillard, 1 m 60 pour Pierre Le Goff, 1 m 61 pour Joseph Groseil et 1 m 66 pour Mathurin Bouillet, le plus grand.",
+     "document": "Fiche militaire de Mathurin Bouillet, classe 1916",
+     "lien": "actes/1916-fiche-militaire-mathurin-bouillet.jpg"
     },
     {
      "sosa": 8,
      "titre": "Aux Éparges, il manque des outils et des sacs de terre le jour où Pierre Le Goff est pris",
-     "texte": "Le journal du 67e régiment raconte le 20 février 1915. Les Allemands reviennent par un grand boyau. Les soldats n’ont pas de quoi le boucher, alors que 600 sacs avaient été demandés la veille."
+     "texte": "Le journal du 67e régiment raconte le 20 février 1915. Les Allemands reviennent par un grand boyau. Les soldats n’ont pas de quoi le boucher, alors que 600 sacs avaient été demandés la veille.",
+     "document": "Journal du 67e régiment, 20 février 1915, 26 N 657 bis/18, images 13 et 14",
+     "lien": "https://www.memoiredeshommes.defense.gouv.fr/conflits-et-operations-2/premiere-guerre-mondiale/journaux-des-unites-engagees-dans-la-premiere-guerre-mondiale/faire-une-recherche"
     }
    ]
   },
@@ -7506,92 +7520,128 @@
     {
      "sosa": 65,
      "titre": "Françoise Groseil est orpheline à seize ans et mariée à dix-sept, en 1819",
-     "texte": "Son père meurt quand elle a deux ans. Sa mère meurt en août 1818. Huit mois plus tard, elle épouse le sabotier Pierre Le Goff, avec l’accord de son tuteur."
+     "texte": "Son père meurt quand elle a deux ans. Sa mère meurt en août 1818. Huit mois plus tard, elle épouse le sabotier Pierre Le Goff, avec l’accord de son tuteur.",
+     "document": "Mariage de Pierre Le Goff et Françoise Groseil, 19 avril 1819",
+     "lien": "actes/1819-mariage-le-goff-groseil-brignac.jpg"
     },
     {
      "sosa": 5,
      "titre": "Un Le Goff épouse une Groseil deux fois, en 1819 puis au vingtième siècle",
-     "texte": "Pierre Le Goff épouse Françoise Groseil à Brignac en 1819. Leur descendant Pierre, le grand-père de Sébastien, épouse Lucienne Groseil, née à Brignac elle aussi. Aucun acte lu ne relie les deux familles Groseil."
+     "texte": "Pierre Le Goff épouse Françoise Groseil à Brignac en 1819. Leur descendant Pierre, le grand-père de Sébastien, épouse Lucienne Groseil, née à Brignac elle aussi. Aucun acte lu ne relie les deux familles Groseil.",
+     "document": "Mariage de Pierre Le Goff et Françoise Groseil, 19 avril 1819",
+     "lien": "actes/1819-mariage-le-goff-groseil-brignac.jpg"
     },
     {
      "sosa": 18,
      "titre": "Un sabotier nommé Pierre Marie Le Goff est témoin au mariage de Prosper Sohier, en 1894",
-     "texte": "C’est sans doute l’arrière-arrière-grand-père de Sébastien, qui a le même nom et le même métier. Vingt-sept ans plus tard, son fils Pierre épouse Louise, la fille de Prosper."
+     "texte": "C’est sans doute l’arrière-arrière-grand-père de Sébastien, qui a le même nom et le même métier. Vingt-sept ans plus tard, son fils Pierre épouse Louise, la fille de Prosper.",
+     "document": "Mariage de Prosper Sohier et Françoise Sotinel, 4 juillet 1894",
+     "lien": "actes/1894-mariage-sohier-sotinel-brignac.jpg"
     },
     {
      "sosa": 33,
      "titre": "Françoise Hameon épouse un voisin, Pierre Le Goff, en 1858",
-     "texte": "Elle est née à la Touche Margla, un village de Brignac. Pierre y habite avec ses parents. La mère de Pierre y est née aussi, en 1802."
+     "texte": "Elle est née à la Touche Margla, un village de Brignac. Pierre y habite avec ses parents. La mère de Pierre y est née aussi, en 1802.",
+     "document": "Mariage de Pierre Marie Le Goff et Françoise Marie Hameon, 22 novembre 1858",
+     "lien": "actes/1858-mariage-le-goff-hameon-brignac.jpg"
     },
     {
      "sosa": 41,
      "titre": "Anne Marie Souasbaud est encore mineure quand elle se marie, en 1863",
-     "texte": "Elle a sans doute dix-huit ans : la fin de son année de naissance est cachée par la reliure du registre. Son mari, Louis Groseil, en a trente."
+     "texte": "Elle a sans doute dix-huit ans : la fin de son année de naissance est cachée par la reliure du registre. Son mari, Louis Groseil, en a trente.",
+     "document": "Mariage de Louis Mathurin Groseil et Anne Marie Souasbaud, 25 mai 1863",
+     "lien": "actes/1863-mariage-groseil-souasbaud-brignac.jpg"
     },
     {
      "sosa": 43,
      "titre": "Marie Anne Blain, domestique, se marie à trente-huit ans, en 1869",
-     "texte": "Elle épouse Joseph Tempier, un veuf de quarante-deux ans. Leur fille Anne Marie naît cinq ans plus tard."
+     "texte": "Elle épouse Joseph Tempier, un veuf de quarante-deux ans. Leur fille Anne Marie naît cinq ans plus tard.",
+     "document": "Mariage de Joseph Marie Tempier et Marie Anne Blain, 25 juin 1869",
+     "lien": "actes/1869-mariage-tempier-blain-guilliers.jpg"
     },
     {
      "sosa": 49,
      "titre": "Marie Anne Rouillard épouse un Rouillard, en 1854",
-     "texte": "Le père de son mari, Yves, et le sien, Mathurin, sont nés dans le même village de Bréhan, Quenvray, à cinq jours d’écart : les 6 et 11 juillet 1795. Leurs pères, Jean et Joseph, ne sont pas frères. Un cousinage plus ancien reste possible."
+     "texte": "Le père de son mari, Yves, et le sien, Mathurin, sont nés dans le même village de Bréhan, Quenvray, à cinq jours d’écart : les 6 et 11 juillet 1795. Leurs pères, Jean et Joseph, ne sont pas frères. Un cousinage plus ancien reste possible.",
+     "document": "Mariage de Louis Marie Rouillard et Marie Anne Rouillard, 31 décembre 1854",
+     "lien": "actes/1854-mariage-rouillard-rouillard-credin.jpg"
     },
     {
      "sosa": 118,
      "titre": "François Denouard, veuf de cinquante et un ans, épouse Noëlle Minier, trente ans, en 1822",
-     "texte": "Leur fille Rose naît trois ans plus tard, quand il a cinquante-quatre ans. Il assiste au mariage de Rose en 1846. Il meurt en 1849, à soixante-dix-neuf ans. Son acte de décès lui en donne quatre-vingt-deux."
+     "texte": "Leur fille Rose naît trois ans plus tard, quand il a cinquante-quatre ans. Il assiste au mariage de Rose en 1846. Il meurt en 1849, à soixante-dix-neuf ans. Son acte de décès lui en donne quatre-vingt-deux.",
+     "document": "Mariage de François Denouard et Noëlle Minier, 8 août 1822",
+     "lien": "actes/1822-mariage-denouard-minier-iffendic.jpg"
     },
     {
      "sosa": 117,
      "titre": "Jeanne Perrine Odye se marie à vingt et un ans avec Jean Lenormand, trente-huit ans, en 1816",
-     "texte": "Elle meurt en 1830, à trente-cinq ans. Leur fils Joseph Guillaume a dix ans."
+     "texte": "Elle meurt en 1830, à trente-cinq ans. Leur fils Joseph Guillaume a dix ans.",
+     "document": "Mariage de Jean Lenormand et Jeanne Perrine Odye, 23 juin 1816",
+     "lien": "actes/1816-mariage-lenormand-odye-iffendic.jpg"
     },
     {
      "sosa": 200,
      "titre": "Trois couples d’ancêtres se marient à Bréhan la même année, en 1781",
-     "texte": "Jérôme Michard et Marie Raulo le 6 février, Joseph Chatel et Mathurine Le Texier le 21 février, Jean Rouillard et Yvonne Briand le 17 septembre. Les enfants des deux premiers couples se marient ensemble trente ans plus tard."
+     "texte": "Jérôme Michard et Marie Raulo le 6 février, Joseph Chatel et Mathurine Le Texier le 21 février, Jean Rouillard et Yvonne Briand le 17 septembre. Les enfants des deux premiers couples se marient ensemble trente ans plus tard.",
+     "document": "Mariage de Jérôme Michard et Marie Raulo, 6 février 1781",
+     "lien": "actes/1781-mariage-michard-raulo-brehan.jpg"
     },
     {
      "sosa": 199,
      "titre": "Il faut un décret de justice pour marier Anne Boschet, en 1784",
-     "texte": "Elle a 22 ans, elle est mineure et son père est mort. La juridiction donne son accord le 16 février. Elle épouse Gilles Glais à Bréhan le même jour."
+     "texte": "Elle a 22 ans, elle est mineure et son père est mort. La juridiction donne son accord le 16 février. Elle épouse Gilles Glais à Bréhan le même jour.",
+     "document": "Mariage de Gilles Glais et Anne Boschet, 16 février 1784",
+     "lien": "actes/1784-mariage-glais-boschet-brehan.jpg"
     },
     {
      "sosa": 396,
      "titre": "Hyacinthe Glais se marie à quinze ans, en 1751",
-     "texte": "L’acte lui donne « environ seize ans », comme à sa femme Marie Michart. Il est né le 12 mars 1735 : il les aura un mois plus tard. C’est le 16 février. Leur fils Gilles se marie aussi un 16 février, trente-trois ans plus tard."
+     "texte": "L’acte lui donne « environ seize ans », comme à sa femme Marie Michart. Il est né le 12 mars 1735 : il les aura un mois plus tard. C’est le 16 février. Leur fils Gilles se marie aussi un 16 février, trente-trois ans plus tard.",
+     "document": "Mariage de Hyacinthe Glais et Marie Michart, 16 février 1751",
+     "lien": "actes/1751-mariage-glais-michart-saint-samson.jpg"
     },
     {
      "sosa": 8,
      "titre": "Pierre Le Goff vit chez sa belle-mère à la Corbinais, en 1931",
-     "texte": "Le recensement de 1931 met Françoise Sotinel à la tête de la maison, à la Corbinais. Son gendre Pierre Le Goff et sa fille Louise habitent avec elle."
+     "texte": "Le recensement de 1931 met Françoise Sotinel à la tête de la maison, à la Corbinais. Son gendre Pierre Le Goff et sa fille Louise habitent avec elle.",
+     "document": "Recensement de Brignac, 1931",
+     "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3541741"
     },
     {
      "sosa": 48,
      "titre": "Louis Marie Rouillard se marie le 31 décembre, en 1854",
-     "texte": "L’acte dit à une heure de l’après-midi, à Crédin. D’autres couples se marient plus tôt ou plus tard : sept heures du matin en 1858, six heures du soir en 1846."
+     "texte": "L’acte dit à une heure de l’après-midi, à Crédin. D’autres couples se marient plus tôt ou plus tard : sept heures du matin en 1858, six heures du soir en 1846.",
+     "document": "Mariage de Louis Marie Rouillard et Marie Anne Rouillard, 31 décembre 1854",
+     "lien": "actes/1854-mariage-rouillard-rouillard-credin.jpg"
     },
     {
      "sosa": 116,
      "titre": "Marie Hervault, la seconde femme de Jean Lenormand, épouse ensuite Pierre Odye",
-     "texte": "En 1846, le recensement les montre à la Ville Jehan. Ils élèvent les enfants de Jean, mort neuf ans plus tôt, et leur fille Marie, six ans."
+     "texte": "En 1846, le recensement les montre à la Ville Jehan. Ils élèvent les enfants de Jean, mort neuf ans plus tôt, et leur fille Marie, six ans.",
+     "document": "Recensement de la Ville Jehan : Joseph Lenormand, 1846",
+     "lien": "actes/1846-recensement-ville-jehan-iffendic.jpg"
     },
     {
      "sosa": 58,
      "titre": "Joseph Lenormand et Rose Denouard s’installent chez le père de la mariée",
-     "texte": "En 1846, Joseph vit à la Ville Jehan et Rose à la Ville Riou, avec son père François. Ils se marient en juillet. En 1851, le couple habite la Ville Riou."
+     "texte": "En 1846, Joseph vit à la Ville Jehan et Rose à la Ville Riou, avec son père François. Ils se marient en juillet. En 1851, le couple habite la Ville Riou.",
+     "document": "Recensement de la Ville Riou : François et Rose Denouard, 1846",
+     "lien": "actes/1846-recensement-ville-riou-iffendic.jpg"
     },
     {
      "sosa": 31,
      "titre": "Marie Modeste Leray se marie à Paris quatorze mois avant la naissance de sa fille",
-     "texte": "Le 14 février 1903, elle épouse Mathurin Guéhenneux, garçon grainetier, né à Ploërmel. L’acte de naissance de sa fille, en avril 1904, ne parle pas de lui et dit que le père n’est pas nommé."
+     "texte": "Le 14 février 1903, elle épouse Mathurin Guéhenneux, garçon grainetier, né à Ploërmel. L’acte de naissance de sa fille, en avril 1904, ne parle pas de lui et dit que le père n’est pas nommé.",
+     "document": "Mariage de Mathurin Guéhenneux et Marie Modeste Leray, 14 février 1903",
+     "lien": "actes/1903-mariage-guehenneux-leray-paris-15e.jpg"
     },
     {
      "sosa": 63,
      "titre": "Anne Bichon passe chez le notaire pour le mariage de sa fille",
-     "texte": "Sa fille a 33 ans et vit à Paris. Sa mère, blanchisseuse à la Sicaudais, donne son accord devant le notaire de Vue, le 16 décembre 1902."
+     "texte": "Sa fille a 33 ans et vit à Paris. Sa mère, blanchisseuse à la Sicaudais, donne son accord devant le notaire de Vue, le 16 décembre 1902.",
+     "document": "Mariage de Mathurin Guéhenneux et Marie Modeste Leray, 14 février 1903",
+     "lien": "actes/1903-mariage-guehenneux-leray-paris-15e.jpg"
     }
    ]
   },
@@ -7601,62 +7651,86 @@
     {
      "sosa": 128,
      "titre": "Le dernier fils de Mathurin Le Goff naît onze semaines après la mort de son père, en 1806",
-     "texte": "Mathurin meurt à Illifaut le 12 mars 1806. Sa veuve, Yvonne Le Bescon, a environ trente-quatre ans. L’enfant s’appelle Jean François."
+     "texte": "Mathurin meurt à Illifaut le 12 mars 1806. Sa veuve, Yvonne Le Bescon, a environ trente-quatre ans. L’enfant s’appelle Jean François.",
+     "document": "Naissance de Jean François Le Goff, 30 mai 1806",
+     "lien": "actes/1806-naissance-jean-francois-le-goff-brignac.jpg"
     },
     {
      "sosa": 15,
      "titre": "Jeanne Leray naît à Paris en 1904, sa mère la reconnaît neuf ans plus tard",
-     "texte": "Sa mère est domestique. L’acte de naissance dit que le père n’est pas nommé. Elle reconnaît sa fille le 9 décembre 1913, à la mairie du 12e arrondissement."
+     "texte": "Sa mère est domestique. L’acte de naissance dit que le père n’est pas nommé. Elle reconnaît sa fille le 9 décembre 1913, à la mairie du 12e arrondissement.",
+     "document": "Reconnaissance de Jeanne Leray par sa mère, 9 décembre 1913",
+     "lien": "actes/1913-reconnaissance-jeanne-leray-paris-12e.jpg"
     },
     {
      "sosa": 43,
      "titre": "Marie Anne Blain a sa fille Anne Marie à quarante-trois ans, en 1874",
-     "texte": "Marie Anne est née le 22 juillet 1830. Anne Marie naît à Guilliers le 6 juillet 1874."
+     "texte": "Marie Anne est née le 22 juillet 1830. Anne Marie naît à Guilliers le 6 juillet 1874.",
+     "document": "Mariage de Joseph Marie Tempier et Marie Anne Blain, 25 juin 1869",
+     "lien": "actes/1869-mariage-tempier-blain-guilliers.jpg"
     },
     {
      "sosa": 66,
      "titre": "Au moins huit ancêtres sont nés sous le calendrier de la Révolution",
-     "texte": "Marie Jeanne Briand naît le 21 prairial an II, Yves Rouillard le 18 messidor an III, Françoise Groseil le 29 pluviôse an X et Joseph Hameon le 13 floréal an XIII. Pour nous, c’est juin 1794, juillet 1795, février 1802 et mai 1805."
+     "texte": "Marie Jeanne Briand naît le 21 prairial an II, Yves Rouillard le 18 messidor an III, Françoise Groseil le 29 pluviôse an X et Joseph Hameon le 13 floréal an XIII. Pour nous, c’est juin 1794, juillet 1795, février 1802 et mai 1805.",
+     "document": "Naissance d’Yves Rouillard, 7 juillet 1795",
+     "lien": "actes/1795-naissance-yves-rouillard-brehan.jpg"
     },
     {
      "sosa": 394,
      "titre": "Joseph Nicolazo présente sa petite-fille à la mairie, en 1794",
-     "texte": "Il a 53 ans et vient de Couesquelan, à Saint-Samson. L’acte de Bréhan le nomme « grand père de l’enfant »."
+     "texte": "Il a 53 ans et vient de Couesquelan, à Saint-Samson. L’acte de Bréhan le nomme « grand père de l’enfant ».",
+     "document": "Naissance de Guillemette Mathurine Rouillard, 25 février 1794",
+     "lien": "actes/1794-naissance-guillemette-rouillard-brehan.jpg"
     },
     {
      "sosa": 795,
      "titre": "Olive Herpe est veuve enceinte à environ vingt-trois ans, en 1714",
-     "texte": "Pierre Busson, son premier mari, meurt neuf mois après leur mariage. Leur fils Vincent naît trois mois plus tard. Elle épouse Vincent Michart en 1719."
+     "texte": "Pierre Busson, son premier mari, meurt neuf mois après leur mariage. Leur fils Vincent naît trois mois plus tard. Elle épouse Vincent Michart en 1719.",
+     "document": "Baptême de Vincent Busson, fils d’Olive Herpe, 15 novembre 1714",
+     "lien": "actes/1714-bapteme-vincent-busson-saint-samson.jpg"
     },
     {
      "sosa": 11,
      "titre": "Trois générations de Groseil vivent à la Ville-ès-Moreux, en 1931",
-     "texte": "Le recensement y montre Louis Groseil et sa femme Marie Tempier, puis leur fils Joseph et sa femme Léontine Hue, avec leur petite fille."
+     "texte": "Le recensement y montre Louis Groseil et sa femme Marie Tempier, puis leur fils Joseph et sa femme Léontine Hue, avec leur petite fille.",
+     "document": "Recensement de Brignac, 1931",
+     "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3541741"
     },
     {
      "sosa": 39,
      "titre": "La même famille vit à la Corbinais, à Brignac, de 1808 à 1931",
-     "texte": "Marie Françoise Gastard y naît en 1808. Son père Guillaume y meurt en 1858. Sa fille Marie Louise Androuet y naît en 1838 et y meurt en 1910. Prosper Sohier, le gendre de Marie Louise, y meurt en 1928. En 1931, Pierre Le Goff y vit avec sa belle-mère."
+     "texte": "Marie Françoise Gastard y naît en 1808. Son père Guillaume y meurt en 1858. Sa fille Marie Louise Androuet y naît en 1838 et y meurt en 1910. Prosper Sohier, le gendre de Marie Louise, y meurt en 1928. En 1931, Pierre Le Goff y vit avec sa belle-mère.",
+     "document": "Naissance de Marie Françoise Gastard, 2 mai 1808",
+     "lien": "actes/1808-naissance-marie-francoise-gastard-brignac.jpg"
     },
     {
      "sosa": 15,
      "titre": "Jeanne Leray naît chez la sage-femme, 11 rue Focillon, à Paris, en 1904",
-     "texte": "C’est la sage-femme, Elisabeth Evrard, cinquante-huit ans, qui déclare la naissance. Les deux témoins sont une artiste, Louise Cuvinot, et une ménagère, Marie Ragel."
+     "texte": "C’est la sage-femme, Elisabeth Evrard, cinquante-huit ans, qui déclare la naissance. Les deux témoins sont une artiste, Louise Cuvinot, et une ménagère, Marie Ragel.",
+     "document": "Naissance de Jeanne Leray, 2 mai 1904",
+     "lien": "actes/1904-naissance-jeanne-leray-paris.jpg"
     },
     {
      "sosa": 100,
      "titre": "François Marie Michard a pour parrain son cousin notaire, qui avait environ dix ans",
-     "texte": "François Marie Anne Guillemot est notaire à Bréhan. En 1811, à trente-neuf ans, il est témoin au mariage de son filleul, qui en a vingt-huit."
+     "texte": "François Marie Anne Guillemot est notaire à Bréhan. En 1811, à trente-neuf ans, il est témoin au mariage de son filleul, qui en a vingt-huit.",
+     "document": "Mariage de François Marie Michard et Jeanne Louise Chatel, 19 février 1811",
+     "lien": "actes/1811-mariage-michard-chatel-brehan.jpg"
     },
     {
      "sosa": 29,
      "titre": "Marie Louise Lenormand a pour parrain un oncle né d’un second mariage",
-     "texte": "Jean Lenormand a vingt-huit ans en 1863. Il est né après la mort de Jeanne Odye, la première femme de son père. En 1861, le recensement le dit fils de Marie Hervault, la seconde femme : c’est un demi-frère de Joseph."
+     "texte": "Jean Lenormand a vingt-huit ans en 1863. Il est né après la mort de Jeanne Odye, la première femme de son père. En 1861, le recensement le dit fils de Marie Hervault, la seconde femme : c’est un demi-frère de Joseph.",
+     "document": "Naissance de Marie Louise Lenormand, 17 janvier 1863",
+     "lien": "actes/1863-naissance-marie-louise-lenormand-iffendic.jpg"
     },
     {
      "sosa": 31,
      "titre": "Marie Modeste Leray naît dans la ferme de sa grand-mère, à la Boisserpière",
-     "texte": "Sa grand-mère, Anne Hamon, y vit avec ses parents quand elle se marie, en 1834. Marie Modeste y naît en 1869, trente-cinq ans plus tard."
+     "texte": "Sa grand-mère, Anne Hamon, y vit avec ses parents quand elle se marie, en 1834. Marie Modeste y naît en 1869, trente-cinq ans plus tard.",
+     "document": "Naissance de Marie Modeste Leray, 5 septembre 1869",
+     "lien": "actes/1869-naissance-marie-modeste-leray-saint-pere-en-retz.jpg"
     }
    ]
   },
@@ -7666,47 +7740,65 @@
     {
      "sosa": 64,
      "titre": "Cinq Pierre Le Goff de suite, de 1796 à 1926",
-     "texte": "Ils naissent en 1796, 1830, 1863, 1894 et 1926. Le père de Sébastien, Jean-Pierre, garde la moitié du prénom."
+     "texte": "Ils naissent en 1796, 1830, 1863, 1894 et 1926. Le père de Sébastien, Jean-Pierre, garde la moitié du prénom.",
+     "document": "Naissance de Pierre Le Goff, juillet 1796",
+     "lien": "actes/1796-naissance-pierre-le-goff-brignac.jpg"
     },
     {
      "sosa": 3512,
      "titre": "Un autre Sébastien dans l’arbre, né vers 1599",
-     "texte": "Sébastien Chausson naît sous Henri IV. C’est le plus ancien ancêtre daté de l’arbre, et le seul autre Sébastien. Ces dates viennent d’un arbre d’amateur, pas d’un acte."
+     "texte": "Sébastien Chausson naît sous Henri IV. C’est le plus ancien ancêtre daté de l’arbre, et le seul autre Sébastien. Ces dates viennent d’un arbre d’amateur, pas d’un acte.",
+     "document": "Arbre de Patricia Henry, publié sur Geneanet",
+     "lien": "https://gw.geneanet.org/fanou77?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
     },
     {
      "sosa": 132,
      "titre": "Julien Hameon signe au mariage de son fils, en 1828, les mariés ne savent pas",
-     "texte": "Julien est laboureur à Merdrignac. Il signe l’acte de sa main. Son fils Joseph et sa belle-fille Mathurine Coudrais déclarent ne pas savoir."
+     "texte": "Julien est laboureur à Merdrignac. Il signe l’acte de sa main. Son fils Joseph et sa belle-fille Mathurine Coudrais déclarent ne pas savoir.",
+     "document": "Mariage de Joseph Marie Hameon et Mathurine Coudrais, 23 mai 1828",
+     "lien": "actes/1828-mariage-hameon-coudrais-brignac.jpg"
     },
     {
      "sosa": 41,
      "titre": "Souasbaud, Soisbaut, Soibeaux ou Soibaud, selon l’acte",
-     "texte": "C’est la même Anne Marie. Son nom change entre son mariage et celui de son fils Louis. Son père est « Soisbaut » en 1867. Elle est « Soibaud » en 1904."
+     "texte": "C’est la même Anne Marie. Son nom change entre son mariage et celui de son fils Louis. Son père est « Soisbaut » en 1867. Elle est « Soibaud » en 1904.",
+     "document": "Mariage de Louis Mathurin Groseil et Anne Marie Souasbaud, 25 mai 1863",
+     "lien": "actes/1863-mariage-groseil-souasbaud-brignac.jpg"
     },
     {
      "sosa": 200,
      "titre": "Les deux pères signent au mariage de 1811, pas les mariés",
-     "texte": "François Marie Michard épouse Jeanne Louise Chatel à Bréhan. L’acte dit que les pères, Jérôme Michard et Joseph Chatel, ont signé. Les époux et leurs mères ont déclaré ne pas savoir."
+     "texte": "François Marie Michard épouse Jeanne Louise Chatel à Bréhan. L’acte dit que les pères, Jérôme Michard et Joseph Chatel, ont signé. Les époux et leurs mères ont déclaré ne pas savoir.",
+     "document": "Mariage de François Marie Michard et Jeanne Louise Chatel, 19 février 1811",
+     "lien": "actes/1811-mariage-michard-chatel-brehan.jpg"
     },
     {
      "sosa": 78,
      "titre": "Joseph Androuet et son beau-père signent au mariage de 1829",
-     "texte": "Marie Françoise Gastard, la mariée, déclare ne pas savoir signer. Neuf ans plus tard, les deux hommes signent encore à la naissance de Marie Louise."
+     "texte": "Marie Françoise Gastard, la mariée, déclare ne pas savoir signer. Neuf ans plus tard, les deux hommes signent encore à la naissance de Marie Louise.",
+     "document": "Mariage de Joseph Mathurin Androuet et Marie Françoise Gastard, 12 février 1829",
+     "lien": "actes/1829-mariage-joseph-androuet-marie-francoise-gastard-brignac.jpg"
     },
     {
      "sosa": 118,
      "titre": "François Denouard dit ne pas savoir signer en 1803 et en 1825, il signe en 1834",
-     "texte": "En 1803, il déclare la mort de son père Eustache. En 1825, il déclare la naissance de sa fille Rose. En 1834, il déclare la mort de sa femme Noëlle Minier et écrit « Denouard » en bas de l’acte."
+     "texte": "En 1803, il déclare la mort de son père Eustache. En 1825, il déclare la naissance de sa fille Rose. En 1834, il déclare la mort de sa femme Noëlle Minier et écrit « Denouard » en bas de l’acte.",
+     "document": "Décès de Noëlle Minier, 10 mars 1834",
+     "lien": "actes/1834-deces-noelle-minier-iffendic.jpg"
     },
     {
      "sosa": 21,
      "titre": "Anne Marie Tempier signe « Madame Groseil » le jour même de son mariage, en 1900",
-     "texte": "Elle épouse Louis Groseil à Brignac, le 28 mai. Son mari signe à côté d’elle. Son cousin Désiré Tempier, garde champêtre, signe aussi."
+     "texte": "Elle épouse Louis Groseil à Brignac, le 28 mai. Son mari signe à côté d’elle. Son cousin Désiré Tempier, garde champêtre, signe aussi.",
+     "document": "Mariage de Louis Henri Groseil et Anne Marie Tempier, 28 mai 1900",
+     "lien": "actes/1900-mariage-groseil-tempier-brignac.jpg"
     },
     {
      "sosa": 31,
      "titre": "En 1904, Marie Modeste Leray est inscrite sous un autre prénom",
-     "texte": "L’acte de naissance de sa fille l’appelle Jeanne et lui donne 32 ans. Elle en a 34. Elle donne son vrai prénom en 1913."
+     "texte": "L’acte de naissance de sa fille l’appelle Jeanne et lui donne 32 ans. Elle en a 34. Elle donne son vrai prénom en 1913.",
+     "document": "Naissance de Jeanne Leray, 2 mai 1904",
+     "lien": "actes/1904-naissance-jeanne-leray-paris.jpg"
     }
    ]
   },
@@ -7716,42 +7808,58 @@
     {
      "sosa": 16,
      "titre": "Les Le Goff sont sabotiers pendant quatre générations",
-     "texte": "Mathurin l’est déjà à Brignac en 1796. Son fils, son petit-fils et son arrière-petit-fils, tous les trois nommés Pierre, le sont après lui. Le suivant, né en 1894, est cultivateur."
+     "texte": "Mathurin l’est déjà à Brignac en 1796. Son fils, son petit-fils et son arrière-petit-fils, tous les trois nommés Pierre, le sont après lui. Le suivant, né en 1894, est cultivateur.",
+     "document": "Naissance de Pierre Le Goff, juillet 1796",
+     "lien": "actes/1796-naissance-pierre-le-goff-brignac.jpg"
     },
     {
      "sosa": 37,
      "titre": "Louise Uguet tient un cabaret au bourg de Brignac, son mari est bottier",
-     "texte": "Elle meurt vers trente-huit ans, en janvier 1864. Son fils Prosper a quatre ans."
+     "texte": "Elle meurt vers trente-huit ans, en janvier 1864. Son fils Prosper a quatre ans.",
+     "document": "Décès de Louise Uguet, 12 janvier 1864",
+     "lien": "actes/1864-deces-louise-uguet-brignac.jpg"
     },
     {
      "sosa": 129,
      "titre": "Yvonne Le Bescon file la laine ou le lin pour vivre",
-     "texte": "L’acte la dit filandière. Elle est veuve d’un sabotier, Mathurin Le Goff, depuis 1806."
+     "texte": "L’acte la dit filandière. Elle est veuve d’un sabotier, Mathurin Le Goff, depuis 1806.",
+     "document": "Mariage de Pierre Le Goff et Françoise Groseil, 19 avril 1819",
+     "lien": "actes/1819-mariage-le-goff-groseil-brignac.jpg"
     },
     {
      "sosa": 17,
      "titre": "Jeanne Lemarchand est cuisinière dans un château quand elle épouse un sabotier, en 1893",
-     "texte": "Elle travaille au château de la Salle, à Sérent. Elle a vingt-six ans et vient de Landéhen, dans les Côtes-d’Armor. Pierre Marie Le Goff est sabotier au bourg de Brignac."
+     "texte": "Elle travaille au château de la Salle, à Sérent. Elle a vingt-six ans et vient de Landéhen, dans les Côtes-d’Armor. Pierre Marie Le Goff est sabotier au bourg de Brignac.",
+     "document": "Mariage de Pierre Marie Le Goff et Jeanne Marie Françoise Lemarchand, 18 juillet 1893",
+     "lien": "actes/1893-mariage-le-goff-lemarchand-serent.jpg"
     },
     {
      "sosa": 158,
      "titre": "Guillaume Gastard, laboureur, meurt rentier, en 1858",
-     "texte": "Il est cultivateur à la Corbinais en 1808, à la naissance de sa fille. Il est encore laboureur en 1838. Son acte de décès, à soixante-quatorze ans, le dit rentier."
+     "texte": "Il est cultivateur à la Corbinais en 1808, à la naissance de sa fille. Il est encore laboureur en 1838. Son acte de décès, à soixante-quatorze ans, le dit rentier.",
+     "document": "Décès de Guillaume Gastard, 8 août 1858",
+     "lien": "actes/1858-deces-guillaume-gastard-brignac.jpg"
     },
     {
      "sosa": 128,
      "titre": "Une femme sabotière à la Ville Derré, en 1796",
-     "texte": "Suzanne Le Bescon, vingt-deux ans, est témoin d’une naissance chez les Le Goff. L’acte range tout le monde parmi les sabotiers, elle aussi."
+     "texte": "Suzanne Le Bescon, vingt-deux ans, est témoin d’une naissance chez les Le Goff. L’acte range tout le monde parmi les sabotiers, elle aussi.",
+     "document": "Naissance de Pierre Le Goff, juillet 1796",
+     "lien": "actes/1796-naissance-pierre-le-goff-brignac.jpg"
     },
     {
      "sosa": 36,
      "titre": "Désiré Sohier est bottier, et tient aussi l’auberge et le tabac de Brignac",
-     "texte": "L’acte de décès de sa femme, en 1864, le dit aubergiste et buraliste. Il est bottier en 1859 et en 1894."
+     "texte": "L’acte de décès de sa femme, en 1864, le dit aubergiste et buraliste. Il est bottier en 1859 et en 1894.",
+     "document": "Décès de Louise Uguet, 12 janvier 1864",
+     "lien": "actes/1864-deces-louise-uguet-brignac.jpg"
     },
     {
      "sosa": 17,
      "titre": "Un gendarme et un cordonnier sont témoins au mariage de Pierre Marie Le Goff, en 1893",
-     "texte": "Le gendarme est le frère de la mariée, en poste à Villedieu, dans la Manche. Le cordonnier, Louis Chérel, est le beau-frère du marié."
+     "texte": "Le gendarme est le frère de la mariée, en poste à Villedieu, dans la Manche. Le cordonnier, Louis Chérel, est le beau-frère du marié.",
+     "document": "Mariage de Pierre Marie Le Goff et Jeanne Marie Françoise Lemarchand, 18 juillet 1893",
+     "lien": "actes/1893-mariage-le-goff-lemarchand-serent.jpg"
     }
    ]
   },
@@ -7761,67 +7869,93 @@
     {
      "sosa": 3511,
      "titre": "Jeanne Bazin meurt vers quatre-vingt-quinze ans, en 1733",
-     "texte": "C’est l’âge le plus élevé de l’arbre. Isidore Rouillard, le grand-père de Sébastien, arrive deuxième : quatre-vingt-douze ans. Les dates de Jeanne viennent d’un arbre d’amateur, pas d’un acte."
+     "texte": "C’est l’âge le plus élevé de l’arbre. Isidore Rouillard, le grand-père de Sébastien, arrive deuxième : quatre-vingt-douze ans. Les dates de Jeanne viennent d’un arbre d’amateur, pas d’un acte.",
+     "document": "Arbre de Patricia Henry, publié sur Geneanet",
+     "lien": "https://gw.geneanet.org/fanou77?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
     },
     {
      "sosa": 1750,
      "titre": "Au moins six couples de l’arbre meurent la même année",
-     "texte": "Pierre Marie Le Goff et Jeanne Lemarchand en 1935, d’après leurs actes. Et avant eux, d’après un arbre d’amateur : Henri Goueche et Yvonne Louedon en 1708, Yves Glay et Marie Angoujart en 1724, Joseph Chausson et Françoise Glay en 1743, Louis Collet et Jeanne Cherel en 1761, Jacques Quinio et Anne Collet en 1775."
+     "texte": "Pierre Marie Le Goff et Jeanne Lemarchand en 1935, d’après leurs actes. Et avant eux, d’après un arbre d’amateur : Henri Goueche et Yvonne Louedon en 1708, Yves Glay et Marie Angoujart en 1724, Joseph Chausson et Françoise Glay en 1743, Louis Collet et Jeanne Cherel en 1761, Jacques Quinio et Anne Collet en 1775.",
+     "document": "Arbre de Patricia Henry, publié sur Geneanet",
+     "lien": "https://gw.geneanet.org/fanou77?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
     },
     {
      "sosa": 206,
      "titre": "À Bréhan, le curé note la sécheresse de 1785 et la misère qui suit",
-     "texte": "Il compte 135 enterrements dans l’année. Il écrit : « une sécheresse extraordinaire pendant le printemps & l’été qui a fait manquer les bleds ». Michel Briand et Louise Chevé, mariés là deux ans plus tard, sont de la paroisse."
+     "texte": "Il compte 135 enterrements dans l’année. Il écrit : « une sécheresse extraordinaire pendant le printemps & l’été qui a fait manquer les bleds ». Michel Briand et Louise Chevé, mariés là deux ans plus tard, sont de la paroisse.",
+     "document": "Registre de Bréhan, note du curé à la fin de 1785",
+     "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/209"
     },
     {
      "sosa": 192,
      "titre": "En 1786, le curé de Bréhan écrit que « la misère a occasionné bien des morts »",
-     "texte": "Il compte 130 enterrements et aucune épidémie. Jean Rouillard et Yvonne Briand vivent à Bréhan. Leur fille Marie Françoise est baptisée le 8 janvier 1787."
+     "texte": "Il compte 130 enterrements et aucune épidémie. Jean Rouillard et Yvonne Briand vivent à Bréhan. Leur fille Marie Françoise est baptisée le 8 janvier 1787.",
+     "document": "Registre de Bréhan, note du curé à la fin de 1786",
+     "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/234"
     },
     {
      "sosa": 396,
      "titre": "Hyacinthe Glais est enterré dans l’église de Saint-Samson, en 1784",
-     "texte": "Il meurt au village de la Brousse, à « cinquante et quelques années ». Son fils Gilles est là : il s’est marié huit mois plus tôt."
+     "texte": "Il meurt au village de la Brousse, à « cinquante et quelques années ». Son fils Gilles est là : il s’est marié huit mois plus tôt.",
+     "document": "Sépulture de Hyacinthe Glais, 20 octobre 1784",
+     "lien": "actes/1784-sepulture-hyacinthe-glais-saint-samson.jpg"
     },
     {
      "sosa": 1589,
      "titre": "Françoise Robert est enterrée le jour du baptême de son petit-fils, en 1721",
-     "texte": "Elle meurt le 1er septembre, à environ soixante ans. Le 2, son fils Vincent Michart est à son enterrement. Le même jour, il fait baptiser son fils Mathurin dans la même église."
+     "texte": "Elle meurt le 1er septembre, à environ soixante ans. Le 2, son fils Vincent Michart est à son enterrement. Le même jour, il fait baptiser son fils Mathurin dans la même église.",
+     "document": "Sépulture de Françoise Robert et baptême de son petit-fils, 2 septembre 1721",
+     "lien": "actes/1721-sepulture-robert-bapteme-michart-saint-samson.jpg"
     },
     {
      "sosa": 33,
      "titre": "Françoise Hameon meurt deux jours après sa fille, en janvier 1871",
-     "texte": "L’enfant s’appelle Marie Joseph. L’acte dit qu’elle a vécu deux minutes, le 15 janvier. Françoise meurt le 17, à trente-six ans. Les deux actes se suivent sur la même page. Son fils Pierre Marie a sept ans."
+     "texte": "L’enfant s’appelle Marie Joseph. L’acte dit qu’elle a vécu deux minutes, le 15 janvier. Françoise meurt le 17, à trente-six ans. Les deux actes se suivent sur la même page. Son fils Pierre Marie a sept ans.",
+     "document": "Décès de Françoise Hameon, 17 janvier 1871",
+     "lien": "actes/1871-deces-francoise-hameon-brignac.jpg"
     },
     {
      "sosa": 16,
      "titre": "Pierre Marie Le Goff meurt vingt-sept jours après sa femme, en 1935",
-     "texte": "Jeanne Lemarchand meurt le 3 novembre 1935, Pierre Marie le 30. Ils étaient mariés depuis quarante-deux ans. Leur fils Pierre déclare la mort de son père et signe."
+     "texte": "Jeanne Lemarchand meurt le 3 novembre 1935, Pierre Marie le 30. Ils étaient mariés depuis quarante-deux ans. Leur fils Pierre déclare la mort de son père et signe.",
+     "document": "Décès de Pierre Marie Le Goff, 30 novembre 1935",
+     "lien": "actes/1935-deces-pierre-marie-le-goff-brignac.jpg"
     },
     {
      "sosa": 20,
      "titre": "Louis Groseil perd sa belle-mère et sa mère en trois mois, en 1904",
-     "texte": "Marie Anne Blain meurt le 22 janvier, Anne Marie Souasbaud le 23 avril. Toutes les deux meurent à Coëffero, à Brignac. Louis déclare les deux décès et signe les deux actes."
+     "texte": "Marie Anne Blain meurt le 22 janvier, Anne Marie Souasbaud le 23 avril. Toutes les deux meurent à Coëffero, à Brignac. Louis déclare les deux décès et signe les deux actes.",
+     "document": "Décès d’Anne Marie Souasbaud, 23 avril 1904",
+     "lien": "actes/1904-deces-anne-souasbaud-brignac.jpg"
     },
     {
      "sosa": 40,
      "titre": "Louis Mathurin Groseil enterre ses deux beaux-parents à la Noë Bénard",
-     "texte": "Il déclare la mort de Joseph Souasbaud en 1867, puis celle de Marie Rose Marivin en 1885. Il meurt au même endroit, en 1901."
+     "texte": "Il déclare la mort de Joseph Souasbaud en 1867, puis celle de Marie Rose Marivin en 1885. Il meurt au même endroit, en 1901.",
+     "document": "Décès de Marie Rose Marivin, 3 octobre 1885",
+     "lien": "actes/1885-deces-marie-rose-marivin-brignac.jpg"
     },
     {
      "sosa": 18,
      "titre": "Prosper Sohier perd un fils de trois mois, en 1903",
-     "texte": "L’enfant porte son prénom. Il meurt à la Corbinais le 16 juin. Prosper meurt au même endroit vingt-cinq ans plus tard, et son gendre Pierre Le Goff déclare sa mort."
+     "texte": "L’enfant porte son prénom. Il meurt à la Corbinais le 16 juin. Prosper meurt au même endroit vingt-cinq ans plus tard, et son gendre Pierre Le Goff déclare sa mort.",
+     "document": "Décès de Prosper Sohier, trois mois, 16 juin 1903",
+     "lien": "actes/1903-deces-prosper-sohier-fils-brignac.jpg"
     },
     {
      "sosa": 58,
      "titre": "Joseph Lenormand perd sa mère à dix ans et son père à dix-sept",
-     "texte": "Jeanne Odye meurt en mars 1830, Jean Lenormand en avril 1837. Les deux meurent à la Ville Jehan, à Iffendic, où Joseph est né."
+     "texte": "Jeanne Odye meurt en mars 1830, Jean Lenormand en avril 1837. Les deux meurent à la Ville Jehan, à Iffendic, où Joseph est né.",
+     "document": "Décès de Jean Lenormand, 8 avril 1837",
+     "lien": "actes/1837-deces-jean-lenormand-iffendic.jpg"
     },
     {
      "sosa": 126,
      "titre": "Joseph Bichon est orphelin à 5 ans",
-     "texte": "Son père meurt en janvier 1812 et sa mère en février 1816. Il se marie à 24 ans, en 1834."
+     "texte": "Son père meurt en janvier 1812 et sa mère en février 1816. Il se marie à 24 ans, en 1834.",
+     "document": "Mariage de Joseph Bichon et Anne Marie Françoise Hamon, 16 juin 1834",
+     "lien": "actes/1834-mariage-bichon-hamon-saint-pere-en-retz.jpg"
     }
    ]
   },
@@ -7831,97 +7965,135 @@
     {
      "sosa": 80,
      "titre": "D’après son acte de mariage, Mathurin Groseil se marie à treize ans, en 1831",
-     "texte": "L’acte le fait naître le 10 mars 1817. En 1863, un autre acte lui donne cinquante-sept ans : il est né vers 1806."
+     "texte": "L’acte le fait naître le 10 mars 1817. En 1863, un autre acte lui donne cinquante-sept ans : il est né vers 1806.",
+     "document": "Mariage de Mathurin François Groseil et Renée Adélaïde Tempier, 7 février 1831",
+     "lien": "actes/1831-mariage-groseil-tempier-brignac.jpg"
     },
     {
      "sosa": 5,
      "titre": "Lucienne Groseil a deux dates de décès : le 4 et le 5 mars 2022",
-     "texte": "L’avis de décès dit le 4, l’INSEE dit le 5."
+     "texte": "L’avis de décès dit le 4, l’INSEE dit le 5.",
+     "document": "Avis de décès de Lucienne, Ouest-France",
+     "lien": "https://avis-de-deces.ouest-france.fr/20220307/lucienne-legoff-2033041/"
     },
     {
      "sosa": 10,
      "titre": "Joseph Groseil naît à Ménéac ou à Brignac, selon le papier",
-     "texte": "Son acte de mariage, en 1925, dit Ménéac. L’INSEE, le recensement et sa fiche militaire disent Brignac."
+     "texte": "Son acte de mariage, en 1925, dit Ménéac. L’INSEE, le recensement et sa fiche militaire disent Brignac.",
+     "document": "Mariage de Joseph Groseil et Léontine Hue, 5 novembre 1925",
+     "lien": "actes/1925-mariage-groseil-hue-meneac.jpg"
     },
     {
      "sosa": 23,
      "titre": "Constance Courtel est introuvable dans la commune où elle serait née",
-     "texte": "Le recensement de 1906 la dit née à Ménéac. Les tables de naissance de la commune ne la montrent pas."
+     "texte": "Le recensement de 1906 la dit née à Ménéac. Les tables de naissance de la commune ne la montrent pas.",
+     "document": "Recensement de Ménéac, 1906",
+     "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/1543408/daogrp/0/16"
     },
     {
      "sosa": 29,
      "titre": "Deux Marie Louise Lenormand naissent à Iffendic la même année, en 1863",
-     "texte": "L’une est fille d’un laboureur, l’autre d’un horloger. La fille de l’horloger épouse Alexis Rigourd en 1888. L’ancêtre de Sébastien, femme de Mathurin Bouillet, est donc la fille du laboureur."
+     "texte": "L’une est fille d’un laboureur, l’autre d’un horloger. La fille de l’horloger épouse Alexis Rigourd en 1888. L’ancêtre de Sébastien, femme de Mathurin Bouillet, est donc la fille du laboureur.",
+     "document": "Naissance de Marie Louise Lenormand, 17 janvier 1863",
+     "lien": "actes/1863-naissance-marie-louise-lenormand-iffendic.jpg"
     },
     {
      "sosa": 238,
      "titre": "« Fils de Nihil » : le maire ne connaît pas les parents d’Alexandre Minier, en 1807",
-     "texte": "Nihil veut dire « rien » en latin. Alexandre meurt au Plessis, à Saint-Gonlay, à cinquante-huit ans. Sa seconde femme, Jeanne, déclare sa mort."
+     "texte": "Nihil veut dire « rien » en latin. Alexandre meurt au Plessis, à Saint-Gonlay, à cinquante-huit ans. Sa seconde femme, Jeanne, déclare sa mort.",
+     "document": "Décès d’Alexandre Minier, mai 1807",
+     "lien": "actes/1807-deces-alexandre-minier-saint-gonlay.jpg"
     },
     {
      "sosa": 794,
      "titre": "Quatre années de Saint-Samson sont perdues : 1698, 1700, 1715 et 1731",
-     "texte": "Une note des archives remplace trois de ces registres : « Lacune définitive ». Trois actes de la famille y sont peut-être : la naissance de Vincent Michart, celle de sa fille Marie et le mariage de Gilles Glais."
+     "texte": "Une note des archives remplace trois de ces registres : « Lacune définitive ». Trois actes de la famille y sont peut-être : la naissance de Vincent Michart, celle de sa fille Marie et le mariage de Gilles Glais.",
+     "document": "Registre de Saint-Samson, note « Lacune définitive » de 1715",
+     "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/516"
     },
     {
      "sosa": 11,
      "titre": "Le mariage de Léontine Hue est noté sur l’acte de naissance d’une voisine, en 1925",
-     "texte": "À Ménéac, l’acte n°35 de 1902 est celui de Marie Simon, l’acte n°36 celui de Léontine Hue. Le mariage avec Joseph Groseil est écrit dans la marge du n°35. Marie Simon se retrouve avec deux maris."
+     "texte": "À Ménéac, l’acte n°35 de 1902 est celui de Marie Simon, l’acte n°36 celui de Léontine Hue. Le mariage avec Joseph Groseil est écrit dans la marge du n°35. Marie Simon se retrouve avec deux maris.",
+     "document": "Le mariage de Joseph Groseil, noté sur le mauvais acte, 15 avril 1902",
+     "lien": "actes/1902-marge-mariage-groseil-meneac.jpg"
     },
     {
      "sosa": 10,
      "titre": "Un autre couple signe sur l’acte de mariage de Joseph Groseil, en 1925",
-     "texte": "En bas de l’acte n°15 de Ménéac, on lit Eugénie Bazin et Joseph Gourier, mariés deux semaines plus tôt. Leurs signatures sont rayées, avec celles de leurs témoins. Joseph et Léontine signent à côté."
+     "texte": "En bas de l’acte n°15 de Ménéac, on lit Eugénie Bazin et Joseph Gourier, mariés deux semaines plus tôt. Leurs signatures sont rayées, avec celles de leurs témoins. Joseph et Léontine signent à côté.",
+     "document": "Mariage de Joseph Groseil et Léontine Hue, 5 novembre 1925",
+     "lien": "actes/1925-mariage-groseil-hue-meneac.jpg"
     },
     {
      "sosa": 32,
      "titre": "Le maire donne à Pierre Le Goff la mère de sa femme, en 1904",
-     "texte": "L’acte de décès de Pierre dit que sa mère est Françoise Coudray. Elle s’appelle Françoise Groseil. Coudrais est le nom de la mère de sa femme."
+     "texte": "L’acte de décès de Pierre dit que sa mère est Françoise Coudray. Elle s’appelle Françoise Groseil. Coudrais est le nom de la mère de sa femme.",
+     "document": "Décès de Pierre Marie Le Goff, 18 mai 1904",
+     "lien": "actes/1904-deces-pierre-le-goff-brignac.jpg"
     },
     {
      "sosa": 87,
      "titre": "Jeanne Chaumorcel meurt le 9 ou le 20 février 1838, selon l’acte",
-     "texte": "Son acte de décès est du 20 février 1838, et il dit qu’elle est morte le jour même. L’acte de mariage de sa fille Marie Anne, en 1869, écrit le 9 février."
+     "texte": "Son acte de décès est du 20 février 1838, et il dit qu’elle est morte le jour même. L’acte de mariage de sa fille Marie Anne, en 1869, écrit le 9 février.",
+     "document": "Mariage de Joseph Marie Tempier et Marie Anne Blain, 25 juin 1869",
+     "lien": "actes/1869-mariage-tempier-blain-guilliers.jpg"
     },
     {
      "sosa": 79,
      "titre": "Marie Françoise Gastard est dite majeure à vingt ans, en 1829",
-     "texte": "Son acte de mariage donne sa date de naissance, mai 1808, et la dit « fille majeure ». La majorité est à vingt et un ans. Ses parents sont là et donnent leur accord."
+     "texte": "Son acte de mariage donne sa date de naissance, mai 1808, et la dit « fille majeure ». La majorité est à vingt et un ans. Ses parents sont là et donnent leur accord.",
+     "document": "Mariage de Joseph Mathurin Androuet et Marie Françoise Gastard, 12 février 1829",
+     "lien": "actes/1829-mariage-joseph-androuet-marie-francoise-gastard-brignac.jpg"
     },
     {
      "sosa": 157,
      "titre": "Bibianne Guilloux meurt « le seize 1816 » : le mois manque",
-     "texte": "Le maire de Brignac oublie le mois dans l’acte de mariage de son fils Joseph, en 1829."
+     "texte": "Le maire de Brignac oublie le mois dans l’acte de mariage de son fils Joseph, en 1829.",
+     "document": "Mariage de Joseph Mathurin Androuet et Marie Françoise Gastard, 12 février 1829",
+     "lien": "actes/1829-mariage-joseph-androuet-marie-francoise-gastard-brignac.jpg"
     },
     {
      "sosa": 12,
      "titre": "L’acte de naissance de Mathurin Rouillard donne au père le prénom du bébé, en 1885",
-     "texte": "L’employé écrit que Mathurin Marie Rouillard, vingt-six ans, vient déclarer son fils. Le père s’appelle Pierre Marie."
+     "texte": "L’employé écrit que Mathurin Marie Rouillard, vingt-six ans, vient déclarer son fils. Le père s’appelle Pierre Marie.",
+     "document": "Naissance de Mathurin Marie Rouillard, 17 janvier 1885",
+     "lien": "actes/1885-naissance-mathurin-rouillard-brehan.jpg"
     },
     {
      "sosa": 118,
      "titre": "La mère et la première femme de François Denouard changent toutes les deux de prénom, en 1849",
-     "texte": "Son acte de mariage de 1822 les appelle Françoise. Son acte de décès les appelle Perrine."
+     "texte": "Son acte de mariage de 1822 les appelle Françoise. Son acte de décès les appelle Perrine.",
+     "document": "Décès de François Denouard, 17 décembre 1849",
+     "lien": "actes/1849-deces-francois-denouard-iffendic.jpg"
     },
     {
      "sosa": 59,
      "titre": "Rose Denouard vieillit de onze ans en quinze ans",
-     "texte": "Les recensements lui donnent vingt et un ans en 1846, vingt-sept en 1851 et trente-deux en 1861. Née en juin 1825, elle a trente-cinq ans en 1861."
+     "texte": "Les recensements lui donnent vingt et un ans en 1846, vingt-sept en 1851 et trente-deux en 1861. Née en juin 1825, elle a trente-cinq ans en 1861.",
+     "document": "Recensement de la Ville Riou : Joseph Lenormand, Rose Denouard et leurs cinq enfants, 1861",
+     "lien": "actes/1861-recensement-ville-riou-iffendic.jpg"
     },
     {
      "sosa": 119,
      "titre": "Perrine Minier est domestique en 1846 et tante en 1851",
-     "texte": "Elle vit dans la même maison, à la Ville Riou. Le recensement lui donne cinquante-cinq ans, puis soixante-douze ans cinq ans après. Elle porte le nom de Noëlle Minier, la mère de Rose."
+     "texte": "Elle vit dans la même maison, à la Ville Riou. Le recensement lui donne cinquante-cinq ans, puis soixante-douze ans cinq ans après. Elle porte le nom de Noëlle Minier, la mère de Rose.",
+     "document": "Recensement de la Ville Riou : Joseph Lenormand et Rose Denouard, 1851",
+     "lien": "actes/1851-recensement-ville-riou-iffendic.jpg"
     },
     {
      "sosa": 29,
      "titre": "En 1861, l’employé du recensement oublie une sœur de Marie Louise Lenormand",
-     "texte": "Il l’ajoute plus bas, après le village suivant : Marie Sainte, six ans, « fille du n° 29 de la page précédente »."
+     "texte": "Il l’ajoute plus bas, après le village suivant : Marie Sainte, six ans, « fille du n° 29 de la page précédente ».",
+     "document": "Recensement de la Ville Riou : Joseph Lenormand, Rose Denouard et leurs cinq enfants, 1861",
+     "lien": "actes/1861-recensement-ville-riou-iffendic.jpg"
     },
     {
      "sosa": 62,
      "titre": "L’acte de naissance de Marie Modeste Leray vieillit ses deux parents",
-     "texte": "En 1869, il donne 43 ans à son père et 36 ans à sa mère. Leur acte de mariage donne leurs dates de naissance : ils ont 37 et 32 ans."
+     "texte": "En 1869, il donne 43 ans à son père et 36 ans à sa mère. Leur acte de mariage donne leurs dates de naissance : ils ont 37 et 32 ans.",
+     "document": "Mariage de Pierre Leray et Anne Marie Bichon, 19 juin 1862",
+     "lien": "actes/1862-mariage-leray-bichon-arthon.jpg"
     }
    ]
   }
