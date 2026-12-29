@@ -3640,6 +3640,10 @@
    "lieu_deces": "Bréhan, Morbihan",
    "sources": [
     {
+     "nom": "Acte de baptême, Bréhan, 8 novembre 1758 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8a5451bc325efc95/daogrp/0/592"
+    },
+    {
      "nom": "Acte de mariage, Bréhan, 17 septembre 1781 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/50"
     },
@@ -3657,10 +3661,10 @@
     }
    ],
    "mariage": "17 septembre 1781 à Bréhan, Morbihan",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Laboureur, mort en 1797",
    "metier": "laboureur",
-   "note": "Son acte de mariage lui donne « vingt deux » ans, sous une tache : cela va avec la naissance de 1758 que donne l’arbre. Son acte de décès lui donne 44 ans, au lieu de 38. Il habite Quenvray, à Bréhan, en 1795. Il meurt à Penhouët, le matin de la veille de l’acte. Son frère Guillaume déclare le décès."
+   "note": "Il naît à Quenvray, à Bréhan. Son acte de décès lui donne 44 ans, au lieu de 38. Il habite toujours Quenvray en 1795. Il meurt à Penhouët, le matin de la veille de l’acte. Son frère Guillaume déclare le décès."
   },
   {
    "sosa": 193,
@@ -3668,9 +3672,13 @@
    "nom": "Briand",
    "naissance": "6 avril 1764",
    "lieu_naissance": "Saint-Étienne-du-Gué-de-l'Isle, Côtes-d'Armor",
-   "deces": "4 novembre 1838",
+   "deces": "4 novembre 1837",
    "lieu_deces": "Bréhan, Morbihan",
    "sources": [
+    {
+     "nom": "Acte de décès, Bréhan, 5 novembre 1837, n°66 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtac35f3befa2f4bcce/daogrp/0/313"
+    },
     {
      "nom": "Acte de mariage, Bréhan, 17 septembre 1781 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/50"
@@ -3688,9 +3696,9 @@
      "url": "https://gw.geneanet.org/vincentlaunay56?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
     }
    ],
-   "preuve": "recoupe",
-   "bref": "Née à Saint-Étienne-du-Gué-de-l'Isle",
-   "note": "Son acte de mariage lui donne 18 ans, en 1781. L’acte de naissance d’Yves, en 1795, la nomme comme sa mère. Ses dates de naissance et de mort viennent d’un arbre, pas d’un acte."
+   "preuve": "acte",
+   "bref": "Morte à Bréhan, chez son frère Jean",
+   "note": "Elle meurt à la métairie de Couëtuhan, vers dix heures du soir, veuve de Jean Rouillard. Son fils Yves déclare le décès. L’acte nomme ses parents, lui donne 75 ans et la dit née à Bréhan. L’arbre la fait naître à Saint-Étienne-du-Gué-de-l’Isle, sans acte lu, et mourir un an plus tard, en 1838 : c’est une erreur."
   },
   {
    "sosa": 196,
@@ -4889,6 +4897,22 @@
    "lieu_naissance": "Bréhan, Morbihan",
    "sources": [
     {
+     "nom": "Acte de baptême de son fils Jean, Bréhan, 8 novembre 1758 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8a5451bc325efc95/daogrp/0/592"
+    },
+    {
+     "nom": "Acte de mariage, Crédin, 16 janvier 1747 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta932e5336c6cd7b05/daogrp/0/89"
+    },
+    {
+     "nom": "Acte de sépulture, Bréhan, 1er août 1762 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtacfe85e18739470c7/daogrp/0/31"
+    },
+    {
+     "nom": "Acte de baptême, Bréhan, 17 septembre 1723 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6df843f6b8a224b5/daogrp/0/214"
+    },
+    {
      "nom": "Acte de mariage, Bréhan, 17 septembre 1781 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/50"
     },
@@ -4902,9 +4926,9 @@
     }
    ],
    "mariage": "16 janvier 1747 à Crédin, Morbihan",
-   "preuve": "recoupe",
-   "bref": "Né à Bréhan",
-   "note": "L’acte de mariage de son fils, en 1781, et son acte de décès, en 1797, prouvent son nom. Le reste vient d’un arbre, pas d’un acte."
+   "preuve": "acte",
+   "bref": "De Quenvray, à Bréhan",
+   "note": "Le baptême de son fils Jean, en 1758, prouve la filiation. L’acte de naissance de 1723 est peut-être le sien : un Jean Rouillard, fils de Pierre, naît ce jour-là au village de Saint-Samson, à Bréhan. Un doute reste. En 1747, le curé de Crédin le dit majeur, alors que ce Jean-là aurait 23 ans, et la majorité est à 25 ans."
   },
   {
    "sosa": 385,
@@ -4915,6 +4939,18 @@
    "deces": "31 juillet 1762",
    "lieu_deces": "Bréhan, Morbihan",
    "sources": [
+    {
+     "nom": "Acte de baptême de son fils Jean, Bréhan, 8 novembre 1758 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8a5451bc325efc95/daogrp/0/592"
+    },
+    {
+     "nom": "Acte de mariage, Crédin, 16 janvier 1747 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta932e5336c6cd7b05/daogrp/0/89"
+    },
+    {
+     "nom": "Acte de sépulture, Bréhan, 1er août 1762 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtacfe85e18739470c7/daogrp/0/31"
+    },
     {
      "nom": "Acte de mariage, Bréhan, 17 septembre 1781 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/50"
@@ -4928,9 +4964,9 @@
      "url": "https://gw.geneanet.org/vincentlaunay56?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
     }
    ],
-   "preuve": "recoupe",
-   "bref": "Née à Crédin",
-   "note": "Elle est déjà morte au mariage de son fils, en 1781. Les actes écrivent son nom « Le Ray » ou « Le Rays ». Le reste vient d’un arbre, pas d’un acte."
+   "preuve": "acte",
+   "bref": "Morte subitement, vers 42 ans",
+   "note": "Son père Olivier est présent à son mariage. Elle meurt « subitement » à Quenvray, et son mari est à l’enterrement. L’âge donné, environ 42 ans, va avec une naissance vers 1720. Les actes de Bréhan écrivent son nom « Le Ray »."
   },
   {
    "sosa": 386,
@@ -4941,6 +4977,14 @@
    "deces": "avant 1781",
    "sources": [
     {
+     "nom": "Acte de mariage, Bréhan, 8 janvier 1760 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8a5451bc325efc95/daogrp/0/646"
+    },
+    {
+     "nom": "Acte de baptême, Bréhan, 2 octobre 1728 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6df843f6b8a224b5/daogrp/0/319"
+    },
+    {
      "nom": "Acte de mariage, Bréhan, 17 septembre 1781 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/50"
     },
@@ -4950,9 +4994,9 @@
     }
    ],
    "mariage": "8 janvier 1760 à Bréhan, Morbihan",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Né à Bréhan",
-   "note": "L’acte de mariage de sa fille, en 1781, prouve son nom et dit qu’il est déjà mort. Le reste vient d’un arbre, pas d’un acte."
+   "note": "Son acte de mariage nomme ses parents, comme son acte de baptême. Il est déjà mort au mariage de sa fille, en 1781."
   },
   {
    "sosa": 387,
@@ -4964,6 +5008,14 @@
    "lieu_deces": "Plumieux, Côtes-d'Armor",
    "sources": [
     {
+     "nom": "Acte de mariage, Bréhan, 8 janvier 1760 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8a5451bc325efc95/daogrp/0/646"
+    },
+    {
+     "nom": "Acte de baptême, Bréhan, 16 février 1737 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8a5451bc325efc95/daogrp/0/125"
+    },
+    {
      "nom": "Acte de mariage, Bréhan, 17 septembre 1781 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/50"
     },
@@ -4972,9 +5024,9 @@
      "url": "https://gw.geneanet.org/vincentlaunay56?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Née à Bréhan",
-   "note": "Elle assiste au mariage de sa fille en 1781. Ses dates viennent d’un arbre, pas d’un acte."
+   "note": "Elle est baptisée le lendemain de sa naissance. À son mariage, elle a 22 ans et son père est mort : il lui faut une décision de justice. Elle assiste au mariage de sa fille en 1781. Sa date de mort vient d’un arbre, pas d’un acte."
   },
   {
    "sosa": 392,
@@ -6094,13 +6146,26 @@
    "lieu_deces": "Bréhan, Morbihan",
    "sources": [
     {
+     "nom": "Acte de mariage, Bréhan, 8 février 1720 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6df843f6b8a224b5/daogrp/0/160"
+    },
+    {
+     "nom": "Acte de baptême de Jean, Bréhan, 17 septembre 1723 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6df843f6b8a224b5/daogrp/0/214"
+    },
+    {
+     "nom": "Acte de sépulture, Bréhan, 30 avril 1753 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8a5451bc325efc95/daogrp/0/455"
+    },
+    {
      "nom": "Arbre de Vincent Launay (Geneanet)",
      "url": "https://gw.geneanet.org/vincentlaunay56?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
     }
    ],
-   "mariage": "8 avril 1720 à Bréhan, Morbihan",
-   "preuve": "arbre",
-   "bref": "Mort vers 65 ans, né sous Louis XIV"
+   "mariage": "8 février 1720 à Bréhan, Morbihan",
+   "preuve": "recoupe",
+   "bref": "Père probable de Jean Rouillard",
+   "note": "Il se marie et meurt à Bréhan, vers 65 ans. Il a un fils Jean en 1723. Aucun acte ne dit que ce Jean est bien le mari de Jeanne Le Roy : l’arbre le dit, et les dates le permettent. L’arbre place le mariage en avril 1720 ; l’acte dit février. L’année 1688 vient de l’arbre."
   },
   {
    "sosa": 769,
@@ -6109,12 +6174,110 @@
    "naissance": "1695",
    "sources": [
     {
+     "nom": "Acte de mariage, Bréhan, 8 février 1720 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6df843f6b8a224b5/daogrp/0/160"
+    },
+    {
+     "nom": "Acte de baptême de Jean, Bréhan, 17 septembre 1723 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6df843f6b8a224b5/daogrp/0/214"
+    },
+    {
      "nom": "Arbre de Vincent Launay (Geneanet)",
      "url": "https://gw.geneanet.org/vincentlaunay56?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
     }
    ],
-   "preuve": "arbre",
-   "bref": "Mère de Jean Rouillard"
+   "preuve": "recoupe",
+   "bref": "Mère probable de Jean Rouillard",
+   "note": "Les actes écrivent son nom « Chereu ». Elle a un fils Jean en 1723. Aucun acte ne dit que ce Jean est bien le mari de Jeanne Le Roy. L’année 1695 vient de l’arbre."
+  },
+  {
+   "sosa": 770,
+   "prenoms": "Olivier",
+   "nom": "Le Roy",
+   "deces": "après janvier 1747",
+   "sources": [
+    {
+     "nom": "Acte de mariage de sa fille Jeanne, Crédin, 16 janvier 1747 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta932e5336c6cd7b05/daogrp/0/89"
+    }
+   ],
+   "preuve": "acte",
+   "bref": "Père de Jeanne Le Roy",
+   "note": "Il est présent au mariage de sa fille, à Crédin. L’acte l’appelle « père de la fille »."
+  },
+  {
+   "sosa": 772,
+   "prenoms": "Yves",
+   "nom": "Briand",
+   "deces": "avant janvier 1760",
+   "sources": [
+    {
+     "nom": "Acte de baptême de son fils Pierre, Bréhan, 2 octobre 1728 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6df843f6b8a224b5/daogrp/0/319"
+    },
+    {
+     "nom": "Acte de mariage de Pierre Briand et Michelle Rouvray, Bréhan, 8 janvier 1760 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8a5451bc325efc95/daogrp/0/646"
+    }
+   ],
+   "preuve": "acte",
+   "bref": "Père de Pierre Briand",
+   "note": "L’acte de baptême de son fils écrit son nom « Brient ». Il est déjà mort au mariage de ce fils."
+  },
+  {
+   "sosa": 773,
+   "prenoms": "Yvonne",
+   "nom": "Phélipot",
+   "sources": [
+    {
+     "nom": "Acte de baptême de son fils Pierre, Bréhan, 2 octobre 1728 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6df843f6b8a224b5/daogrp/0/319"
+    },
+    {
+     "nom": "Acte de mariage de Pierre Briand et Michelle Rouvray, Bréhan, 8 janvier 1760 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8a5451bc325efc95/daogrp/0/646"
+    }
+   ],
+   "preuve": "acte",
+   "bref": "Mère de Pierre Briand",
+   "note": "L’acte de mariage de son fils écrit son nom « Philippot »."
+  },
+  {
+   "sosa": 774,
+   "prenoms": "Julien",
+   "nom": "Rouvray",
+   "deces": "avant janvier 1760",
+   "sources": [
+    {
+     "nom": "Acte de baptême de sa fille Michelle, Bréhan, 16 février 1737 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8a5451bc325efc95/daogrp/0/125"
+    },
+    {
+     "nom": "Acte de mariage de Pierre Briand et Michelle Rouvray, Bréhan, 8 janvier 1760 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8a5451bc325efc95/daogrp/0/646"
+    }
+   ],
+   "preuve": "acte",
+   "bref": "Père de Michelle Rouvray",
+   "note": "Il est déjà mort au mariage de sa fille. Il habite une métairie de Bréhan en 1737 ; son nom reste difficile à lire."
+  },
+  {
+   "sosa": 775,
+   "prenoms": "Anne",
+   "nom": "Bochet",
+   "sources": [
+    {
+     "nom": "Acte de baptême de sa fille Michelle, Bréhan, 16 février 1737 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8a5451bc325efc95/daogrp/0/125"
+    },
+    {
+     "nom": "Acte de mariage de Pierre Briand et Michelle Rouvray, Bréhan, 8 janvier 1760 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8a5451bc325efc95/daogrp/0/646"
+    }
+   ],
+   "preuve": "acte",
+   "bref": "Mère de Michelle Rouvray",
+   "note": "Le baptême et le mariage de sa fille la nomment."
   },
   {
    "sosa": 792,
@@ -9741,6 +9904,41 @@
        "lien": "https://genearmor.cotesdarmor.fr/naissance/personne/2413497"
       }
      ]
+    },
+    {
+     "sosa": 387,
+     "titre": "Michelle Rouvray se marie avec une décision de justice, en 1760",
+     "texte": "Elle a vingt-deux ans : elle est mineure, et son père est mort. La juridiction de La Chèze rend une décision pour elle le 20 novembre 1759. Elle épouse Pierre Briand à Bréhan sept semaines plus tard.",
+     "cle": "michelle-rouvray-se-marie-avec-une-decision-de-justice-en-1760",
+     "image": "actes/1760-mariage-briand-rouvray-brehan-2.jpg",
+     "legende": "Mariage de Pierre Briand et Michelle Rouvray, 8 janvier 1760 (fin de l’acte)",
+     "credit": "Archives départementales du Morbihan",
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8a5451bc325efc95/daogrp/0/647",
+     "confiance": 86,
+     "pourquoi": "Les actes sont lus et l’âge vient du baptême. L’acte cite la décision sans dire ce qu’elle contient, et son écriture est difficile.",
+     "sources": [
+      {
+       "document": "Mariage de Pierre Briand et Michelle Rouvray, Bréhan (début)",
+       "date": "1760-01-08",
+       "archives": "Archives départementales du Morbihan, vue 646",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8a5451bc325efc95/daogrp/0/646",
+       "passage": "michelle Rouvray fille mineure de feu Jullien Rouvray et d’anne bochet son epouse"
+      },
+      {
+       "document": "Mariage de Pierre Briand et Michelle Rouvray, Bréhan (fin)",
+       "date": "1760-01-08",
+       "archives": "Archives départementales du Morbihan, vue 647",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8a5451bc325efc95/daogrp/0/647",
+       "passage": "du decret de justice (?) rendu en la jurisdiction de la cheze le vingt novembre dernier en faveur de la ditte rouvray seulement"
+      },
+      {
+       "document": "Baptême de Michelle Rouvray, Bréhan",
+       "date": "1737-02-16",
+       "archives": "Archives départementales du Morbihan, vue 125",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8a5451bc325efc95/daogrp/0/125",
+       "passage": "michelle Rouvray fille legitime de Jullien Rouvray et d’anne Bochet son epouse née d’hier"
+      }
+     ]
     }
    ]
   },
@@ -10280,12 +10478,12 @@
     {
      "sosa": 3512,
      "titre": "Un autre Sébastien dans l’arbre, né vers 1599",
-     "texte": "Sébastien Chausson naît sous Henri IV. C’est le plus ancien ancêtre daté de l’arbre, et le seul autre Sébastien. Ces dates viennent d’un arbre d’amateur, pas d’un acte.",
+     "texte": "Sébastien Chausson naît sous Henri IV. C’est le plus ancien ancêtre daté de l’arbre, et le seul autre Sébastien. Il serait né à Plumieux et y serait mort le 12 septembre 1679, vers quatre-vingts ans. Tout vient d’un arbre d’amateur, pas d’un acte.",
      "cle": "un-autre-sebastien-dans-l-arbre-ne-vers-1599",
      "image": "recit/berceau.jpg",
      "legende": "Dessin fait par une intelligence artificielle pour évoquer l’époque. Ce n’est ni la famille, ni un lieu réel.",
      "confiance": 35,
-     "pourquoi": "Tout vient de l’arbre d’un particulier, qui écrit « vers 1599 » sans citer d’acte.",
+     "pourquoi": "Tout vient de l’arbre d’un particulier, qui écrit « vers 1599 » sans citer d’acte. La sépulture de 1679 serait à Plumieux, dans les Côtes-d’Armor : elle n’est pas lue.",
      "sources": [
       {
        "document": "Fiche de Sébastien Chausson (arbre de Patricia Henry)",
@@ -10860,12 +11058,12 @@
     {
      "sosa": 3511,
      "titre": "Jeanne Bazin meurt vers quatre-vingt-quinze ans, en 1733",
-     "texte": "C’est l’âge le plus élevé de l’arbre. Isidore Rouillard, le grand-père de Sébastien, arrive deuxième : quatre-vingt-douze ans. Les dates de Jeanne viennent d’un arbre d’amateur, pas d’un acte.",
+     "texte": "Ce serait l’âge le plus élevé de l’arbre. Isidore Rouillard, le grand-père de Sébastien, arrive deuxième : quatre-vingt-douze ans. Jeanne serait née à Bréhan et morte à Plumieux. Ces dates viennent d’un arbre d’amateur, qui signale lui-même un doute : elle aurait eu un fils à cinquante-sept ans.",
      "cle": "jeanne-bazin-meurt-vers-quatre-vingt-quinze-ans-en-1733",
      "image": "recit/registre.jpg",
      "legende": "Dessin fait par une intelligence artificielle pour évoquer l’époque. Ce n’est ni la famille, ni un lieu réel.",
-     "confiance": 40,
-     "pourquoi": "L’âge de Jeanne vient de l’arbre d’un particulier, sans acte. Le mot « vers » cache plusieurs années d’écart possible.",
+     "confiance": 30,
+     "pourquoi": "L’âge de Jeanne vient de l’arbre d’un particulier, sans acte. Un enfant à cinquante-sept ans n’est guère possible : elle est sans doute née plus tard, ou deux femmes sont confondues.",
      "sources": [
       {
        "document": "Fiche de Jeanne Bazin (arbre de Patricia Henry)",
@@ -10933,6 +11131,34 @@
        "archives": "Geneanet",
        "lien": "https://gw.geneanet.org/fanou77?lang=fr&n=quinio&p=jacques",
        "passage": "À regarder : l’année du décès, sur la fiche et sur celle du conjoint."
+      }
+     ]
+    },
+    {
+     "sosa": 385,
+     "titre": "Jeanne Le Roy meurt « subitement » à Quenvray, en 1762",
+     "texte": "Elle a environ quarante-deux ans. Son fils Jean, notre ancêtre, en a trois. Son mari est à l’enterrement, le lendemain.",
+     "cle": "jeanne-le-roy-meurt-subitement-a-quenvray-en-1762",
+     "image": "actes/1762-sepulture-jeanne-le-roy-brehan.jpg",
+     "legende": "Sépulture de Jeanne Le Roy, 1er août 1762",
+     "credit": "Archives départementales du Morbihan",
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtacfe85e18739470c7/daogrp/0/31",
+     "confiance": 92,
+     "pourquoi": "La mort et l’âge de Jean sont écrits en clair. Le curé de Bréhan écrit « le Ray », et celui de Crédin « le roy ».",
+     "sources": [
+      {
+       "document": "Sépulture de Jeanne Le Roy, Bréhan",
+       "date": "1762-08-01",
+       "archives": "Archives départementales du Morbihan, vue 31",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtacfe85e18739470c7/daogrp/0/31",
+       "passage": "le corps de Janne le Ray agée d’environ quarante deux ans décédée d’hier a queuvray subitement […] en presence de Jan Roüillart son mary"
+      },
+      {
+       "document": "Baptême de Jean Rouillard, Bréhan",
+       "date": "1758-11-08",
+       "archives": "Archives départementales du Morbihan, vue 592",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8a5451bc325efc95/daogrp/0/592",
+       "passage": "Jean né le même jour a queuvray fils de Jean Roüillart et de Jeanne Leray son epouse"
       }
      ]
     },
@@ -11072,6 +11298,33 @@
        "archives": "Archives départementales du Morbihan, vue 125",
        "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta9eb8cef219c63275/daogrp/0/125",
        "passage": "fils majeur de Le Goff Pierre […] et de feue Haméon Françoise décédée à Brignac (Morbihan) le dix-sept janvier mil huit cent soixante-onze"
+      }
+     ]
+    },
+    {
+     "sosa": 193,
+     "titre": "Yvonne Briand meurt chez son frère, veuve depuis quarante ans, en 1837",
+     "texte": "Son mari Jean Rouillard est mort en avril 1797. Elle meurt à Bréhan, à la métairie de Couëtuhan, où vit son frère Jean. Son fils Yves déclare le décès.",
+     "cle": "yvonne-briand-meurt-chez-son-frere-veuve-depuis-quarante-ans-en-1837",
+     "image": "actes/1837-deces-yvonne-briand-brehan.jpg",
+     "legende": "Décès d’Yvonne Briand, 5 novembre 1837",
+     "credit": "Archives départementales du Morbihan",
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtac35f3befa2f4bcce/daogrp/0/313",
+     "confiance": 92,
+     "pourquoi": "L’acte nomme ses parents, son mari et son fils. Elle a pu se remarier entre-temps : aucun acte lu ne le dit, et celui-ci ne cite que Jean Rouillard.",
+     "sources": [
+      {
+       "document": "Décès d’Yvonne Briand, Bréhan",
+       "date": "1837-11-05",
+       "archives": "Archives départementales du Morbihan, vue 313",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtac35f3befa2f4bcce/daogrp/0/313",
+       "passage": "yvonne Briand en son vivant ménagère fille de pierre Briand et michelle Rouvray veuve de Jean Rouillart est décédée hier vers les dix heures du soir a la métairie de couëtuhan en la demeure de Jean Briand son frère"
+      },
+      {
+       "document": "Décès de Jean Rouillard, Bréhan",
+       "date": "1797-04-26",
+       "archives": "Archives départementales du Morbihan, vue 275",
+       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5639a1125916d566/daogrp/0/275"
       }
      ]
     },
@@ -12138,12 +12391,28 @@
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/540"
   },
   {
+   "date": "8 février 1720",
+   "titre": "Mariage de Pierre Rouillard et Perrine Cherel",
+   "commune": "Bréhan",
+   "dit": "Sur la page de gauche. L’acte écrit « perrinne chereu ». Il ne nomme pas les parents.",
+   "fichier": "actes/1720-mariage-rouillard-cherel-brehan.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6df843f6b8a224b5/daogrp/0/160"
+  },
+  {
    "date": "2 septembre 1721",
    "titre": "Sépulture de Françoise Robert et baptême de son petit-fils",
    "commune": "Saint-Samson",
    "dit": "En haut de la page de gauche, l’un sous l’autre. Françoise Robert meurt le 1er septembre, à environ soixante ans, et est enterrée le lendemain. Le même jour, Mathurin, le fils de Vincent Michart et Olive Herpe, naît et est baptisé.",
    "fichier": "actes/1721-sepulture-robert-bapteme-michart-saint-samson.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/557"
+  },
+  {
+   "date": "17 septembre 1723",
+   "titre": "Baptême de Jean Rouillard",
+   "commune": "Bréhan",
+   "dit": "En bas de la page de gauche. Il naît le jour même, au village de Saint-Samson. Ses parents sont Pierre Rouillard et Perrine Cherel.",
+   "fichier": "actes/1723-bapteme-jean-rouillard-brehan.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6df843f6b8a224b5/daogrp/0/214"
   },
   {
    "date": "18 février 1727",
@@ -12162,12 +12431,36 @@
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/595"
   },
   {
+   "date": "2 octobre 1728",
+   "titre": "Baptême de Pierre Briand",
+   "commune": "Bréhan",
+   "dit": "Sur la page de droite. Il naît le jour même. Ses parents sont Yves Briand et Yvonne Phélipot.",
+   "fichier": "actes/1728-bapteme-pierre-briand-brehan.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6df843f6b8a224b5/daogrp/0/319"
+  },
+  {
    "date": "12 mars 1735",
    "titre": "Baptême de Hyacinthe Joseph Glais",
    "commune": "Saint-Samson",
    "dit": "Sur la page de droite. Hyacinthe est né le jour même, au village de la Brousse. Il est le fils de Gilles Glais et de Françoise Garault. Son parrain est Joseph Rouillard, prêtre de Bréhan.",
    "fichier": "actes/1735-bapteme-hyacinthe-glais-saint-samson.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/654"
+  },
+  {
+   "date": "16 février 1737",
+   "titre": "Baptême de Michelle Rouvray",
+   "commune": "Bréhan",
+   "dit": "Sur la page de droite. Elle est née la veille. Ses parents sont Julien Rouvray et Anne Bochet.",
+   "fichier": "actes/1737-bapteme-michelle-rouvray-brehan.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8a5451bc325efc95/daogrp/0/125"
+  },
+  {
+   "date": "16 janvier 1747",
+   "titre": "Mariage de Jean Rouillard et Jeanne Le Roy",
+   "commune": "Crédin",
+   "dit": "Sur la page de gauche. Olivier Le Roy, père de Jeanne, est présent. L’acte dit les deux mariés majeurs.",
+   "fichier": "actes/1747-mariage-rouillard-le-roy-credin.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta932e5336c6cd7b05/daogrp/0/89"
   },
   {
    "date": "11 mars 1750",
@@ -12184,6 +12477,14 @@
    "dit": "En haut de la page de droite. Les mariés ont tous deux environ seize ans. La mère de Hyacinthe, Françoise Garault, est morte. Mathurin Michart, le frère de la mariée, signe.",
    "fichier": "actes/1751-mariage-glais-michart-saint-samson.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0124ecf29c13919/daogrp/0/120"
+  },
+  {
+   "date": "30 avril 1753",
+   "titre": "Sépulture de Pierre Rouillard",
+   "commune": "Bréhan",
+   "dit": "En bas de la page de droite. Il est mort la veille, à environ soixante-cinq ans. Un Jean Rouillard est présent.",
+   "fichier": "actes/1753-sepulture-pierre-rouillard-brehan.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8a5451bc325efc95/daogrp/0/455"
   },
   {
    "date": "22 juillet 1754",
@@ -12210,12 +12511,36 @@
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0124ecf29c13919/daogrp/0/202"
   },
   {
+   "date": "8 novembre 1758",
+   "titre": "Baptême de Jean Rouillard",
+   "commune": "Bréhan",
+   "dit": "En bas de la page de gauche. Il naît le jour même, à Quenvray. Ses parents sont Jean Rouillard et Jeanne Le Roy, écrite « Leray ».",
+   "fichier": "actes/1758-bapteme-jean-rouillard-brehan.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8a5451bc325efc95/daogrp/0/592"
+  },
+  {
    "date": "juin 1759",
    "titre": "Mariage de Mathurin Le Came et Marie Glais",
    "commune": "Saint-Samson",
    "dit": "Sur la page de droite. Marie a environ seize ans. Elle est la fille de Gilles Glais, présent, et de Françoise Garault, déjà morte.",
    "fichier": "actes/1759-mariage-marie-glais-saint-samson.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0124ecf29c13919/daogrp/0/212"
+  },
+  {
+   "date": "8 janvier 1760",
+   "titre": "Mariage de Pierre Briand et Michelle Rouvray (début)",
+   "commune": "Bréhan",
+   "dit": "En bas de la page de droite. L’acte nomme les quatre parents. Les deux pères sont morts.",
+   "fichier": "actes/1760-mariage-briand-rouvray-brehan-1.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8a5451bc325efc95/daogrp/0/646"
+  },
+  {
+   "date": "8 janvier 1760",
+   "titre": "Mariage de Pierre Briand et Michelle Rouvray (fin)",
+   "commune": "Bréhan",
+   "dit": "En haut de la page de gauche. Le curé cite la décision de justice rendue à La Chèze pour Michelle.",
+   "fichier": "actes/1760-mariage-briand-rouvray-brehan-2.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8a5451bc325efc95/daogrp/0/647"
   },
   {
    "date": "7 février 1761",
@@ -12240,6 +12565,14 @@
    "dit": "Sur la page de droite. Guillemette naît le jour même à Quenvray, fille de Louis Rouillard et d’Hélène Ferteux. Le parrain, Pierre Pichart, signe.",
    "fichier": "actes/1762-bapteme-guillemette-rouillard-brehan.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtacfe85e18739470c7/daogrp/0/10"
+  },
+  {
+   "date": "1er août 1762",
+   "titre": "Sépulture de Jeanne Le Roy",
+   "commune": "Bréhan",
+   "dit": "Sur la page de gauche. Elle est morte la veille, « subitement », à environ quarante-deux ans. Son mari est présent.",
+   "fichier": "actes/1762-sepulture-jeanne-le-roy-brehan.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtacfe85e18739470c7/daogrp/0/31"
   },
   {
    "date": "13 février 1763",
@@ -12704,6 +13037,14 @@
    "dit": "Vue 17, en haut de la page de droite, n°85. Jean meurt la veille à deux heures du matin, à la Ville Jehan, à cinquante-neuf ans. Une cultivatrice prénommée Marie déclare la mort de « son époux ». Archives départementales d’Ille-et-Vilaine, 10 NUM 35133 434.",
    "fichier": "actes/1837-deces-jean-lenormand-iffendic.jpg",
    "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265532&idfic=307617&ref=265532&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
+   "date": "5 novembre 1837",
+   "titre": "Décès d’Yvonne Briand",
+   "commune": "Bréhan",
+   "dit": "Acte n°66, sur la page de gauche. Elle est morte la veille au soir, chez son frère Jean. Son fils Yves déclare le décès.",
+   "fichier": "actes/1837-deces-yvonne-briand-brehan.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtac35f3befa2f4bcce/daogrp/0/313"
   },
   {
    "date": "20 février 1838",
