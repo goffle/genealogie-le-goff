@@ -8178,7 +8178,7 @@
      "titre": "Marie Modeste Leray naît dans la ferme de sa grand-mère, à la Boisserpière",
      "texte": "Sa grand-mère, Anne Hamon, y vit avec ses parents quand elle se marie, en 1834. Marie Modeste y naît en 1869, trente-cinq ans plus tard.",
      "document": "Naissance de Marie Modeste Leray, 5 septembre 1869",
-     "lien": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+     "lien": "actes/1869-naissance-marie-modeste-leray-saint-pere-en-retz.jpg"
     },
     {
      "sosa": 56,
@@ -8417,7 +8417,7 @@
      "titre": "Joseph Bichon est orphelin à 5 ans",
      "texte": "Son père meurt en janvier 1812 et sa mère en février 1816. Il se marie à 24 ans, en 1834.",
      "document": "Mariage de Joseph Bichon et Anne Marie Françoise Hamon, 16 juin 1834",
-     "lien": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+     "lien": "actes/1834-mariage-bichon-hamon-saint-pere-en-retz.jpg"
     },
     {
      "sosa": 226,
@@ -8562,7 +8562,7 @@
      "titre": "L’acte de naissance de Marie Modeste Leray vieillit ses deux parents",
      "texte": "En 1869, il donne 43 ans à son père et 36 ans à sa mère. Leur acte de mariage donne leurs dates de naissance : ils ont 37 et 32 ans.",
      "document": "Mariage de Pierre Leray et Anne Marie Bichon, 19 juin 1862",
-     "lien": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+     "lien": "actes/1862-mariage-leray-bichon-arthon.jpg"
     }
    ]
   }
@@ -9212,7 +9212,8 @@
    "date": "21 septembre 1830",
    "titre": "Mariage de François Leray et Jeanne Marie Bourreau",
    "commune": "Arthon-en-Retz",
-   "dit": "Images 7 et 8, n°12. Lui est laboureur, né à Frossay le 9 janvier 1802, fils de Jean Leray et de Jeanne Gautier. Elle est cultivatrice, née à Arthon le 6 décembre 1803, fille de Jean Bourreau et de Jeanne Mellerin, tous deux morts. Personne ne sait signer, sauf le maire.",
+   "dit": "Images 7 et 8, n°12. Lui est laboureur, né à Frossay le 9 janvier 1802, fils de Jean Leray et de Jeanne Gautier. Elle est cultivatrice, née à Arthon le 6 décembre 1803, fille de Jean Bourreau et de Jeanne Mellerin, tous deux morts. Personne ne sait signer, sauf le maire. Archives départementales de Loire-Atlantique.",
+   "fichier": "actes/1830-mariage-leray-bourreau-arthon.jpg",
    "lien": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
   },
   {
@@ -9235,7 +9236,8 @@
    "date": "16 juin 1834",
    "titre": "Mariage de Joseph Bichon et Anne Marie Françoise Hamon",
    "commune": "Saint-Père-en-Retz",
-   "dit": "Image 7, n°13. Lui est laboureur, 24 ans, orphelin, fils de Joseph Bichon et de Magdeleine Leclève. Elle a 27 ans et habite la métairie de la Boisserpière avec ses parents, Pierre Hamon et Jeanne Bouyer. Personne ne sait signer, sauf le maire.",
+   "dit": "Image 7, n°13. Lui est laboureur, 24 ans, orphelin, fils de Joseph Bichon et de Magdeleine Leclève. Elle a 27 ans et habite la métairie de la Boisserpière avec ses parents, Pierre Hamon et Jeanne Bouyer. Personne ne sait signer, sauf le maire. Archives départementales de Loire-Atlantique.",
+   "fichier": "actes/1834-mariage-bichon-hamon-saint-pere-en-retz.jpg",
    "lien": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
   },
   {
@@ -9370,7 +9372,8 @@
    "date": "19 juin 1862",
    "titre": "Mariage de Pierre Leray et Anne Marie Bichon",
    "commune": "Arthon-en-Retz",
-   "dit": "Image 3, page de droite, n°4. Lui est cultivateur, né à Arthon le 15 novembre 1831, fils de François Leray et de Jeanne Bourreau, tous deux morts. Elle est cultivatrice, née à Saint-Père-en-Retz le 14 janvier 1837, fille de Joseph Bichon, présent, et d’Anne Hamon, morte en 1854. Un oncle meunier et un cousin marchand de sel sont témoins.",
+   "dit": "Image 3, page de droite, n°4. Lui est cultivateur, né à Arthon le 15 novembre 1831, fils de François Leray et de Jeanne Bourreau, tous deux morts. Elle est cultivatrice, née à Saint-Père-en-Retz le 14 janvier 1837, fille de Joseph Bichon, présent, et d’Anne Hamon, morte en 1854. Un oncle meunier et un cousin marchand de sel sont témoins. Archives départementales de Loire-Atlantique.",
+   "fichier": "actes/1862-mariage-leray-bichon-arthon.jpg",
    "lien": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
   },
   {
@@ -9417,7 +9420,8 @@
    "date": "5 septembre 1869",
    "titre": "Naissance de Marie Modeste Leray",
    "commune": "Saint-Père-en-Retz",
-   "dit": "Image 8, page de droite, n°49. Pierre Leray, laboureur, quarante-trois ans, déclare sa fille, née le jour même à huit heures du matin à la Boisserpière. La mère est Anne Bichon, trente-six ans. Personne ne sait signer, sauf le maire. En marge : le mariage de 1903 à Paris.",
+   "dit": "Image 8, page de droite, n°49. Pierre Leray, laboureur, quarante-trois ans, déclare sa fille, née le jour même à huit heures du matin à la Boisserpière. La mère est Anne Bichon, trente-six ans. Personne ne sait signer, sauf le maire. En marge : le mariage de 1903 à Paris. Archives départementales de Loire-Atlantique.",
+   "fichier": "actes/1869-naissance-marie-modeste-leray-saint-pere-en-retz.jpg",
    "lien": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
   },
   {
