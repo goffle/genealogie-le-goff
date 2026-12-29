@@ -406,7 +406,7 @@
    ],
    "preuve": "acte",
    "metier": "cultivatrice",
-   "note": "Son acte de naissance dit que son père n’est pas nommé. Sa mère la reconnaît le 9 décembre 1913, à la mairie du 12e arrondissement de Paris. En 1926, elle habite la Ville-Jan, à Guilliers, quand elle se marie.",
+   "note": "Son acte de naissance dit que son père n’est pas nommé. Sa mère la reconnaît le 9 décembre 1913, à la mairie du 12e arrondissement de Paris. En 1926, elle habite la Ville-Jan, à Guilliers, quand elle se marie. Elle naît 11 rue Focillon, chez la sage-femme.",
    "bref": "Née à Paris, cultivatrice à Guilliers"
   },
   {
@@ -824,7 +824,7 @@
    ],
    "preuve": "acte",
    "metier": "cultivatrice",
-   "note": "En 1904, elle est domestique à Paris quand sa fille naît. Elle a 32 ans. Elle reconnaît sa fille en 1913, sous les prénoms de Marie Modeste. Elle habite la Ville Trémal, à Guilliers, en 1926.",
+   "note": "En 1904, elle est domestique à Paris quand sa fille naît. Elle a 32 ans. Elle reconnaît sa fille en 1913, sous les prénoms de Marie Modeste. Elle habite la Ville Trémal, à Guilliers, en 1926. En 1904, elle habite 100 rue Picpus.",
    "bref": "Domestique à Paris en 1904"
   },
   {
@@ -1359,7 +1359,7 @@
    "lieu_naissance": "Iffendic, Ille-et-Vilaine",
    "mariage": "19 juillet 1846 à Iffendic, Ille-et-Vilaine",
    "metier": "laboureur",
-   "note": "Il signe l’acte de naissance de sa fille en 1863. Il naît à la Ville Jehan. Il perd sa mère à dix ans et son père à dix-sept. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination.",
+   "note": "Il signe l’acte de naissance de sa fille en 1863. Il naît à la Ville Jehan. Il perd sa mère à dix ans et son père à dix-sept. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination. Son nom n’est pas dans les tables des décès d’Iffendic de 1863 à 1882.",
    "sources": [
     {
      "nom": "Acte de mariage, Iffendic, 19 juillet 1846, n°24 (archives d’Ille-et-Vilaine)",
@@ -1372,6 +1372,14 @@
     {
      "nom": "Acte de naissance, Iffendic, 1er mars 1820 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265515&idfic=307600&ref=265515&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Table des décès, Iffendic, 1863-1872 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=488698&idfic=585218&ref=488698&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Table des décès, Iffendic, 1873-1882 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=488699&idfic=585219&ref=488699&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "recoupe",
@@ -1396,11 +1404,19 @@
     {
      "nom": "Acte de naissance, Iffendic, 26 juin 1825 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265520&idfic=307605&ref=265520&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Table des décès, Iffendic, 1863-1872 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=488698&idfic=585218&ref=488698&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Table des décès, Iffendic, 1873-1882 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=488699&idfic=585219&ref=488699&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "recoupe",
    "bref": "Cultivatrice à Iffendic",
-   "note": "Elle naît à Canlou. Son père a cinquante-cinq ans d’après l’acte, cinquante-quatre d’après son baptême. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination."
+   "note": "Elle naît à Canlou. Son père a cinquante-cinq ans d’après l’acte, cinquante-quatre d’après son baptême. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination. Son nom n’est pas dans les tables des décès d’Iffendic de 1863 à 1882."
   },
   {
    "sosa": 64,
@@ -2103,7 +2119,7 @@
    "deces": "15 décembre 1849",
    "mariage": "8 août 1822 à Iffendic, Ille-et-Vilaine",
    "metier": "cultivateur",
-   "note": "Il naît à Iffendic et est baptisé à La Nouaye le lendemain. Il est veuf d’une première femme, Françoise, morte le 15 mars 1819. En 1846, il assiste au mariage de sa fille Rose. Il meurt à la Ville Riou, à Iffendic. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination.",
+   "note": "Il naît à Iffendic et est baptisé à La Nouaye le lendemain. Il est veuf d’une première femme, Françoise, morte le 15 mars 1819. En 1846, il assiste au mariage de sa fille Rose. Il meurt à la Ville Riou, à Iffendic. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination. En 1834, il signe l’acte de décès de sa femme.",
    "sources": [
     {
      "nom": "Acte de mariage, Iffendic, 8 août 1822 (archives d’Ille-et-Vilaine)",
@@ -2120,6 +2136,10 @@
     {
      "nom": "Acte de décès, Iffendic, 17 décembre 1849, n°104 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265304&idfic=307389&ref=265304&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de décès de Noëlle Minier, Iffendic, 10 mars 1834, n°64 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=788868&idfic=1681041&ref=788868&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "recoupe",
@@ -2147,11 +2167,15 @@
     {
      "nom": "Baptême, Saint-Gonlay, 19 juin 1792 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=381330&idfic=473162&ref=381330&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de décès de Noëlle Minier, Iffendic, 10 mars 1834, n°64 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=788868&idfic=1681041&ref=788868&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "recoupe",
    "bref": "Cultivatrice à Iffendic",
-   "note": "Elle naît au Plessis, à Saint-Gonlay. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination."
+   "note": "Elle naît au Plessis, à Saint-Gonlay. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination. Elle meurt à Canlou, à quarante et un ans d’après son baptême."
   },
   {
    "sosa": 128,
@@ -7239,6 +7263,11 @@
      "sosa": 39,
      "titre": "La même famille vit à la Corbinais, à Brignac, de 1808 à 1931",
      "texte": "Marie Françoise Gastard y naît en 1808. Son père Guillaume y meurt en 1858. Sa fille Marie Louise Androuet y naît en 1838 et y meurt en 1910. Prosper Sohier, le gendre de Marie Louise, y meurt en 1928. En 1931, Pierre Le Goff y vit avec sa belle-mère."
+    },
+    {
+     "sosa": 15,
+     "titre": "Jeanne Leray naît chez la sage-femme, 11 rue Focillon, à Paris, en 1904",
+     "texte": "C’est la sage-femme, Elisabeth Evrard, cinquante-huit ans, qui déclare la naissance. Les deux témoins sont une artiste, Louise Cuvinot, et une ménagère, Marie Ragel."
     }
    ]
   },
@@ -7279,6 +7308,11 @@
      "sosa": 78,
      "titre": "Joseph Androuet et son beau-père signent au mariage de 1829",
      "texte": "Marie Françoise Gastard, la mariée, déclare ne pas savoir signer. Neuf ans plus tard, les deux hommes signent encore à la naissance de Marie Louise."
+    },
+    {
+     "sosa": 118,
+     "titre": "François Denouard dit ne pas savoir signer en 1803, il signe en 1834",
+     "texte": "En 1803, il déclare la mort de son père Eustache. En 1834, il déclare celle de sa femme Noëlle Minier et écrit « Denouard » en bas de l’acte."
     }
    ]
   },
@@ -8018,6 +8052,14 @@
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/91"
   },
   {
+   "date": "10 mars 1834",
+   "titre": "Décès de Noëlle Minier",
+   "commune": "Iffendic",
+   "dit": "Vue 13, sur la page de gauche, n°64. Noëlle meurt le 8 mars à dix heures et demie du soir, à Canlou. L’acte lui donne quarante-deux ans. Son mari François Denouard déclare sa mort et signe.",
+   "fichier": "actes/1834-deces-noelle-minier-iffendic.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=788868&idfic=1681041&ref=788868&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
    "date": "8 avril 1837",
    "titre": "Décès de Jean Lenormand",
    "commune": "Iffendic",
@@ -8272,6 +8314,14 @@
    "dit": "En haut de la page de droite, n°11. Anne meurt à Coëffero, veuve de Louis Groseil. Le maire écrit « Soibaud ». Son fils Louis déclare sa mort et signe.",
    "fichier": "actes/1904-deces-anne-souasbaud-brignac.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/67"
+  },
+  {
+   "date": "2 mai 1904",
+   "titre": "Naissance de Jeanne Leray",
+   "commune": "Paris 14e",
+   "dit": "Registre 14N 357, image 5, page de droite, n°3905. Jeanne naît le 30 avril à neuf heures du soir, 11 rue Focillon, chez la sage-femme. Le père n’est pas nommé. En marge : la reconnaissance de 1913, le mariage de 1926 et le décès de 1986.",
+   "fichier": "actes/1904-naissance-jeanne-leray-paris.jpg",
+   "lien": "https://archives.paris.fr/archives-numerisees/etat-civil-de-paris/etat-civil-a-partir-de-1860/consulter-les-actes-detat-civil"
   },
   {
    "date": "18 mai 1904",
