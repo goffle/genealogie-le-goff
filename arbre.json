@@ -325,7 +325,7 @@
    "sosa": 13,
    "prenoms": "Célestine Marie Françoise",
    "nom": "Blochet",
-   "naissance": "9 mars 1889",
+   "naissance": "8 mars 1889",
    "lieu_naissance": "Plumieux, Côtes-d'Armor",
    "deces": "30 août 1972",
    "lieu_deces": "Guilliers, Morbihan",
@@ -341,11 +341,19 @@
     {
      "nom": "Arbre de Béatrice Danglades (Geneanet)",
      "url": "https://gw.geneanet.org/dralliug?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
+    },
+    {
+     "nom": "Naissance de Célestine Blochet, Plumieux, 8 mars 1889 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/naissance/personne/3877317"
+    },
+    {
+     "nom": "Mariage de François Blochet et Marie Jeanne Thomas, Plumieux, 18 décembre 1877 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/781255"
     }
    ],
-   "preuve": "arbre",
+   "preuve": "releve",
    "metier": "cultivatrice",
-   "note": "Un arbre donne le 8 mars 1889 comme date de naissance, un autre le 9 mars.",
+   "note": "Le relevé des actes donne le 8 mars 1889 et nomme ses parents. Un arbre d’amateur donne le 9 mars. Son mariage avec Mathurin Rouillard, à Plumieux en 1909, ne vient encore que d’arbres d’amateurs.",
    "bref": "Cultivatrice, morte à 83 ans"
   },
   {
@@ -603,7 +611,7 @@
    "sosa": 22,
    "prenoms": "Aimé François Marie",
    "nom": "Hue",
-   "naissance": "vers 1867",
+   "naissance": "16 mai 1867",
    "lieu_naissance": "Merdrignac, Côtes-d’Armor",
    "sources": [
     {
@@ -617,18 +625,27 @@
     {
      "nom": "Acte de mariage, Ménéac, 5 novembre 1925, n°15 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta00a94744763417e8/daogrp/0/10"
+    },
+    {
+     "nom": "Acte de mariage, Merdrignac, 24 janvier 1898, n°2, vue 3 (archives des Côtes-d’Armor)",
+     "url": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1898/M/"
+    },
+    {
+     "nom": "Acte de naissance, Merdrignac, 17 mai 1867, n°40, vue 21 (archives des Côtes-d’Armor)",
+     "url": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1867/N/"
     }
    ],
    "preuve": "acte",
    "metier": "cultivateur",
-   "note": "En 1906, il habite la Ville-ès-Turniaux, à Ménéac, avec Constance et trois enfants : Marie, Eugène et Léontine. En 1925, il habite Montauban, à Ménéac. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne. Il signe l’acte de naissance de Léontine, en 1902.",
-   "bref": "Cultivateur à Ménéac"
+   "note": "Il naît au Cognet, à Merdrignac, à neuf heures du soir. Son père meurt quand il a quatre ans. En 1898, il est cultivateur à Merdrignac et signe son acte de mariage. En 1906, il habite la Ville-ès-Turniaux, à Ménéac, avec Constance et trois enfants : Marie, Eugène et Léontine. En 1925, il habite Montauban, à Ménéac. Il signe l’acte de naissance de Léontine, en 1902. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
+   "bref": "Cultivateur à Ménéac",
+   "mariage": "24 janvier 1898 à Merdrignac, Côtes-d’Armor"
   },
   {
    "sosa": 23,
-   "prenoms": "Constance",
+   "prenoms": "Constance Marie Joseph",
    "nom": "Courtel",
-   "naissance": "vers 1874",
+   "naissance": "10 janvier 1875",
    "sources": [
     {
      "nom": "Recensement de Ménéac, 1906 (archives du Morbihan)",
@@ -641,12 +658,21 @@
     {
      "nom": "Acte de mariage, Ménéac, 5 novembre 1925, n°15 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta00a94744763417e8/daogrp/0/10"
+    },
+    {
+     "nom": "Acte de mariage, Merdrignac, 24 janvier 1898, n°2, vue 3 (archives des Côtes-d’Armor)",
+     "url": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1898/M/"
+    },
+    {
+     "nom": "Acte de naissance, Merdrignac, 10 janvier 1875, n°5, vue 4 (archives des Côtes-d’Armor)",
+     "url": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1875/N/"
     }
    ],
    "preuve": "acte",
    "metier": "cultivatrice",
-   "note": "Le recensement de 1906 la dit née à Ménéac, mais les tables de naissance de la commune ne la montrent pas. Elle a 27 ans à la naissance de Léontine. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
-   "bref": "Cultivatrice à Ménéac"
+   "note": "Elle naît à dix heures du matin. Son père signe l’acte. Il meurt quand elle a neuf ans. Le recensement de 1906 la dit née à Ménéac : c’est une erreur. En 1898, elle est ménagère et ne sait pas signer. Elle a 27 ans à la naissance de Léontine. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
+   "bref": "Cultivatrice à Ménéac",
+   "lieu_naissance": "Merdrignac, Côtes-d’Armor"
   },
   {
    "sosa": 24,
@@ -731,11 +757,20 @@
     {
      "nom": "Arbre de Béatrice Danglades (Geneanet)",
      "url": "https://gw.geneanet.org/dralliug?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
+    },
+    {
+     "nom": "Naissance de François Marie Blochet, La Ferrière, 21 mai 1850 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/naissance/personne/1875119"
+    },
+    {
+     "nom": "Mariage de François Blochet et Marie Jeanne Thomas, Plumieux, 18 décembre 1877 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/781255"
     }
    ],
    "mariage": "18 décembre 1877 à Plumieux, Côtes-d'Armor",
-   "preuve": "arbre",
-   "bref": "Né à La Ferrière"
+   "preuve": "releve",
+   "bref": "Né à La Ferrière",
+   "note": "Il se marie à vingt-sept ans. Sa mère est morte."
   },
   {
    "sosa": 27,
@@ -757,10 +792,15 @@
     {
      "nom": "Arbre de Béatrice Danglades (Geneanet)",
      "url": "https://gw.geneanet.org/dralliug?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
+    },
+    {
+     "nom": "Mariage de François Blochet et Marie Jeanne Thomas, Plumieux, 18 décembre 1877 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/781255"
     }
    ],
-   "preuve": "arbre",
-   "bref": "Née à Plumieux"
+   "preuve": "releve",
+   "bref": "Née à Plumieux",
+   "note": "Elle se marie à vingt-cinq ans. Sa mère est morte."
   },
   {
    "sosa": 28,
@@ -780,12 +820,21 @@
     {
      "nom": "Fiche militaire, classe 1882, matricule 300 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=THOPDESC_573034&idfic=836148&ref=573034&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage de Mathurin Bouillet et Marie Louise Lenormand, Loscouët-sur-Meu, 17 mai 1885 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/369170"
+    },
+    {
+     "nom": "Naissance de Joseph Marie François Bouillet, Loscouët-sur-Meu, 7 mai 1886 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/naissance/personne/2413497"
     }
    ],
    "preuve": "acte",
    "metier": "cultivateur",
    "bref": "Cultivateur au Faux, à Guilliers",
-   "note": "En 1882, il est cultivateur à Saint-Méen-le-Grand. Ses parents y habitent aussi. Il fait moins d’un an de service, au 19e bataillon de chasseurs, à partir de décembre 1883. En juin 1885, il habite Loscouët-sur-Meu, où son fils naît en 1896. En janvier 1895, l’armée le réforme : son genou gauche est bloqué. Cette fiche est retenue parce que le nom, l’année, la commune de naissance et Loscouët-sur-Meu vont ensemble."
+   "note": "En 1882, il est cultivateur à Saint-Méen-le-Grand. Ses parents y habitent aussi. Il fait moins d’un an de service, au 19e bataillon de chasseurs, à partir de décembre 1883. En juin 1885, il habite Loscouët-sur-Meu, où son fils naît en 1896. En janvier 1895, l’armée le réforme : son genou gauche est bloqué. Cette fiche est retenue parce que le nom, l’année, la commune de naissance et Loscouët-sur-Meu vont ensemble.",
+   "mariage": "17 mai 1885 à Loscouët-sur-Meu, Côtes-d’Armor"
   },
   {
    "sosa": 29,
@@ -813,12 +862,16 @@
     {
      "nom": "Recensement de la Ville Riou, Iffendic, 1861 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=543354&idfic=702867&ref=543354&appliCindoc=THOPDESC&resX=1500&resY=900&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage de Mathurin Bouillet et Marie Louise Lenormand, Loscouët-sur-Meu, 17 mai 1885 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/369170"
     }
    ],
    "preuve": "acte",
    "metier": "cultivatrice",
    "bref": "Cultivatrice au Faux, à Guilliers",
-   "note": "Deux Marie Louise Lenormand naissent à Iffendic en 1863. L’autre, née le 3 août, épouse Alexis Rigourd en 1888. Il reste donc celle du 16 janvier, fille de Joseph et de Rose Denouard. Son mariage avec Mathurin Bouillet, qui nommerait ses parents, n’est pas à Iffendic entre 1883 et 1896, ni à Saint-Méen-le-Grand, où vivaient les parents de Mathurin. Son oncle Jean Lenormand, laboureur à la Ville Jehan, est aussi son parrain. Ses frère et sœurs aînés, d’après le recensement de 1861 : François, Jeanne, Marie Rose, Marie Sainte et Marie Joseph."
+   "note": "Deux Marie Louise Lenormand naissent à Iffendic en 1863. L’autre, née le 3 août, épouse Alexis Rigourd en 1888. Le relevé de son mariage avec Mathurin Bouillet, en 1885, la dit d’Iffendic et nomme ses parents : Joseph Lenormand et Rose Denouard. C’est donc bien celle du 16 janvier. Leur premier enfant connu, Joseph, naît à Loscouët-sur-Meu le 7 mai 1886. Son oncle Jean Lenormand, laboureur à la Ville Jehan, est aussi son parrain. Ses frère et sœurs aînés, d’après le recensement de 1861 : François, Jeanne, Marie Rose, Marie Sainte et Marie Joseph."
   },
   {
    "sosa": 31,
@@ -1167,6 +1220,108 @@
    "lieu_deces": "Brignac, Morbihan"
   },
   {
+   "sosa": 44,
+   "sources": [
+    {
+     "nom": "Acte de mariage, Merdrignac, 14 janvier 1857, n°1, vue 2 (archives des Côtes-d’Armor)",
+     "url": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1857/M/"
+    },
+    {
+     "nom": "Acte de mariage, Merdrignac, 24 janvier 1898, n°2, vue 3 (archives des Côtes-d’Armor)",
+     "url": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1898/M/"
+    },
+    {
+     "nom": "Acte de naissance, Merdrignac, 17 mai 1867, n°40, vue 21 (archives des Côtes-d’Armor)",
+     "url": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1867/N/"
+    }
+   ],
+   "preuve": "acte",
+   "prenoms": "Jean Marie",
+   "nom": "Hue",
+   "naissance": "14 juillet 1826",
+   "lieu_naissance": "Merdrignac, Côtes-d’Armor",
+   "deces": "31 décembre 1871",
+   "lieu_deces": "Merdrignac, Côtes-d’Armor",
+   "mariage": "14 janvier 1857 à Merdrignac, Côtes-d’Armor",
+   "metier": "cultivateur",
+   "bref": "Cultivateur, il savait signer",
+   "note": "Il perd sa mère à huit ans et son père à seize. En 1867, il habite le Cognet, à Merdrignac. Il signe son acte de mariage et l’acte de naissance d’Aimé. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne."
+  },
+  {
+   "sosa": 45,
+   "sources": [
+    {
+     "nom": "Acte de mariage, Merdrignac, 14 janvier 1857, n°1, vue 2 (archives des Côtes-d’Armor)",
+     "url": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1857/M/"
+    },
+    {
+     "nom": "Acte de mariage, Merdrignac, 24 janvier 1898, n°2, vue 3 (archives des Côtes-d’Armor)",
+     "url": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1898/M/"
+    },
+    {
+     "nom": "Acte de naissance, Merdrignac, 17 mai 1867, n°40, vue 21 (archives des Côtes-d’Armor)",
+     "url": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1867/N/"
+    }
+   ],
+   "preuve": "acte",
+   "prenoms": "Julienne",
+   "nom": "Crambert",
+   "naissance": "23 août 1828",
+   "lieu_naissance": "Merdrignac, Côtes-d’Armor",
+   "deces": "4 mars 1896",
+   "lieu_deces": "Merdrignac, Côtes-d’Armor",
+   "metier": "cultivatrice",
+   "bref": "Veuve à quarante-trois ans",
+   "note": "Elle perd quatre enfants entre avril 1864 et octobre 1866, d’après le relevé des actes. Aimé naît sept mois plus tard. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne."
+  },
+  {
+   "sosa": 46,
+   "sources": [
+    {
+     "nom": "Acte de mariage, Merdrignac, 24 janvier 1898, n°2, vue 3 (archives des Côtes-d’Armor)",
+     "url": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1898/M/"
+    },
+    {
+     "nom": "Acte de naissance, Merdrignac, 10 janvier 1875, n°5, vue 4 (archives des Côtes-d’Armor)",
+     "url": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1875/N/"
+    },
+    {
+     "nom": "Décès de Joseph Courtel, Merdrignac, 4 février 1884 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/deces/personne/1214710"
+    }
+   ],
+   "preuve": "acte",
+   "prenoms": "Joseph",
+   "nom": "Courtel",
+   "naissance": "vers 1836",
+   "deces": "4 février 1884",
+   "lieu_deces": "Merdrignac, Côtes-d’Armor",
+   "metier": "cultivateur",
+   "bref": "Cultivateur, il savait signer",
+   "note": "Il a trente-huit ans à la naissance de Constance, en 1875. Il signe l’acte. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne."
+  },
+  {
+   "sosa": 47,
+   "sources": [
+    {
+     "nom": "Acte de mariage, Merdrignac, 24 janvier 1898, n°2, vue 3 (archives des Côtes-d’Armor)",
+     "url": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1898/M/"
+    },
+    {
+     "nom": "Acte de naissance, Merdrignac, 10 janvier 1875, n°5, vue 4 (archives des Côtes-d’Armor)",
+     "url": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1875/N/"
+    }
+   ],
+   "preuve": "acte",
+   "prenoms": "Perrine",
+   "nom": "Hameon",
+   "naissance": "vers 1836",
+   "deces": "après janvier 1898",
+   "metier": "ménagère",
+   "bref": "Ménagère à Merdrignac",
+   "note": "Veuve, elle est présente au mariage de sa fille en 1898 et donne son accord. Elle ne sait pas signer. Elle porte le même nom que les Hameon de Merdrignac, du côté des Le Goff. Rien de lu ne dit s’ils sont parents. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne."
+  },
+  {
    "sosa": 48,
    "prenoms": "Louis Marie",
    "nom": "Rouillard",
@@ -1300,18 +1455,23 @@
     {
      "nom": "Arbre de Béatrice Danglades (Geneanet)",
      "url": "https://gw.geneanet.org/dralliug?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
+    },
+    {
+     "nom": "Mariage de Guillaume Blochet et Honorée Jouet, La Ferrière, 7 octobre 1847 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/226085"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Né à Beauval, un village de Bréhan",
-   "note": "L’arbre donne le 3 novembre, le jour de la déclaration. L’acte dit qu’il est né la veille, vers six heures du soir. Son parrain est son oncle Guillaume Boudart, boulanger. Le reste vient d’un arbre, pas d’un acte."
+   "note": "L’arbre donne le 3 novembre, le jour de la déclaration. L’acte dit qu’il est né la veille, vers six heures du soir. Son parrain est son oncle Guillaume Boudart, boulanger. Le relevé de son mariage le dit de Bréhan et nomme les mêmes parents que l’acte de naissance. Il perd deux enfants en bas âge à La Ferrière, en 1853 et en 1855.",
+   "mariage": "7 octobre 1847 à La Ferrière, Côtes-d’Armor"
   },
   {
    "sosa": 53,
    "prenoms": "Honorée",
    "nom": "Jouet",
    "naissance": "18 février 1824",
-   "lieu_naissance": "Plémet, Côtes-d'Armor",
+   "lieu_naissance": "La Ferrière, Côtes-d’Armor",
    "deces": "3 avril 1862",
    "lieu_deces": "Plumieux, Côtes-d'Armor",
    "sources": [
@@ -1326,10 +1486,19 @@
     {
      "nom": "Arbre de Béatrice Danglades (Geneanet)",
      "url": "https://gw.geneanet.org/dralliug?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
+    },
+    {
+     "nom": "Naissance d’Honorée Jouet, La Ferrière, 18 février 1824 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/naissance/personne/1874588"
+    },
+    {
+     "nom": "Mariage de Guillaume Blochet et Honorée Jouet, La Ferrière, 7 octobre 1847 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/226085"
     }
    ],
-   "preuve": "arbre",
-   "bref": "Morte à 38 ans"
+   "preuve": "releve",
+   "bref": "Morte à 38 ans",
+   "note": "Des arbres d’amateurs la font naître à Plémet. Le relevé des actes dit La Ferrière. Six de ses huit frères et sœurs meurent avant ses huit ans."
   },
   {
    "sosa": 54,
@@ -1351,11 +1520,16 @@
     {
      "nom": "Arbre de Béatrice Danglades (Geneanet)",
      "url": "https://gw.geneanet.org/dralliug?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
+    },
+    {
+     "nom": "Mariage de Pierre Thomas et Marie Joseph Le Clainche, Plumieux, 19 novembre 1841 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/780554"
     }
    ],
    "mariage": "19 novembre 1841 à Plumieux, Côtes-d'Armor",
-   "preuve": "arbre",
-   "bref": "Né à Plumieux"
+   "preuve": "releve",
+   "bref": "Né à Plumieux",
+   "note": "Il se marie à vingt-sept ans. Ses deux parents sont morts."
   },
   {
    "sosa": 55,
@@ -1377,10 +1551,15 @@
     {
      "nom": "Arbre de Béatrice Danglades (Geneanet)",
      "url": "https://gw.geneanet.org/dralliug?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
+    },
+    {
+     "nom": "Mariage de Pierre Thomas et Marie Joseph Le Clainche, Plumieux, 19 novembre 1841 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/780554"
     }
    ],
-   "preuve": "arbre",
-   "bref": "Née à Plumieux"
+   "preuve": "releve",
+   "bref": "Née à Plumieux",
+   "note": "Elle se marie à vingt-deux ans. Sa mère est morte, son père est vivant."
   },
   {
    "sosa": 56,
@@ -1391,7 +1570,7 @@
    "deces": "1er mars 1887",
    "lieu_deces": "Saint-Méen-le-Grand, Ille-et-Vilaine",
    "metier": "journalier",
-   "note": "Il naît au village de la Ménais. Il vit à Saint-Méen avec sa femme quand leur fils Mathurin passe devant l’armée. En 1876, il est compté dans une auberge de la rue de Merdrignac, à Saint-Méen, marié mais sans sa femme. En 1886, il est domestique chez une débitante, Marie Mathieu. Il meurt veuf, à l’hospice de Saint-Méen, à cinquante-huit ans. L’acte lui en donne cinquante-neuf. Le lien avec Sébastien passe par la fiche militaire de Mathurin, retrouvée par le nom, l’année et la commune de naissance.",
+   "note": "Il naît au village de la Ménais. Il vit à Saint-Méen avec sa femme quand leur fils Mathurin passe devant l’armée. En 1876, il est compté dans une auberge de la rue de Merdrignac, à Saint-Méen, marié mais sans sa femme. En 1886, il est domestique chez une débitante, Marie Mathieu. Il meurt veuf, à l’hospice de Saint-Méen, à cinquante-huit ans. L’acte lui en donne cinquante-neuf. Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés.",
    "sources": [
     {
      "nom": "Fiche militaire, classe 1882, matricule 300 (archives d’Ille-et-Vilaine)",
@@ -1412,17 +1591,26 @@
     {
      "nom": "Acte de décès, Saint-Méen-le-Grand, 2 mars 1887, n°18 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227561&idfic=269159&ref=227561&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage d’Aimé Bouillet et Marie Rose Hervé, Plumaugat, 26 octobre 1858 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/775151"
+    },
+    {
+     "nom": "Mariage de Mathurin Bouillet et Marie Louise Lenormand, Loscouët-sur-Meu, 17 mai 1885 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/369170"
     }
    ],
-   "preuve": "recoupe",
-   "bref": "Né avec une sœur jumelle"
+   "preuve": "releve",
+   "bref": "Né avec une sœur jumelle",
+   "mariage": "26 octobre 1858 à Plumaugat, Côtes-d’Armor"
   },
   {
    "sosa": 57,
-   "prenoms": "Marie",
+   "prenoms": "Marie Rose",
    "nom": "Hervé",
    "deces": "avant mars 1887",
-   "note": "Elle a son fils Mathurin à Plumaugat en 1862. Elle meurt avant son mari. Son mariage n’est pas à Saint-Méen-le-Grand ni dans sept communes voisines entre 1853 et 1862.",
+   "note": "Le relevé de son mariage lui donne vingt-neuf ans, la dit de Gaël et nomme ses parents. Elle a son fils Mathurin à Plumaugat en 1862. Elle meurt avant son mari.",
    "sources": [
     {
      "nom": "Fiche militaire, classe 1882, matricule 300 (archives d’Ille-et-Vilaine)",
@@ -1431,10 +1619,20 @@
     {
      "nom": "Acte de décès, Saint-Méen-le-Grand, 2 mars 1887, n°18 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227561&idfic=269159&ref=227561&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage d’Aimé Bouillet et Marie Rose Hervé, Plumaugat, 26 octobre 1858 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/775151"
+    },
+    {
+     "nom": "Mariage de Mathurin Bouillet et Marie Louise Lenormand, Loscouët-sur-Meu, 17 mai 1885 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/369170"
     }
    ],
-   "preuve": "recoupe",
-   "bref": "Mère de Mathurin Bouillet"
+   "preuve": "releve",
+   "bref": "Mère de Mathurin Bouillet",
+   "naissance": "vers 1829",
+   "lieu_naissance": "Gaël, Ille-et-Vilaine"
   },
   {
    "sosa": 58,
@@ -1444,7 +1642,7 @@
    "lieu_naissance": "Iffendic, Ille-et-Vilaine",
    "mariage": "19 juillet 1846 à Iffendic, Ille-et-Vilaine",
    "metier": "laboureur",
-   "note": "Il signe l’acte de naissance de sa fille en 1863. Il naît à la Ville Jehan. Il perd sa mère à dix ans et son père à dix-sept. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination. Son nom n’est pas dans les tables des décès d’Iffendic de 1863 à 1882. En 1846, il vit encore à la Ville Jehan, chez la seconde femme de son père et son nouveau mari. En 1851 et en 1861, il est laboureur à la Ville Riou, avec Rose et leurs enfants. En 1866, c’est son demi-frère Jean qui y vit.",
+   "note": "Il signe l’acte de naissance de sa fille en 1863. Il naît à la Ville Jehan. Il perd sa mère à dix ans et son père à dix-sept. Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés. Son nom n’est pas dans les tables des décès d’Iffendic de 1863 à 1882. En 1846, il vit encore à la Ville Jehan, chez la seconde femme de son père et son nouveau mari. En 1851 et en 1861, il est laboureur à la Ville Riou, avec Rose et leurs enfants. En 1866, c’est son demi-frère Jean qui y vit.",
    "sources": [
     {
      "nom": "Acte de mariage, Iffendic, 19 juillet 1846, n°24 (archives d’Ille-et-Vilaine)",
@@ -1483,7 +1681,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=543355&idfic=702869&ref=543355&appliCindoc=THOPDESC&resX=1500&resY=900&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Laboureur à Iffendic"
   },
   {
@@ -1527,9 +1725,9 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=543354&idfic=702867&ref=543354&appliCindoc=THOPDESC&resX=1500&resY=900&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Cultivatrice à Iffendic",
-   "note": "Elle naît à Canlou. Son père a cinquante-cinq ans d’après l’acte, cinquante-quatre d’après son baptême. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination. Son nom n’est pas dans les tables des décès d’Iffendic de 1863 à 1882. En 1846, elle vit à la Ville Riou avec son père et sa sœur Noëlle. Elle y vit encore en 1861, avec Joseph et cinq enfants."
+   "note": "Elle naît à Canlou. Son père a cinquante-cinq ans d’après l’acte, cinquante-quatre d’après son baptême. Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés. Son nom n’est pas dans les tables des décès d’Iffendic de 1863 à 1882. En 1846, elle vit à la Ville Riou avec son père et sa sœur Noëlle. Elle y vit encore en 1861, avec Joseph et cinq enfants."
   },
   {
    "sosa": 62,
@@ -1725,6 +1923,32 @@
    "bref": "En vie en 1864"
   },
   {
+   "sosa": 76,
+   "sources": [
+    {
+     "nom": "Décès de François Sotinel, Illifaut, 31 janvier 1872 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/deces/personne/603382"
+    }
+   ],
+   "preuve": "releve",
+   "prenoms": "Joseph",
+   "nom": "Sotinel",
+   "bref": "Père de François Sotinel"
+  },
+  {
+   "sosa": 77,
+   "sources": [
+    {
+     "nom": "Décès de François Sotinel, Illifaut, 31 janvier 1872 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/deces/personne/603382"
+    }
+   ],
+   "preuve": "releve",
+   "prenoms": "Françoise",
+   "nom": "Josse",
+   "bref": "Mère de François Sotinel"
+  },
+  {
    "sosa": 78,
    "prenoms": "Joseph Mathurin",
    "nom": "Androuet",
@@ -1845,6 +2069,10 @@
     {
      "nom": "Acte de décès, Brignac, 16 mai 1867, n°3 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/498"
+    },
+    {
+     "nom": "Mariage de Joseph Souasbaud et Marie Rose Marivin, Loscouët-sur-Meu, 21 novembre 1835 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/368743"
     }
    ],
    "preuve": "acte",
@@ -1853,7 +2081,8 @@
    "bref": "Laboureur",
    "naissance": "vers 1806",
    "lieu_naissance": "Trémorel, Côtes-d’Armor",
-   "lieu_deces": "Brignac, Morbihan"
+   "lieu_deces": "Brignac, Morbihan",
+   "mariage": "21 novembre 1835 à Loscouët-sur-Meu, Côtes-d’Armor"
   },
   {
    "sosa": 83,
@@ -1868,6 +2097,10 @@
     {
      "nom": "Acte de décès, Brignac, 3 octobre 1885, n°11 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a4ff442127/daogrp/0/75"
+    },
+    {
+     "nom": "Mariage de Joseph Souasbaud et Marie Rose Marivin, Loscouët-sur-Meu, 21 novembre 1835 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/368743"
     }
    ],
    "preuve": "acte",
@@ -1961,6 +2194,121 @@
    "bref": "Morte quand sa fille avait 7 ans",
    "naissance": "vers 1790",
    "metier": "cultivatrice"
+  },
+  {
+   "sosa": 88,
+   "sources": [
+    {
+     "nom": "Acte de mariage, Merdrignac, 14 janvier 1857, n°1, vue 2 (archives des Côtes-d’Armor)",
+     "url": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1857/M/"
+    }
+   ],
+   "preuve": "acte",
+   "prenoms": "Joseph",
+   "nom": "Hue",
+   "deces": "10 février 1843",
+   "lieu_deces": "Merdrignac, Côtes-d’Armor",
+   "bref": "Mort à Merdrignac en 1843",
+   "note": "Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne."
+  },
+  {
+   "sosa": 89,
+   "sources": [
+    {
+     "nom": "Acte de mariage, Merdrignac, 14 janvier 1857, n°1, vue 2 (archives des Côtes-d’Armor)",
+     "url": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1857/M/"
+    }
+   ],
+   "preuve": "acte",
+   "prenoms": "Mathurine",
+   "nom": "Hingant",
+   "deces": "31 décembre 1834",
+   "lieu_deces": "Merdrignac, Côtes-d’Armor",
+   "bref": "Son fils a huit ans quand elle meurt",
+   "note": "Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne."
+  },
+  {
+   "sosa": 90,
+   "sources": [
+    {
+     "nom": "Acte de mariage, Merdrignac, 1er juillet 1813, n°29, vue 25 (archives des Côtes-d’Armor)",
+     "url": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1813/M/"
+    },
+    {
+     "nom": "Acte de mariage, Merdrignac, 14 janvier 1857, n°1, vue 2 (archives des Côtes-d’Armor)",
+     "url": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1857/M/"
+    }
+   ],
+   "preuve": "acte",
+   "prenoms": "Joseph",
+   "nom": "Crambert",
+   "naissance": "28 janvier 1793",
+   "lieu_naissance": "Merdrignac, Côtes-d’Armor",
+   "deces": "après janvier 1857",
+   "mariage": "1er juillet 1813 à Merdrignac, Côtes-d’Armor",
+   "metier": "laboureur",
+   "bref": "Marié à vingt ans",
+   "note": "Il est mineur et orphelin quand il se marie : sa famille se réunit pour donner son accord. En 1857, il est cultivateur et assiste au mariage de sa fille Julienne. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne."
+  },
+  {
+   "sosa": 91,
+   "sources": [
+    {
+     "nom": "Acte de mariage, Merdrignac, 1er juillet 1813, n°29, vue 25 (archives des Côtes-d’Armor)",
+     "url": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1813/M/"
+    },
+    {
+     "nom": "Acte de mariage, Merdrignac, 14 janvier 1857, n°1, vue 2 (archives des Côtes-d’Armor)",
+     "url": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1857/M/"
+    }
+   ],
+   "preuve": "acte",
+   "prenoms": "Louise",
+   "nom": "Jamet",
+   "naissance": "4 décembre 1789",
+   "lieu_naissance": "Merdrignac, Côtes-d’Armor",
+   "deces": "après janvier 1857",
+   "metier": "cultivatrice",
+   "bref": "Orpheline à treize ans",
+   "note": "L’acte de mariage lui donne vingt-quatre ans. Elle en a vingt-trois. En 1857, elle assiste au mariage de sa fille Julienne. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne."
+  },
+  {
+   "sosa": 92,
+   "sources": [
+    {
+     "nom": "Décès de Joseph Courtel, Merdrignac, 4 février 1884 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/deces/personne/1214710"
+    },
+    {
+     "nom": "Décès de Joseph Courtel père, Merdrignac, 14 août 1867 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/deces/personne/1213113"
+    }
+   ],
+   "preuve": "releve",
+   "prenoms": "Joseph",
+   "nom": "Courtel",
+   "deces": "14 août 1867",
+   "lieu_deces": "Merdrignac, Côtes-d’Armor",
+   "bref": "Père de Joseph Courtel",
+   "note": "Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne."
+  },
+  {
+   "sosa": 93,
+   "sources": [
+    {
+     "nom": "Décès de Joseph Courtel, Merdrignac, 4 février 1884 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/deces/personne/1214710"
+    },
+    {
+     "nom": "Décès de Joseph Courtel père, Merdrignac, 14 août 1867 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/deces/personne/1213113"
+    }
+   ],
+   "preuve": "releve",
+   "prenoms": "Marie Jeanne",
+   "nom": "Carmouet",
+   "bref": "Mère de Joseph Courtel",
+   "note": "Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne."
   },
   {
    "sosa": 96,
@@ -2173,9 +2521,13 @@
     {
      "nom": "Arbre de Béatrice Danglades (Geneanet)",
      "url": "https://gw.geneanet.org/dralliug?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
+    },
+    {
+     "nom": "Mariage de Guillaume Blochet et Honorée Jouet, La Ferrière, 7 octobre 1847 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/226085"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Laboureur à Bréhan",
    "metier": "laboureur",
    "note": "Il habite Beauval, à Bréhan, en 1818. Ses dates viennent d’un arbre, pas d’un acte."
@@ -2198,9 +2550,13 @@
     {
      "nom": "Arbre de Béatrice Danglades (Geneanet)",
      "url": "https://gw.geneanet.org/dralliug?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
+    },
+    {
+     "nom": "Mariage de Guillaume Blochet et Honorée Jouet, La Ferrière, 7 octobre 1847 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/226085"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Morte vers 44 ans, son fils Guillaume en a 17",
    "note": "Son frère Guillaume est boulanger à Beauval, à Bréhan, en 1818. Ses dates viennent d’un arbre, pas d’un acte."
   },
@@ -2208,7 +2564,7 @@
    "sosa": 106,
    "prenoms": "Joseph",
    "nom": "Jouet",
-   "naissance": "vers 1792",
+   "naissance": "4 mars 1794",
    "sources": [
     {
      "nom": "Arbre de Patricia Henry (Geneanet)",
@@ -2217,10 +2573,20 @@
     {
      "nom": "Arbre de Béatrice Danglades (Geneanet)",
      "url": "https://gw.geneanet.org/dralliug?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
+    },
+    {
+     "nom": "Mariage de Joseph Jouet et Mathurine Cadoret, La Ferrière, 8 novembre 1819 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/225972"
+    },
+    {
+     "nom": "Naissance de Joseph Jouet, La Ferrière, 4 mars 1794 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/naissance/personne/1873845"
     }
    ],
-   "preuve": "arbre",
-   "bref": "Père d’Honorée Jouet"
+   "preuve": "releve",
+   "bref": "Père d’Honorée Jouet",
+   "lieu_naissance": "La Ferrière, Côtes-d’Armor",
+   "mariage": "8 novembre 1819 à La Ferrière, Côtes-d’Armor"
   },
   {
    "sosa": 107,
@@ -2234,10 +2600,23 @@
     {
      "nom": "Arbre de Béatrice Danglades (Geneanet)",
      "url": "https://gw.geneanet.org/dralliug?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
+    },
+    {
+     "nom": "Mariage de Joseph Jouet et Mathurine Cadoret, La Ferrière, 8 novembre 1819 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/225972"
+    },
+    {
+     "nom": "Naissance de Mathurine Cadoret, La Ferrière, 10 janvier 1793 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/naissance/personne/1873802"
     }
    ],
-   "preuve": "arbre",
-   "bref": "Mère d’Honorée Jouet"
+   "preuve": "releve",
+   "bref": "Perd six enfants en sept ans",
+   "naissance": "10 janvier 1793",
+   "lieu_naissance": "La Ferrière, Côtes-d’Armor",
+   "deces": "20 novembre 1844",
+   "lieu_deces": "La Ferrière, Côtes-d’Armor",
+   "note": "Elle a neuf enfants entre 1821 et 1832. Six meurent entre juillet 1824 et août 1831."
   },
   {
    "sosa": 108,
@@ -2249,10 +2628,19 @@
     {
      "nom": "Arbre de Patricia Henry (Geneanet)",
      "url": "https://gw.geneanet.org/fanou77?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
+    },
+    {
+     "nom": "Mariage de Pierre Thomas et Mathurine Le Borgne, Plumieux, 23 février 1813 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/779925"
+    },
+    {
+     "nom": "Mariage de Pierre Thomas et Marie Joseph Le Clainche, Plumieux, 19 novembre 1841 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/780554"
     }
    ],
-   "preuve": "arbre",
-   "bref": "Mort vers 43 ans, son fils Pierre en a 13"
+   "preuve": "releve",
+   "bref": "Mort vers 43 ans, son fils Pierre en a 13",
+   "mariage": "23 février 1813 à Plumieux, Côtes-d’Armor"
   },
   {
    "sosa": 109,
@@ -2264,10 +2652,19 @@
     {
      "nom": "Arbre de Patricia Henry (Geneanet)",
      "url": "https://gw.geneanet.org/fanou77?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
+    },
+    {
+     "nom": "Mariage de Pierre Thomas et Mathurine Le Borgne, Plumieux, 23 février 1813 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/779925"
+    },
+    {
+     "nom": "Mariage de Pierre Thomas et Marie Joseph Le Clainche, Plumieux, 19 novembre 1841 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/780554"
     }
    ],
-   "preuve": "arbre",
-   "bref": "Morte vers 37 ans, son fils Pierre en a 15"
+   "preuve": "releve",
+   "bref": "Morte vers 37 ans, son fils Pierre en a 15",
+   "note": "Veuve, elle se remarie à Plumieux le 16 mai 1828 avec Guillaume Fléhoc."
   },
   {
    "sosa": 110,
@@ -2285,15 +2682,19 @@
     {
      "nom": "Arbre de Patricia Henry (Geneanet)",
      "url": "https://gw.geneanet.org/fanou77?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
+    },
+    {
+     "nom": "Mariage de Pierre Thomas et Marie Joseph Le Clainche, Plumieux, 19 novembre 1841 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/780554"
     }
    ],
-   "preuve": "arbre",
+   "preuve": "releve",
    "bref": "Mort à 83 ans"
   },
   {
    "sosa": 111,
    "prenoms": "Marie",
-   "nom": "Mayeux",
+   "nom": "Mahieux",
    "naissance": "1er janvier 1784",
    "lieu_naissance": "Plumieux, Côtes-d'Armor",
    "deces": "6 décembre 1822",
@@ -2306,10 +2707,15 @@
     {
      "nom": "Arbre de Patricia Henry (Geneanet)",
      "url": "https://gw.geneanet.org/fanou77?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
+    },
+    {
+     "nom": "Mariage de Pierre Thomas et Marie Joseph Le Clainche, Plumieux, 19 novembre 1841 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/780554"
     }
    ],
-   "preuve": "arbre",
-   "bref": "Morte à 38 ans"
+   "preuve": "releve",
+   "bref": "Morte à 38 ans",
+   "note": "Le relevé des actes écrit son nom Mahieux. Un arbre d’amateur écrit Mayeux."
   },
   {
    "sosa": 112,
@@ -2339,7 +2745,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227561&idfic=269159&ref=227561&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Laboureur à la Ménais, à Saint-Méen"
   },
   {
@@ -2370,8 +2776,35 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227561&idfic=269159&ref=227561&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Elle signe à son mariage, pas son mari"
+  },
+  {
+   "sosa": 114,
+   "sources": [
+    {
+     "nom": "Mariage d’Aimé Bouillet et Marie Rose Hervé, Plumaugat, 26 octobre 1858 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/775151"
+    }
+   ],
+   "preuve": "releve",
+   "prenoms": "Louis",
+   "nom": "Hervé",
+   "bref": "Père de Marie Rose Hervé"
+  },
+  {
+   "sosa": 115,
+   "sources": [
+    {
+     "nom": "Mariage d’Aimé Bouillet et Marie Rose Hervé, Plumaugat, 26 octobre 1858 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/775151"
+    }
+   ],
+   "preuve": "releve",
+   "prenoms": "Marie Rose",
+   "nom": "Lévy",
+   "bref": "Mère de Marie Rose Hervé",
+   "note": "Le relevé écrit Lévy en 1858. En 1867, à Plumaugat, une Anne Marie Hervé se marie, fille de Jeanne Rose « Levit » : c’est peut-être la même femme."
   },
   {
    "sosa": 116,
@@ -2405,9 +2838,9 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265456&idfic=307541&ref=265456&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Cultivateur à Iffendic",
-   "note": "Après la mort de Jeanne, en 1830, il se remarie : une cultivatrice prénommée Marie déclare la mort de « son époux ». Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination. Il a aussi un fils Jean, né vers 1834 : en 1863, l’acte de naissance de Marie Louise le dit oncle du bébé."
+   "note": "Après la mort de Jeanne, en 1830, il se remarie : une cultivatrice prénommée Marie déclare la mort de « son époux ». Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés. Il a aussi un fils Jean, né vers 1834 : en 1863, l’acte de naissance de Marie Louise le dit oncle du bébé."
   },
   {
    "sosa": 117,
@@ -2418,7 +2851,7 @@
    "deces": "13 mars 1830",
    "lieu_deces": "Iffendic, Ille-et-Vilaine",
    "metier": "cultivatrice",
-   "note": "Son acte de mariage date sa naissance du 8 vendémiaire an III, soit le 29 septembre 1794. Elle naît et meurt à la Ville Jehan. Son père Louis est présent à la déclaration de sa mort. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination.",
+   "note": "Son acte de mariage date sa naissance du 8 vendémiaire an III, soit le 29 septembre 1794. Elle naît et meurt à la Ville Jehan. Son père Louis est présent à la déclaration de sa mort. Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés.",
    "sources": [
     {
      "nom": "Acte de mariage, Iffendic, 23 juin 1816 (archives d’Ille-et-Vilaine)",
@@ -2433,7 +2866,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265525&idfic=307610&ref=265525&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Mariée à vingt et un ans"
   },
   {
@@ -2445,7 +2878,7 @@
    "deces": "15 décembre 1849",
    "mariage": "8 août 1822 à Iffendic, Ille-et-Vilaine",
    "metier": "cultivateur",
-   "note": "Il naît à Iffendic et est baptisé à La Nouaye le lendemain. Il est veuf d’une première femme, Françoise, morte le 15 mars 1819. En 1846, il assiste au mariage de sa fille Rose. Il meurt à la Ville Riou, à Iffendic. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination. En 1834, il signe l’acte de décès de sa femme. En 1825, à la naissance de Rose, il dit encore ne pas savoir signer. Son acte de décès appelle sa mère et sa première femme Perrine ; son acte de mariage les appelle Françoise. En 1846, veuf, il vit à la Ville Riou avec ses filles Rose et Noëlle.",
+   "note": "Il naît à Iffendic et est baptisé à La Nouaye le lendemain. Il est veuf d’une première femme, Françoise, morte le 15 mars 1819. En 1846, il assiste au mariage de sa fille Rose. Il meurt à la Ville Riou, à Iffendic. Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés. En 1834, il signe l’acte de décès de sa femme. En 1825, à la naissance de Rose, il dit encore ne pas savoir signer. Son acte de décès appelle sa mère et sa première femme Perrine ; son acte de mariage les appelle Françoise. En 1846, veuf, il vit à la Ville Riou avec ses filles Rose et Noëlle.",
    "sources": [
     {
      "nom": "Acte de mariage, Iffendic, 8 août 1822 (archives d’Ille-et-Vilaine)",
@@ -2476,7 +2909,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=543351&idfic=702861&ref=543351&appliCindoc=THOPDESC&resX=1500&resY=900&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Remarié à cinquante et un ans",
    "lieu_deces": "Iffendic, Ille-et-Vilaine"
   },
@@ -2507,9 +2940,9 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=788868&idfic=1681041&ref=788868&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Cultivatrice à Iffendic",
-   "note": "Elle naît au Plessis, à Saint-Gonlay. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination. Elle meurt à Canlou, à quarante et un ans d’après son baptême."
+   "note": "Elle naît au Plessis, à Saint-Gonlay. Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés. Elle meurt à Canlou, à quarante et un ans d’après son baptême."
   },
   {
    "sosa": 124,
@@ -2623,19 +3056,30 @@
     {
      "nom": "Acte : naissance de Pierre Joseph Le Goff, Brignac, 3 juillet 1796 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/17"
+    },
+    {
+     "nom": "Mariage de Mathurin Le Goff et Yvonne Le Bescon, La Ferrière, 8 mai 1793 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/225831"
+    },
+    {
+     "nom": "Décès de Mathurin Le Goff, Illifaut, 12 mars 1806 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/deces/personne/601035"
     }
    ],
    "preuve": "acte",
    "metier": "sabotier",
-   "fratrie": "Joseph, sabotier (frère probable)",
-   "note": "En 1796, il est déjà sabotier au village de la Ville Derré, à Brignac. Son dernier fils, Jean François, naît onze semaines après sa mort. En 1796, l’acte de naissance de son fils Pierre dit que tous les présents sont sabotiers, sa belle-sœur Suzanne Le Bescon comprise.",
-   "bref": "Son dernier fils naît après sa mort"
+   "fratrie": "Joseph, sabotier ; Mathurine, morte à cinq ans ; Noël, né en 1783",
+   "note": "Le relevé de son mariage lui donne trente-trois ans et le dit de Malansac. Il se marie le même jour que son frère Joseph, qui épouse la sœur d’Yvonne. En 1796, il est sabotier au village de la Ville Derré, à Brignac. Il meurt à quarante-six ans. Son dernier fils, Jean François, naît onze semaines après sa mort. En 1796, l’acte de naissance de son fils Pierre dit que tous les présents sont sabotiers, sa belle-sœur Suzanne Le Bescon comprise.",
+   "bref": "Son dernier fils naît après sa mort",
+   "naissance": "vers 1760",
+   "lieu_naissance": "Malansac, Morbihan",
+   "mariage": "8 mai 1793 à La Ferrière, Côtes-d’Armor"
   },
   {
    "sosa": 129,
    "prenoms": "Yvonne",
    "nom": "Le Bescon",
-   "naissance": "vers 1772",
+   "naissance": "vers 1771",
    "deces": "après avril 1819",
    "sources": [
     {
@@ -2649,12 +3093,17 @@
     {
      "nom": "Acte de naissance de Jean François Le Goff, Brignac, 30 mai 1806, n°12 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/66"
+    },
+    {
+     "nom": "Mariage de Mathurin Le Goff et Yvonne Le Bescon, La Ferrière, 8 mai 1793 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/225831"
     }
    ],
    "preuve": "acte",
    "metier": "filandière",
-   "note": "Une filandière file la laine ou le lin. Elle est veuve à 34 ans environ. En 1819, elle habite la Corbinaye, à Brignac. Un sabotier de Ménéac, Yves Alliveroux (?), déclare la naissance de son dernier fils, en 1806. Il l’appelle « sa belle-sœur ».",
-   "bref": "Filandière"
+   "note": "Le relevé de son mariage lui donne vingt-deux ans et la dit de Moncontour. Une filandière file la laine ou le lin. Elle est veuve à 35 ans environ. En 1819, elle habite la Corbinaye, à Brignac. Un sabotier de Ménéac, Yves Alliveroux (?), déclare la naissance de son dernier fils, en 1806. Il l’appelle « sa belle-sœur ».",
+   "bref": "Filandière",
+   "lieu_naissance": "Moncontour, Côtes-d’Armor"
   },
   {
    "sosa": 130,
@@ -2698,12 +3147,17 @@
     {
      "nom": "Acte de mariage, Brignac, 23 mai 1828, n°30 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/60"
+    },
+    {
+     "nom": "Mariage de Julien Hameon et Julienne Pirio, Merdrignac, 10 septembre 1801 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/416278"
     }
    ],
    "preuve": "acte",
    "metier": "laboureur",
    "note": "Il habite Merdrignac. Il signe l’acte de mariage de son fils de sa main, alors que les mariés ne savent pas signer.",
-   "bref": "Laboureur, il savait signer"
+   "bref": "Laboureur, il savait signer",
+   "mariage": "10 septembre 1801 à Merdrignac, Côtes-d’Armor"
   },
   {
    "sosa": 133,
@@ -2919,6 +3373,10 @@
     {
      "nom": "Acte de décès, Brignac, 16 mai 1867, n°3 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/498"
+    },
+    {
+     "nom": "Mariage de Joseph Souasbaud et Marie Rose Marivin, Loscouët-sur-Meu, 21 novembre 1835 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/368743"
     }
    ],
    "preuve": "acte",
@@ -2933,6 +3391,10 @@
     {
      "nom": "Acte de décès, Brignac, 16 mai 1867, n°3 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/498"
+    },
+    {
+     "nom": "Mariage de Joseph Souasbaud et Marie Rose Marivin, Loscouët-sur-Meu, 21 novembre 1835 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/368743"
     }
    ],
    "preuve": "acte",
@@ -2941,17 +3403,21 @@
   },
   {
    "sosa": 166,
-   "prenoms": "René (?)",
+   "prenoms": "René",
    "nom": "Marivin",
    "sources": [
     {
      "nom": "Acte de décès, Brignac, 3 octobre 1885, n°11 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a4ff442127/daogrp/0/75"
+    },
+    {
+     "nom": "Mariage de Joseph Souasbaud et Marie Rose Marivin, Loscouët-sur-Meu, 21 novembre 1835 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/368743"
     }
    ],
    "preuve": "acte",
-   "note": "L’acte de décès de sa fille Marie Rose le nomme comme son père. Le prénom est difficile à lire. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
-   "bref": "Prénom difficile à lire"
+   "note": "L’acte de décès de sa fille Marie Rose le nomme comme son père. Le prénom y est difficile à lire. Le relevé du mariage de 1835 confirme : René. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
+   "bref": "Père de Marie Rose Marivin"
   },
   {
    "sosa": 167,
@@ -2961,6 +3427,10 @@
     {
      "nom": "Acte de décès, Brignac, 3 octobre 1885, n°11 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a4ff442127/daogrp/0/75"
+    },
+    {
+     "nom": "Mariage de Joseph Souasbaud et Marie Rose Marivin, Loscouët-sur-Meu, 21 novembre 1835 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/368743"
     }
    ],
    "preuve": "acte",
@@ -3055,6 +3525,70 @@
    "preuve": "acte",
    "note": "L’acte de décès de sa fille Jeanne la nomme comme sa mère. Sevestre est la lecture la plus probable. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
    "bref": "Nom difficile à lire"
+  },
+  {
+   "sosa": 180,
+   "sources": [
+    {
+     "nom": "Acte de mariage, Merdrignac, 1er juillet 1813, n°29, vue 25 (archives des Côtes-d’Armor)",
+     "url": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1813/M/"
+    }
+   ],
+   "preuve": "acte",
+   "prenoms": "Jean",
+   "nom": "Crambert",
+   "deces": "8 août 1811",
+   "lieu_deces": "Merdrignac, Côtes-d’Armor",
+   "bref": "Mort à Merdrignac en 1811",
+   "note": "Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne."
+  },
+  {
+   "sosa": 181,
+   "sources": [
+    {
+     "nom": "Acte de mariage, Merdrignac, 1er juillet 1813, n°29, vue 25 (archives des Côtes-d’Armor)",
+     "url": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1813/M/"
+    }
+   ],
+   "preuve": "acte",
+   "prenoms": "Jeanne",
+   "nom": "Urvoy",
+   "deces": "2 décembre 1795",
+   "lieu_deces": "Merdrignac, Côtes-d’Armor",
+   "bref": "Son fils a deux ans quand elle meurt",
+   "note": "L’acte date sa mort du 11 frimaire an IV. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne."
+  },
+  {
+   "sosa": 182,
+   "sources": [
+    {
+     "nom": "Acte de mariage, Merdrignac, 1er juillet 1813, n°29, vue 25 (archives des Côtes-d’Armor)",
+     "url": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1813/M/"
+    }
+   ],
+   "preuve": "acte",
+   "prenoms": "Julien",
+   "nom": "Jamet",
+   "deces": "janvier 1803",
+   "lieu_deces": "Merdrignac, Côtes-d’Armor",
+   "bref": "Mort quelques jours avant sa femme",
+   "note": "L’acte date sa mort de pluviôse an XI. Le jour est difficile à lire. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne."
+  },
+  {
+   "sosa": 183,
+   "sources": [
+    {
+     "nom": "Acte de mariage, Merdrignac, 1er juillet 1813, n°29, vue 25 (archives des Côtes-d’Armor)",
+     "url": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1813/M/"
+    }
+   ],
+   "preuve": "acte",
+   "prenoms": "Julienne",
+   "nom": "Hervé",
+   "deces": "29 janvier 1803",
+   "lieu_deces": "Merdrignac, Côtes-d’Armor",
+   "bref": "Morte quelques jours après son mari",
+   "note": "L’acte date sa mort du 9 pluviôse an XI. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne."
   },
   {
    "sosa": 192,
@@ -3481,10 +4015,72 @@
     {
      "nom": "Arbre de Béatrice Danglades (Geneanet)",
      "url": "https://gw.geneanet.org/dralliug?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
+    },
+    {
+     "nom": "Mariage de Joseph Jouet et Mathurine Cadoret, La Ferrière, 8 novembre 1819 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/225972"
+    },
+    {
+     "nom": "Mariage de Joseph Jouet et Marie Baud, La Ferrière, 11 février 1789 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/225805"
     }
    ],
-   "preuve": "arbre",
-   "bref": "Père de Joseph Jouet"
+   "preuve": "releve",
+   "bref": "Père de Joseph Jouet",
+   "prenoms": "Joseph",
+   "mariage": "11 février 1789 à La Ferrière, Côtes-d’Armor"
+  },
+  {
+   "sosa": 213,
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Jouet et Marie Baud, La Ferrière, 11 février 1789 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/225805"
+    },
+    {
+     "nom": "Mariage de Joseph Jouet et Mathurine Cadoret, La Ferrière, 8 novembre 1819 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/225972"
+    }
+   ],
+   "preuve": "releve",
+   "prenoms": "Marie",
+   "nom": "Baud",
+   "bref": "Mère de Joseph Jouet"
+  },
+  {
+   "sosa": 214,
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Jouet et Mathurine Cadoret, La Ferrière, 8 novembre 1819 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/225972"
+    },
+    {
+     "nom": "Naissance de Mathurine Cadoret, La Ferrière, 10 janvier 1793 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/naissance/personne/1873802"
+    }
+   ],
+   "preuve": "releve",
+   "prenoms": "Joseph",
+   "nom": "Cadoret",
+   "bref": "Père de Mathurine Cadoret"
+  },
+  {
+   "sosa": 215,
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Jouet et Mathurine Cadoret, La Ferrière, 8 novembre 1819 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/225972"
+    },
+    {
+     "nom": "Naissance de Mathurine Cadoret, La Ferrière, 10 janvier 1793 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/naissance/personne/1873802"
+    }
+   ],
+   "preuve": "releve",
+   "prenoms": "Jacquette",
+   "nom": "Jouet",
+   "bref": "Mère de Mathurine Cadoret",
+   "note": "Elle porte le même nom que son gendre Joseph Jouet. Rien de lu ne dit s’ils sont parents."
   },
   {
    "sosa": 216,
@@ -3496,10 +4092,19 @@
     {
      "nom": "Arbre de Patricia Henry (Geneanet)",
      "url": "https://gw.geneanet.org/fanou77?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
+    },
+    {
+     "nom": "Mariage de Joseph Thomas et Olive Quinio, Plumieux, 10 février 1777 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/778924"
+    },
+    {
+     "nom": "Mariage de Pierre Thomas et Mathurine Le Borgne, Plumieux, 23 février 1813 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/779925"
     }
    ],
-   "preuve": "arbre",
-   "bref": "Mort vers 54 ans, né sous Louis XV"
+   "preuve": "releve",
+   "bref": "Mort vers 54 ans, né sous Louis XV",
+   "mariage": "10 février 1777 à Plumieux, Côtes-d’Armor"
   },
   {
    "sosa": 217,
@@ -3511,9 +4116,17 @@
     {
      "nom": "Arbre de Patricia Henry (Geneanet)",
      "url": "https://gw.geneanet.org/fanou77?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
+    },
+    {
+     "nom": "Mariage de Joseph Thomas et Olive Quinio, Plumieux, 10 février 1777 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/778924"
+    },
+    {
+     "nom": "Mariage de Pierre Thomas et Mathurine Le Borgne, Plumieux, 23 février 1813 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/779925"
     }
    ],
-   "preuve": "arbre",
+   "preuve": "releve",
    "bref": "Morte vers 45 ans, son fils Pierre en a 20"
   },
   {
@@ -3526,10 +4139,19 @@
     {
      "nom": "Arbre de Patricia Henry (Geneanet)",
      "url": "https://gw.geneanet.org/fanou77?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
+    },
+    {
+     "nom": "Mariage de Joseph Le Borgne et Périne Amiault, Plumieux, 10 février 1777 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/778917"
+    },
+    {
+     "nom": "Mariage de Pierre Thomas et Mathurine Le Borgne, Plumieux, 23 février 1813 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/779925"
     }
    ],
-   "preuve": "arbre",
-   "bref": "Mort vers 67 ans, 23 ans après sa femme"
+   "preuve": "releve",
+   "bref": "Mort vers 67 ans, 23 ans après sa femme",
+   "mariage": "10 février 1777 à Plumieux, Côtes-d’Armor"
   },
   {
    "sosa": 219,
@@ -3541,10 +4163,19 @@
     {
      "nom": "Arbre de Patricia Henry (Geneanet)",
      "url": "https://gw.geneanet.org/fanou77?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
+    },
+    {
+     "nom": "Mariage de Joseph Le Borgne et Périne Amiault, Plumieux, 10 février 1777 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/778917"
+    },
+    {
+     "nom": "Mariage de Pierre Thomas et Mathurine Le Borgne, Plumieux, 23 février 1813 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/779925"
     }
    ],
-   "preuve": "arbre",
-   "bref": "Morte vers 36 ans, sa fille Mathurine a 1 an"
+   "preuve": "releve",
+   "bref": "Morte vers 36 ans, sa fille Mathurine a 1 an",
+   "note": "Le relevé des actes écrit son nom Amiault."
   },
   {
    "sosa": 220,
@@ -3635,7 +4266,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227789&idfic=269387&ref=227789&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Laboureur au Crouais, puis à Saint-Méen",
    "naissance": "9 janvier 1762",
    "lieu_naissance": "Le Crouais, Ille-et-Vilaine",
@@ -3668,7 +4299,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227789&idfic=269387&ref=227789&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Mère de Jean Mathurin Bouillet",
    "naissance": "24 novembre 1763",
    "lieu_naissance": "Saint-Méen-le-Grand, Ille-et-Vilaine",
@@ -3710,7 +4341,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227789&idfic=269387&ref=227789&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Laboureur à la Ménais, à Saint-Méen",
    "mariage": "14 novembre 1775 à Saint-Méen-le-Grand, Ille-et-Vilaine"
   },
@@ -3741,7 +4372,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227789&idfic=269387&ref=227789&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Cultivatrice à la Ménais, à Saint-Méen",
    "mariage": "14 novembre 1775 à Saint-Méen-le-Grand, Ille-et-Vilaine"
   },
@@ -3756,9 +4387,9 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265362&idfic=307447&ref=265362&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Mort quand son fils a sept ans",
-   "note": "Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination."
+   "note": "Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés."
   },
   {
    "sosa": 233,
@@ -3775,9 +4406,9 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265507&idfic=307592&ref=265507&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Veuve deux fois, morte à soixante ans",
-   "note": "Veuve de Joseph Lenormand, elle se remarie avec Mathurin Rigaud. Son fils Jean déclare sa mort. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination.",
+   "note": "Veuve de Joseph Lenormand, elle se remarie avec Mathurin Rigaud. Son fils Jean déclare sa mort. Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés.",
    "naissance": "vers 1749",
    "lieu_deces": "Iffendic, Ille-et-Vilaine",
    "metier": "cultivatrice"
@@ -3801,9 +4432,9 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265525&idfic=307610&ref=265525&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Cultivateur à Iffendic",
-   "note": "Il a cinquante-trois ans quand il déclare la mort de sa femme en 1813. Il vit à la Ville Jehan, à Iffendic. En mars 1830, à soixante-dix ans, il déclare la mort de sa fille Jeanne avec son gendre. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination.",
+   "note": "Il a cinquante-trois ans quand il déclare la mort de sa femme en 1813. Il vit à la Ville Jehan, à Iffendic. En mars 1830, à soixante-dix ans, il déclare la mort de sa fille Jeanne avec son gendre. Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés.",
    "naissance": "vers 1760",
    "metier": "cultivateur"
   },
@@ -3822,9 +4453,9 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=788866&idfic=1681037&ref=788866&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Morte à trente-neuf ans",
-   "note": "Elle meurt à la Ville Jehan, à Iffendic. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination.",
+   "note": "Elle meurt à la Ville Jehan, à Iffendic. Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés.",
    "naissance": "vers 1774",
    "lieu_deces": "Iffendic, Ille-et-Vilaine",
    "metier": "cultivatrice"
@@ -3834,7 +4465,7 @@
    "prenoms": "Eustache",
    "nom": "Denouard",
    "deces": "3 octobre 1803",
-   "note": "L’acte date sa mort du 10 vendémiaire an XII, soit le 3 octobre 1803. L’acte semble lui donner soixante-dix-sept ans. Il vit à Canlou, à Iffendic. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination.",
+   "note": "L’acte date sa mort du 10 vendémiaire an XII, soit le 3 octobre 1803. L’acte semble lui donner soixante-dix-sept ans. Il vit à Canlou, à Iffendic. Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés.",
    "sources": [
     {
      "nom": "Acte de mariage, Iffendic, 8 août 1822 (archives d’Ille-et-Vilaine)",
@@ -3845,7 +4476,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265360&idfic=307445&ref=265360&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Cultivateur, né à Pleumeleuc",
    "lieu_naissance": "Pleumeleuc, Ille-et-Vilaine",
    "lieu_deces": "Iffendic, Ille-et-Vilaine",
@@ -3856,7 +4487,7 @@
    "prenoms": "Françoise",
    "nom": "Dubois",
    "deces": "3 mai 1790",
-   "note": "Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination.",
+   "note": "Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés.",
    "sources": [
     {
      "nom": "Acte de mariage, Iffendic, 8 août 1822 (archives d’Ille-et-Vilaine)",
@@ -3867,7 +4498,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=373470&idfic=465301&ref=373470&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Mère de François Denouard"
   },
   {
@@ -3886,9 +4517,9 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=381576&idfic=473408&ref=381576&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Cultivateur au Plessis, à Saint-Gonlay",
-   "note": "Veuf d’Anne Coudray, il s’est remarié avec Jeanne, qui déclare sa mort. À la place du nom de ses parents, le maire écrit « Nihil », rien en latin. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination.",
+   "note": "Veuf d’Anne Coudray, il s’est remarié avec Jeanne, qui déclare sa mort. À la place du nom de ses parents, le maire écrit « Nihil », rien en latin. Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés.",
    "naissance": "vers 1749",
    "metier": "cultivateur"
   },
@@ -3898,7 +4529,7 @@
    "nom": "Coudray",
    "deces": "16 septembre 1800",
    "lieu_deces": "Saint-Gonlay, Ille-et-Vilaine",
-   "note": "L’acte de mariage de sa fille date sa mort du 29 fructidor an VIII, soit le 16 septembre 1800. Le nom Coudray est difficile à lire dans les deux actes. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination.",
+   "note": "L’acte de mariage de sa fille date sa mort du 29 fructidor an VIII, soit le 16 septembre 1800. Le nom Coudray est difficile à lire dans les deux actes. Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés.",
    "sources": [
     {
      "nom": "Acte de mariage, Iffendic, 8 août 1822 (archives d’Ille-et-Vilaine)",
@@ -3909,7 +4540,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=381330&idfic=473162&ref=381330&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Morte quand sa fille a huit ans"
   },
   {
@@ -4039,12 +4670,146 @@
     {
      "nom": "Acte de naissance, Brignac, juillet 1796 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/19"
+    },
+    {
+     "nom": "Mariage de Mathurin Le Goff et Yvonne Le Bescon, La Ferrière, 8 mai 1793 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/225831"
+    },
+    {
+     "nom": "Décès de Mathurin Le Goff, Illifaut, 12 mars 1806 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/deces/personne/601035"
+    },
+    {
+     "nom": "Mariage de Joseph Le Goff et Marie Le Bescon, La Ferrière, 8 mai 1793 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/225830"
+    },
+    {
+     "nom": "Naissance de Noël Le Goff, Plémet, 6 septembre 1783 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/naissance/personne/2995189"
+    },
+    {
+     "nom": "Décès de Mathurine Le Goff, Plémet, 10 août 1783 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/deces/personne/1512289"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "metier": "sabotier",
-   "note": "Père probable de Mathurin : aucun acte lu ne le dit encore. Le 3 juillet 1796, à 67 ans, il déclare la naissance d’un fils de Joseph Le Goff, dont l’acte dit qu’il est le père. Pierre et Joseph sont sabotiers à la Ville Derré, le village où Mathurin est sabotier le même mois. Joseph et Mathurin ont aussi tous deux épousé une Le Bescon.",
-   "bref": "Père probable de Mathurin"
+   "note": "Le relevé du mariage de Mathurin et celui de son décès le nomment comme son père. En 1783, il est à Plémet. Le 3 juillet 1796, à 67 ans, il déclare la naissance d’un fils de Joseph Le Goff, dont l’acte dit qu’il est le père. Pierre et Joseph sont sabotiers à la Ville Derré, le village où Mathurin est sabotier le même mois.",
+   "bref": "Sabotier, passé par Plémet"
+  },
+  {
+   "sosa": 257,
+   "sources": [
+    {
+     "nom": "Mariage de Mathurin Le Goff et Yvonne Le Bescon, La Ferrière, 8 mai 1793 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/225831"
+    },
+    {
+     "nom": "Décès de Mathurin Le Goff, Illifaut, 12 mars 1806 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/deces/personne/601035"
+    },
+    {
+     "nom": "Naissance de Noël Le Goff, Plémet, 6 septembre 1783 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/naissance/personne/2995189"
+    }
+   ],
+   "preuve": "releve",
+   "prenoms": "Louise",
+   "nom": "Dugué",
+   "bref": "Mère de Mathurin Le Goff",
+   "note": "En 1783, elle est à Plémet : elle y perd une fille et y a un fils, à quatre semaines d’écart."
+  },
+  {
+   "sosa": 258,
+   "sources": [
+    {
+     "nom": "Mariage de Mathurin Le Goff et Yvonne Le Bescon, La Ferrière, 8 mai 1793 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/225831"
+    },
+    {
+     "nom": "Mariage de Joseph Le Goff et Marie Le Bescon, La Ferrière, 8 mai 1793 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/225830"
+    },
+    {
+     "nom": "Décès de René Le Bescon, La Ferrière, 1er mai 1793 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/deces/personne/660404"
+    }
+   ],
+   "preuve": "releve",
+   "prenoms": "René",
+   "nom": "Le Bescon",
+   "bref": "Père d’Yvonne Le Bescon",
+   "note": "Un René Le Bescon meurt à La Ferrière le 1er mai 1793, à soixante ans, une semaine avant le mariage d’Yvonne et de Marie. C’est sans doute lui, mais le relevé donne à sa femme le prénom de Jeanne, et non d’Anne."
+  },
+  {
+   "sosa": 259,
+   "sources": [
+    {
+     "nom": "Mariage de Mathurin Le Goff et Yvonne Le Bescon, La Ferrière, 8 mai 1793 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/225831"
+    },
+    {
+     "nom": "Mariage de Joseph Le Goff et Marie Le Bescon, La Ferrière, 8 mai 1793 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/225830"
+    }
+   ],
+   "preuve": "releve",
+   "prenoms": "Anne",
+   "nom": "Le Blanc",
+   "bref": "Mère d’Yvonne Le Bescon",
+   "note": "Le relevé écrit « Leblan ». Elle s’appelle peut-être Jeanne : c’est le prénom de la femme de René Le Bescon, mort à La Ferrière en 1793."
+  },
+  {
+   "sosa": 264,
+   "sources": [
+    {
+     "nom": "Mariage de Julien Hameon et Julienne Pirio, Merdrignac, 10 septembre 1801 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/416278"
+    }
+   ],
+   "preuve": "releve",
+   "prenoms": "Jean",
+   "nom": "Hameon",
+   "bref": "Père de Julien Hameon"
+  },
+  {
+   "sosa": 265,
+   "sources": [
+    {
+     "nom": "Mariage de Julien Hameon et Julienne Pirio, Merdrignac, 10 septembre 1801 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/416278"
+    }
+   ],
+   "preuve": "releve",
+   "prenoms": "Guillemette",
+   "nom": "Delugeard",
+   "bref": "Mère de Julien Hameon"
+  },
+  {
+   "sosa": 266,
+   "sources": [
+    {
+     "nom": "Mariage de Julien Hameon et Julienne Pirio, Merdrignac, 10 septembre 1801 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/416278"
+    }
+   ],
+   "preuve": "releve",
+   "prenoms": "Julien",
+   "nom": "Pirio",
+   "bref": "Père de Julienne Pirio"
+  },
+  {
+   "sosa": 267,
+   "sources": [
+    {
+     "nom": "Mariage de Julien Hameon et Julienne Pirio, Merdrignac, 10 septembre 1801 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/416278"
+    }
+   ],
+   "preuve": "releve",
+   "prenoms": "Louise",
+   "nom": "Gatar",
+   "bref": "Mère de Julienne Pirio"
   },
   {
    "sosa": 316,
@@ -4711,6 +5476,58 @@
    "note": "L’acte de mariage de sa fille, en 1780, prouve son nom. Ses dates viennent d’un arbre, pas d’un acte."
   },
   {
+   "sosa": 424,
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Jouet et Marie Baud, La Ferrière, 11 février 1789 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/225805"
+    }
+   ],
+   "preuve": "releve",
+   "prenoms": "André",
+   "nom": "Jouet",
+   "bref": "Père de Joseph Jouet"
+  },
+  {
+   "sosa": 425,
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Jouet et Marie Baud, La Ferrière, 11 février 1789 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/225805"
+    }
+   ],
+   "preuve": "releve",
+   "prenoms": "Jeanne",
+   "nom": "Launay",
+   "bref": "Mère de Joseph Jouet"
+  },
+  {
+   "sosa": 426,
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Jouet et Marie Baud, La Ferrière, 11 février 1789 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/225805"
+    }
+   ],
+   "preuve": "releve",
+   "prenoms": "Julien",
+   "nom": "Baud",
+   "bref": "Père de Marie Baud"
+  },
+  {
+   "sosa": 427,
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Jouet et Marie Baud, La Ferrière, 11 février 1789 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/225805"
+    }
+   ],
+   "preuve": "releve",
+   "prenoms": "Marie",
+   "nom": "Le Mercier",
+   "bref": "Mère de Marie Baud"
+  },
+  {
    "sosa": 432,
    "prenoms": "Jean",
    "nom": "Thomas",
@@ -4965,7 +5782,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=362112&idfic=453943&ref=362112&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Père de Mathurin Bouillet, au Crouais"
   },
   {
@@ -4992,7 +5809,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=362112&idfic=453943&ref=362112&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Elle marie deux fils en une semaine, en 1790"
   },
   {
@@ -5011,7 +5828,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227922&idfic=269520&ref=227922&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Père de Catherine Maladrie, à Saint-Méen"
   },
   {
@@ -5030,7 +5847,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227922&idfic=269520&ref=227922&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Mère de Catherine Maladrie"
   },
   {
@@ -5056,7 +5873,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227788&idfic=269386&ref=227788&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Père de François Brard",
    "deces": "avant septembre 1775"
   },
@@ -5083,7 +5900,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227788&idfic=269386&ref=227788&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Mère de François Brard",
    "deces": "avant septembre 1775"
   },
@@ -5101,7 +5918,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227514&idfic=269112&ref=227514&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Père de Marie Christine Camus",
    "deces": "avant septembre 1775",
    "note": "Il est mort avant les fiançailles de sa fille, en septembre 1775."
@@ -5121,7 +5938,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227514&idfic=269112&ref=227514&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Mère de Marie Christine Camus",
    "deces": "avant septembre 1775"
   },
@@ -5144,9 +5961,9 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265294&idfic=307379&ref=265294&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Père d’Anne Pierre",
-   "note": "Il a aussi un fils, André, marié en janvier 1776 avec Anne Nogues, et une fille, Marie, mariée en juillet 1777 avec Antoine Argentais. Il donne son accord au premier mariage et assiste au second. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination."
+   "note": "Il a aussi un fils, André, marié en janvier 1776 avec Anne Nogues, et une fille, Marie, mariée en juillet 1777 avec Antoine Argentais. Il donne son accord au premier mariage et assiste au second. Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés."
   },
   {
    "sosa": 467,
@@ -5166,9 +5983,9 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265294&idfic=307379&ref=265294&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Mère d’Anne Pierre",
-   "note": "Elle a aussi un fils, André, marié en 1776, et une fille, Marie, mariée en 1777. Pierre Le Breton, oncle de Marie, assiste au second mariage. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination."
+   "note": "Elle a aussi un fils, André, marié en 1776, et une fille, Marie, mariée en 1777. Pierre Le Breton, oncle de Marie, assiste au second mariage. Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés."
   },
   {
    "sosa": 470,
@@ -5181,9 +5998,9 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=788866&idfic=1681037&ref=788866&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Père de Perrine Ronsin",
-   "note": "Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination."
+   "note": "Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés."
   },
   {
    "sosa": 471,
@@ -5195,9 +6012,9 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=788866&idfic=1681037&ref=788866&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Mère de Perrine Ronsin",
-   "note": "Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination."
+   "note": "Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés."
   },
   {
    "sosa": 472,
@@ -5210,9 +6027,9 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265360&idfic=307445&ref=265360&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Père d’Eustache Denouard",
-   "note": "Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination."
+   "note": "Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés."
   },
   {
    "sosa": 473,
@@ -5224,9 +6041,9 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265360&idfic=307445&ref=265360&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "releve",
    "bref": "Mère d’Eustache Denouard",
-   "note": "Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination."
+   "note": "Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés."
   },
   {
    "sosa": 768,
@@ -7261,16 +8078,6 @@
    "texte": "Son acte de naissance dit que son père n’est pas nommé. Sa mère était mariée depuis quatorze mois à Mathurin Guéhenneux, né à Ploërmel en 1869. Aucun acte lu ne dit que c’est lui, ni que ce n’est pas lui."
   },
   {
-   "titre": "Les parents d’Aimé Hue et de Constance Courtel",
-   "sosa": 22,
-   "texte": "Aimé Hue est né à Merdrignac vers 1867, d’après le recensement de 1906. Son acte de naissance nomme ses parents. Les registres de Merdrignac sont sur le site des archives des Côtes-d’Armor : table 1863-1872 pour sa naissance, table 1893-1902 pour le mariage. Le mariage n’est ni à Ménéac, ni dans les huit communes voisines du Morbihan vérifiées pour 1893-1902. Les images de ce site ne s’affichaient pas les 28 et 29 décembre 2026."
-  },
-  {
-   "titre": "D’où venait Mathurin Le Goff",
-   "sosa": 128,
-   "texte": "Son père est probablement Pierre, sabotier né vers 1729. Le mariage de Mathurin n’est pas à Brignac entre fin 1794 et août 1796. La famille de sa femme vient peut-être des Côtes-d’Armor : une Suzanne Le Bescon, sabotière, mariée à Brignac en 1812, est née à Mûr en 1779 de René Le Bescon, mort à La Ferrière en 1793, et de Jeanne Le Quen. Elle peut être une sœur d’Yvonne, sans preuve. Reste à lire l’acte de décès de Mathurin (Illifaut, 12 mars 1806) : le site des archives des Côtes-d’Armor n’affichait pas ses images les 28 et 29 décembre 2026."
-  },
-  {
    "titre": "Les parents de Louis Rouillard",
    "sosa": 392,
    "texte": "Le mariage de Louis avec Hélène Ferteux les nommerait. Le couple a une fille à Bréhan en avril 1762 : le mariage est peut-être dans le registre 1731-1761. Il dirait aussi si les deux familles Rouillard de Quenvray sont cousines."
@@ -7281,19 +8088,19 @@
    "texte": "Jean Garaud et Françoise Robin, de la Potinaye, ont une fille Françoise en novembre 1697. Il faut un acte qui relie cette famille à Gilles Glais : un parrain, une marraine ou un enterrement."
   },
   {
-   "titre": "Le mariage de Mathurin Bouillet et Marie Louise Lenormand",
-   "sosa": 29,
-   "texte": "Cet acte nommerait les parents de Marie Louise et confirmerait sa branche d’Iffendic. Mathurin habite Loscouët-sur-Meu en juin 1885, d’après sa fiche militaire, et leur fils y naît en 1896 : le mariage y est peut-être. Il n’est pas à Iffendic entre 1883 et 1896, ni à Gaël, Muel et Saint-Méen-le-Grand entre 1883 et 1902. Joseph Lenormand et Rose Denouard ne sont pas dans les tables des décès de Gaël, Muel et Saint-Méen-le-Grand entre 1883 et 1892. La fiche militaire de François, le frère de Marie Louise, dirait où vivaient ses parents : il n’est pas dans les deux registres de Rennes de la classe 1868. Les images des Côtes-d’Armor ne s’affichaient pas les 28 et 29 décembre 2026."
-  },
-  {
-   "titre": "Le mariage d’Aimé Bouillet et Marie Hervé",
-   "sosa": 57,
-   "texte": "Cet acte nommerait les parents de Marie Hervé. Entre 1853 et 1862, il n’est ni à Saint-Méen-le-Grand, ni dans sept communes voisines : Quédillac, Le Crouais, Saint-Onen-la-Chapelle, Gaël, Muel, Montauban-de-Bretagne et Médréac. Leur fils naît à Plumaugat en 1862 : le mariage y est peut-être. À Saint-Méen-le-Grand, les recensements de 1872 et de 1881 ne montrent pas leur foyer. Ceux de 1876 et de 1886 montrent Aimé sans sa femme."
-  },
-  {
    "titre": "Le mariage de Joseph Lenormand et Anne Pierre",
    "sosa": 232,
-   "texte": "Cet acte nommerait les parents de Joseph Lenormand. Leur fils Jean naît à Iffendic en juin 1778. Une lecture rapide du registre d’Iffendic de 1777 ne montre pas ce mariage. Celui de 1776 est lu jusqu’à la vue 5. Les années d’avant restent à lire."
+   "texte": "Cet acte nommerait les parents de Joseph Lenormand. Leur fils Jean naît à Iffendic en juin 1778. Une lecture rapide du registre d’Iffendic de 1777 ne montre pas ce mariage. Celui de 1776 est lu jusqu’au début de mars, à la vue 11, sans ce mariage. Les années d’avant restent à lire."
+  },
+  {
+   "titre": "Les Le Goff à Malansac",
+   "sosa": 256,
+   "texte": "Mathurin et son frère Joseph viennent de Malansac, dans le Morbihan, d’après le relevé de leurs mariages. Le registre de Malansac donnerait leurs baptêmes, vers 1760 et 1763, et peut-être le mariage de Pierre Le Goff et Louise Dugué."
+  },
+  {
+   "titre": "Lire les actes que le relevé résume",
+   "sosa": 13,
+   "texte": "Généarmor résume les actes de Plumieux, La Ferrière, Plémet, Plumaugat, Loscouët-sur-Meu et Illifaut. Les images sont sur le site des archives des Côtes-d’Armor, après une page de conditions à accepter."
   }
  ],
  "parcours": [
@@ -7940,6 +8747,18 @@
   "Le Crouais": [
    48.2067,
    -2.1524
+  ],
+  "Malansac": [
+   47.6775,
+   -2.2958
+  ],
+  "Moncontour": [
+   48.3583,
+   -2.6333
+  ],
+  "Gaël": [
+   48.1325,
+   -2.2239
   ]
  },
  "faits": [
@@ -8286,6 +9105,42 @@
      "legende": "Mariage de Mathurin Bouillet et Catherine Maladrie, 1er juillet 1790",
      "credit": "Archives départementales d’Ille-et-Vilaine",
      "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227922&idfic=269520&ref=227922&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "sosa": 128,
+     "titre": "Deux frères Le Goff épousent deux sœurs Le Bescon le même jour, en 1793",
+     "texte": "Le 8 mai 1793, à La Ferrière, Mathurin épouse Yvonne et Joseph épouse Marie. Les frères ont trente-trois et trente ans et viennent de Malansac. Les sœurs ont vingt-deux et vingt-quatre ans et viennent de Moncontour. D’après le relevé Généarmor : l’acte lui-même n’a pas encore été lu.",
+     "document": "Mariage de Mathurin Le Goff et Yvonne Le Bescon, La Ferrière, 8 mai 1793 (relevé Généarmor)",
+     "lien": "https://genearmor.cotesdarmor.fr/mariage/personne/225831",
+     "cle": "deux-freres-le-goff-epousent-deux-soeurs-le-bescon-le-meme-jour-en-1793",
+     "image": "recit/moncontour.jpg",
+     "legende": "Les murs de Moncontour, dessinés par Albert Robida vers 1900",
+     "credit": "Albert Robida, domaine public, Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Moncontour_vers_1900.jpg"
+    },
+    {
+     "sosa": 219,
+     "titre": "Deux couples d’ancêtres se marient à Plumieux le même jour, en 1777",
+     "texte": "Le 10 février 1777, Joseph Thomas épouse Olive Quinio, et Joseph Le Borgne épouse Périne Amiault. Trente-six ans plus tard, le 23 février 1813, Pierre Thomas, le fils des uns, épouse Mathurine Le Borgne, la fille des autres. D’après le relevé Généarmor : l’acte lui-même n’a pas encore été lu.",
+     "document": "Mariage de Pierre Thomas et Mathurine Le Borgne, Plumieux, 23 février 1813 (relevé Généarmor)",
+     "lien": "https://genearmor.cotesdarmor.fr/mariage/personne/779925",
+     "cle": "deux-couples-d-ancetres-se-marient-a-plumieux-le-meme-jour-en-1777",
+     "image": "recit/plumieux.jpg",
+     "legende": "La place de Plumieux, au début du vingtième siècle",
+     "credit": "Gillard, domaine public, Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Plumieux_Place_centrale_d%C3%A9but_XXe.jpg"
+    },
+    {
+     "sosa": 28,
+     "titre": "Mathurin Bouillet et Marie Louise Lenormand se marient à Loscouët-sur-Meu, en 1885",
+     "texte": "Le 17 mai 1885, ils ont vingt-deux ans tous les deux. Il est de Plumaugat, elle est d’Iffendic. Leur fils Joseph naît moins d’un an plus tard, le 7 mai 1886. D’après le relevé Généarmor : l’acte lui-même n’a pas encore été lu.",
+     "document": "Mariage de Mathurin Bouillet et Marie Louise Lenormand, Loscouët-sur-Meu, 17 mai 1885 (relevé Généarmor)",
+     "lien": "https://genearmor.cotesdarmor.fr/mariage/personne/369170",
+     "cle": "mathurin-bouillet-et-marie-louise-lenormand-se-marient-a-loscouet-sur-meu-en-1885",
+     "image": "recit/loscouet.jpg",
+     "legende": "L’école de Loscouët-sur-Meu, vers 1902. Ce n’est pas la famille.",
+     "credit": "auteur inconnu, domaine public, Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Loscou%C3%ABt-sur-Meu_%C3%A9cole_vers_1902.jpg"
     }
    ]
   },
@@ -8447,6 +9302,16 @@
      "legende": "Naissance d’Aimé Désiré et Anne Marie Bouillet, 11 septembre 1828",
      "credit": "Archives départementales d’Ille-et-Vilaine",
      "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227795&idfic=269393&ref=227795&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "sosa": 256,
+     "titre": "Les parents de Mathurin Le Goff perdent une fille et ont un fils à quatre semaines d’écart, en 1783",
+     "texte": "À Plémet, Mathurine meurt le 10 août 1783, à cinq ans. Son frère Noël naît le 6 septembre. D’après le relevé Généarmor : l’acte lui-même n’a pas encore été lu.",
+     "document": "Décès de Mathurine Le Goff, Plémet, 10 août 1783 (relevé Généarmor)",
+     "lien": "https://genearmor.cotesdarmor.fr/deces/personne/1512289",
+     "cle": "les-parents-de-mathurin-le-goff-perdent-une-fille-et-ont-un-fils-a-quatre-semaines-d-ecart-en-1783",
+     "image": "recit/berceau.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l’époque. Ce n’est ni la famille, ni un lieu réel."
     }
    ]
   },
@@ -8590,8 +9455,8 @@
    "faits": [
     {
      "sosa": 16,
-     "titre": "Les Le Goff sont sabotiers pendant quatre générations",
-     "texte": "Mathurin l’est déjà à Brignac en 1796. Son fils, son petit-fils et son arrière-petit-fils, tous les trois nommés Pierre, le sont après lui. Le suivant, né en 1894, est cultivateur.",
+     "titre": "Les Le Goff sont sabotiers pendant cinq générations",
+     "texte": "En 1796, à Brignac, Pierre est sabotier à soixante-sept ans. Son fils Mathurin l’est aussi. Après eux, trois Pierre de suite font le même métier. Le suivant, né en 1894, est cultivateur.",
      "document": "Naissance de Pierre Le Goff, juillet 1796",
      "lien": "actes/1796-naissance-pierre-le-goff-brignac.jpg",
      "cle": "les-le-goff-sont-sabotiers-pendant-quatre-generations",
@@ -8850,6 +9715,48 @@
      "legende": "Décès de François Brard, 3 novembre 1821",
      "credit": "Archives départementales d’Ille-et-Vilaine",
      "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227788&idfic=269386&ref=227788&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "sosa": 258,
+     "titre": "René Le Bescon meurt sans doute une semaine avant le double mariage de ses filles, en 1793",
+     "texte": "Un René Le Bescon meurt à La Ferrière le 1er mai 1793, à soixante ans. Yvonne et Marie, filles de René Le Bescon, s’y marient le 8. Un doute reste : sa femme s’appelle Jeanne Le Blanc dans un relevé, et Anne Leblan dans l’autre.",
+     "document": "Décès de René Le Bescon, La Ferrière, 1er mai 1793 (relevé Généarmor)",
+     "lien": "https://genearmor.cotesdarmor.fr/deces/personne/660404",
+     "cle": "rene-le-bescon-meurt-sans-doute-une-semaine-avant-le-double-mariage-de-ses-filles-en-1793",
+     "image": "recit/la-ferriere.jpg",
+     "legende": "La croix de la Noë, à La Ferrière, en 2019",
+     "credit": "GFreihalter, CC BY-SA 3.0, Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:La_Ferri%C3%A8re_(C%C3%B4tes-d%E2%80%99Armor)_Croix_de_la_No%C3%AB_800.jpg"
+    },
+    {
+     "sosa": 107,
+     "titre": "Mathurine Cadoret perd six enfants en sept ans, de 1824 à 1831",
+     "texte": "Elle a neuf enfants à La Ferrière. Mathurine meurt en juillet 1824, Yvonne en mai 1829, Marie Julienne en janvier 1830, François en février 1830, à cinq jours. Marie Louise et Joseph meurent à douze jours d’écart, en août 1831. Honorée, l’ancêtre de Sébastien, a sept ans. D’après le relevé Généarmor : l’acte lui-même n’a pas encore été lu.",
+     "document": "Mariage de Joseph Jouet et Mathurine Cadoret, La Ferrière, 8 novembre 1819 (relevé Généarmor)",
+     "lien": "https://genearmor.cotesdarmor.fr/mariage/personne/225972",
+     "cle": "mathurine-cadoret-perd-six-enfants-en-sept-ans-de-1824-a-1831",
+     "image": "recit/registre.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l’époque. Ce n’est ni la famille, ni un lieu réel."
+    },
+    {
+     "sosa": 45,
+     "titre": "Les parents d’Aimé Hue perdent quatre enfants avant sa naissance, de 1864 à 1866",
+     "texte": "À Merdrignac, Jean Marie Hue et Julienne Crambert perdent un enfant sans prénom en avril 1864, un autre en avril 1865, Aimée en février 1866 et Victoire en octobre 1866. Aimé naît le 16 mai 1867. Les quatre décès viennent du relevé Généarmor, la naissance est lue dans l’acte.",
+     "document": "Acte de naissance, Merdrignac, 17 mai 1867, n°40, vue 21 (archives des Côtes-d’Armor)",
+     "lien": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1867/N/",
+     "cle": "les-parents-d-aime-hue-perdent-quatre-enfants-avant-sa-naissance-de-1864-a-1866",
+     "image": "recit/archives.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l’époque. Ce n’est ni la famille, ni un lieu réel."
+    },
+    {
+     "sosa": 91,
+     "titre": "Louise Jamet perd ses deux parents en quelques jours, en janvier 1803",
+     "texte": "Elle a treize ans. Son acte de mariage, à Merdrignac le 1er juillet 1813, date les deux décès du même mois de pluviôse an XI. Son mari, Joseph Crambert, est orphelin lui aussi. Il a vingt ans, et sa famille doit se réunir pour donner son accord.",
+     "document": "Acte de mariage, Merdrignac, 1er juillet 1813, n°29, vue 25 (archives des Côtes-d’Armor)",
+     "lien": "https://v-recherche.archives.cotesdarmor.fr/series/EC/MERDRIGNAC/1813/M/",
+     "cle": "louise-jamet-perd-ses-deux-parents-en-quelques-jours-en-janvier-1803",
+     "image": "recit/ferme.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l’époque. Ce n’est ni la famille, ni un lieu réel."
     }
    ]
   },
@@ -8892,8 +9799,8 @@
     },
     {
      "sosa": 23,
-     "titre": "Constance Courtel est introuvable dans la commune où elle serait née",
-     "texte": "Le recensement de 1906 la dit née à Ménéac. Les tables de naissance de la commune ne la montrent pas.",
+     "titre": "Le recensement se trompe sur le lieu de naissance de Constance Courtel, en 1906",
+     "texte": "Il la dit née à Ménéac, où aucune table ne la montre. Son acte de naissance est à Merdrignac, le 10 janvier 1875.",
      "document": "Recensement de Ménéac, 1906",
      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/1543408/daogrp/0/16",
      "cle": "constance-courtel-est-introuvable-dans-la-commune-ou-elle-serait-nee",
@@ -8905,7 +9812,7 @@
     {
      "sosa": 29,
      "titre": "Deux Marie Louise Lenormand naissent à Iffendic la même année, en 1863",
-     "texte": "L’une est fille d’un laboureur, l’autre d’un horloger. La fille de l’horloger épouse Alexis Rigourd en 1888. L’ancêtre de Sébastien, femme de Mathurin Bouillet, est donc la fille du laboureur.",
+     "texte": "L’une est fille d’un laboureur, l’autre d’un horloger. La fille de l’horloger épouse Alexis Rigourd en 1888. L’ancêtre de Sébastien est la fille du laboureur : le relevé de son mariage avec Mathurin Bouillet, en 1885, nomme ses parents.",
      "document": "Naissance de Marie Louise Lenormand, 17 janvier 1863",
      "lien": "actes/1863-naissance-marie-louise-lenormand-iffendic.jpg",
      "cle": "deux-marie-louise-lenormand-naissent-a-iffendic-la-meme-annee-en-1863",

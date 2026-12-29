@@ -9,4 +9,4 @@ L'arbre des ancêtres de Sébastien Le Goff, remonté aux archives départementa
 - `actes/` : les images des actes lus, coupées autour de l'acte. La liste est dans `arbre.json`.
 - `journaux/` : les articles de presse cités.
 
-Les liens marqués « acte » sont lus dans un acte. Ceux marqués « recoupe » sont probables mais pas encore prouvés.
+Les liens marqués « acte » sont lus dans un acte. Ceux marqués « releve » viennent de Généarmor, le relevé des actes des Côtes-d’Armor : l’acte n’a pas encore été lu. Ceux marqués « recoupe » sont probables mais pas encore prouvés.
