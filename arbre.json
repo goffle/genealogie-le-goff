@@ -3140,6 +3140,14 @@
    "lieu_deces": "Illifaut, Côtes-d’Armor",
    "sources": [
     {
+     "nom": "Acte de baptême, Malansac, 3 février 1760 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882252c093/daogrp/0/102"
+    },
+    {
+     "nom": "Acte de baptême de sa sœur Louise, Malansac, 24 août 1758 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882252c093/daogrp/0/59"
+    },
+    {
      "nom": "Acte de naissance, Brignac, juillet 1796 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/19"
     },
@@ -3166,10 +3174,10 @@
    ],
    "preuve": "acte",
    "metier": "sabotier",
-   "fratrie": "Joseph, sabotier ; Mathurine, morte à cinq ans ; Noël, né en 1783",
-   "note": "Le relevé de son mariage lui donne trente-trois ans et le dit de Malansac. Il se marie le même jour que son frère Joseph, qui épouse la sœur d’Yvonne. En 1796, il est sabotier au village de la Ville Derré, à Brignac. Il meurt à quarante-six ans. Son dernier fils, Jean François, naît onze semaines après sa mort. En 1796, l’acte de naissance de son neveu Pierre Joseph dit que tous les présents sont sabotiers, sa belle-sœur Suzanne Le Bescon comprise.",
+   "fratrie": "Louise, née le 24 août 1758 ; Joseph, sabotier ; Mathurine, morte à cinq ans ; Noël, né en 1783",
+   "note": "Il est baptisé à Malansac le 3 février 1760, le lendemain de sa naissance. Ses parents sont sabotiers au parc de Bodélio. Son parrain est son oncle, Mathurin Le Goff. Le relevé de son mariage lui donne trente-trois ans et le dit de Malansac : cela correspond. Il se marie le même jour que son frère Joseph, qui épouse la sœur d’Yvonne. En 1796, il est sabotier au village de la Ville Derré, à Brignac. Il meurt à quarante-six ans. Son dernier fils, Jean François, naît onze semaines après sa mort. En 1796, l’acte de naissance de son neveu Pierre Joseph dit que tous les présents sont sabotiers, sa belle-sœur Suzanne Le Bescon comprise.",
    "bref": "Son dernier fils naît après sa mort",
-   "naissance": "vers 1760",
+   "naissance": "2 février 1760",
    "lieu_naissance": "Malansac, Morbihan",
    "mariage": "8 mai 1793 à La Ferrière, Côtes-d’Armor"
   },
@@ -4802,11 +4810,27 @@
     {
      "nom": "Décès de Mathurine Le Goff, Plémet, 10 août 1783 (relevé Généarmor)",
      "url": "https://genearmor.cotesdarmor.fr/deces/personne/1512289"
+    },
+    {
+     "nom": "Acte de baptême de Mathurin Le Goff, Malansac, 3 février 1760 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882252c093/daogrp/0/102"
+    },
+    {
+     "nom": "Acte de baptême de Louise Le Goff, Malansac, 24 août 1758 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882252c093/daogrp/0/59"
+    },
+    {
+     "nom": "Fiançailles de Claude Le Goff et Marie Giron, Malansac, 9 janvier 1759 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882252c093/daogrp/0/75"
+    },
+    {
+     "nom": "Mariage de Claude Le Goff et Marie Giron, Malansac, 19 février 1759 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882252c093/daogrp/0/78"
     }
    ],
    "preuve": "releve",
    "metier": "sabotier",
-   "note": "Le relevé du mariage de Mathurin et celui de son décès le nomment comme son père. En 1783, il est à Plémet. Le 3 juillet 1796, à 67 ans, il déclare la naissance d’un fils de Joseph Le Goff, dont l’acte dit qu’il est le père. Pierre et Joseph sont sabotiers à la Ville Derré, le village où Mathurin est sabotier le même mois.",
+   "note": "En février 1760, il est sabotier au parc de Bodélio, à Malansac. Il signe le baptême de Mathurin. Le relevé du mariage de Mathurin et celui de son décès le nomment comme son père. En 1783, il est à Plémet. Le 3 juillet 1796, à 67 ans, il déclare la naissance d’un fils de Joseph Le Goff, dont l’acte dit qu’il est le père. Pierre et Joseph sont sabotiers à la Ville Derré, le village où Mathurin est sabotier le même mois. Un Pierre Le Goff est témoin à Malansac en 1759, au mariage de son frère Claude, venu de Lanouée. C’est peut-être lui, mais ce Pierre ne signe pas.",
    "bref": "Sabotier, passé par Plémet"
   },
   {
@@ -4823,13 +4847,21 @@
     {
      "nom": "Naissance de Noël Le Goff, Plémet, 6 septembre 1783 (relevé Généarmor)",
      "url": "https://genearmor.cotesdarmor.fr/naissance/personne/2995189"
+    },
+    {
+     "nom": "Acte de baptême de Mathurin Le Goff, Malansac, 3 février 1760 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882252c093/daogrp/0/102"
+    },
+    {
+     "nom": "Acte de baptême de Louise Le Goff, Malansac, 24 août 1758 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882252c093/daogrp/0/59"
     }
    ],
    "preuve": "releve",
    "prenoms": "Louise",
    "nom": "Dugué",
    "bref": "Mère de Mathurin Le Goff",
-   "note": "En 1783, elle est à Plémet : elle y perd une fille et y a un fils, à quatre semaines d’écart."
+   "note": "À Malansac, elle a une fille, Louise, en août 1758, puis Mathurin en février 1760. En 1783, elle est à Plémet : elle y perd une fille et y a un fils, à quatre semaines d’écart."
   },
   {
    "sosa": 258,
@@ -8362,12 +8394,12 @@
   {
    "titre": "Le mariage de Joseph Lenormand et Anne Pierre",
    "sosa": 232,
-   "texte": "Cet acte nommerait les parents de Joseph Lenormand. Leur fils Jean naît à Iffendic en juin 1778. Une lecture rapide des registres d’Iffendic de 1776 et de 1777 ne montre pas ce mariage. Les années d’avant restent à lire."
+   "texte": "Cet acte nommerait les parents de Joseph Lenormand. Leur fils Jean naît à Iffendic en juin 1778. Une lecture rapide des registres d’Iffendic de 1770 à 1777 ne montre pas ce mariage : les listes de bans pour 1772 à 1775, les pages d’actes pour les autres années. Quelques bas de page n’étaient pas lisibles. Le mariage est peut-être dans une paroisse voisine, ou avant 1770."
   },
   {
    "titre": "Les Le Goff à Malansac",
    "sosa": 256,
-   "texte": "Mathurin et son frère Joseph viennent de Malansac, dans le Morbihan, d’après le relevé de leurs mariages. Le registre de Malansac donnerait leurs baptêmes, vers 1760 et 1763, et peut-être le mariage de Pierre Le Goff et Louise Dugué."
+   "texte": "Le baptême de Mathurin est retrouvé à Malansac, le 3 février 1760. Celui de son frère Joseph, vers 1763, reste à lire, comme le mariage de leurs parents : il n’est pas dans les pages lues de 1756 à 1759. La famille vient peut-être de Lanouée. En 1759, Claude Le Goff, fils de Charles Le Goff et de Jeanne Nicolle, de Lanouée, se marie à Malansac devant son frère Pierre. Si ce Pierre est le père de Mathurin, Charles et Jeanne sont ses grands-parents."
   },
   {
    "titre": "Lire les actes que le relevé résume",
@@ -12700,6 +12732,14 @@
    "dit": "En haut de la page de gauche. Le curé cite la décision de justice rendue à La Chèze pour Michelle.",
    "fichier": "actes/1760-mariage-briand-rouvray-brehan-2.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8a5451bc325efc95/daogrp/0/647"
+  },
+  {
+   "date": "3 février 1760",
+   "titre": "Baptême de Mathurin Le Goff",
+   "commune": "Malansac",
+   "dit": "Vue 102, page de gauche, deuxième acte. Il est né la veille. Ses parents, Pierre Le Goff et Louise Dugué, sont « sabotiers au parc de Bodélio ». Le parrain est Mathurin Le Goff, oncle de l’enfant. La marraine est Perrine Baron. Seul le père sait signer. Archives départementales du Morbihan.",
+   "fichier": "actes/1760-bapteme-mathurin-le-goff-malansac.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882252c093/daogrp/0/102"
   },
   {
    "date": "7 février 1761",
