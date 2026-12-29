@@ -1391,7 +1391,7 @@
    "deces": "1er mars 1887",
    "lieu_deces": "Saint-Méen-le-Grand, Ille-et-Vilaine",
    "metier": "journalier",
-   "note": "Il naît au village de la Ménais. Il vit à Saint-Méen avec sa femme quand leur fils Mathurin passe devant l’armée. En 1876, il est compté dans une auberge de la rue de Merdrignac, à Saint-Méen, marié mais sans sa femme. Il meurt veuf, à l’hospice de Saint-Méen, à cinquante-huit ans. L’acte lui en donne cinquante-neuf. Le lien avec Sébastien passe par la fiche militaire de Mathurin, retrouvée par le nom, l’année et la commune de naissance.",
+   "note": "Il naît au village de la Ménais. Il vit à Saint-Méen avec sa femme quand leur fils Mathurin passe devant l’armée. En 1876, il est compté dans une auberge de la rue de Merdrignac, à Saint-Méen, marié mais sans sa femme. En 1886, il est domestique chez une débitante, Marie Mathieu. Il meurt veuf, à l’hospice de Saint-Méen, à cinquante-huit ans. L’acte lui en donne cinquante-neuf. Le lien avec Sébastien passe par la fiche militaire de Mathurin, retrouvée par le nom, l’année et la commune de naissance.",
    "sources": [
     {
      "nom": "Fiche militaire, classe 1882, matricule 300 (archives d’Ille-et-Vilaine)",
@@ -1404,6 +1404,10 @@
     {
      "nom": "Recensement de Saint-Méen-le-Grand, 1876, vue 7 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=545945&idfic=708149&ref=545945&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Recensement de Saint-Méen-le-Grand, 1886, vue 2 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=545947&idfic=708153&ref=545947&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     },
     {
      "nom": "Acte de décès, Saint-Méen-le-Grand, 2 mars 1887, n°18 (archives d’Ille-et-Vilaine)",
@@ -7268,7 +7272,7 @@
   {
    "titre": "Le mariage d’Aimé Bouillet et Marie Hervé",
    "sosa": 57,
-   "texte": "Cet acte nommerait les parents de Marie Hervé. Entre 1853 et 1862, il n’est ni à Saint-Méen-le-Grand, ni dans sept communes voisines : Quédillac, Le Crouais, Saint-Onen-la-Chapelle, Gaël, Muel, Montauban-de-Bretagne et Médréac. Leur fils naît à Plumaugat en 1862 : le mariage y est peut-être. À Saint-Méen-le-Grand, le recensement de 1876 montre Aimé seul dans une auberge. Celui de 1881 ne montre pas leur foyer. Ceux de 1872 et de 1886 restent à lire."
+   "texte": "Cet acte nommerait les parents de Marie Hervé. Entre 1853 et 1862, il n’est ni à Saint-Méen-le-Grand, ni dans sept communes voisines : Quédillac, Le Crouais, Saint-Onen-la-Chapelle, Gaël, Muel, Montauban-de-Bretagne et Médréac. Leur fils naît à Plumaugat en 1862 : le mariage y est peut-être. À Saint-Méen-le-Grand, les recensements de 1872 et de 1881 ne montrent pas leur foyer. Ceux de 1876 et de 1886 montrent Aimé sans sa femme."
   }
  ],
  "parcours": [
@@ -9541,6 +9545,14 @@
    "dit": "En bas de la page de gauche, n°11. Marie Rose meurt à la Noë Bénard, à soixante-treize ans. Elle est née à Trémorel. Son gendre Louis Groseil déclare sa mort.",
    "fichier": "actes/1885-deces-marie-rose-marivin-brignac.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a4ff442127/daogrp/0/75"
+  },
+  {
+   "date": "1886",
+   "titre": "Recensement de Saint-Méen-le-Grand : Aimé Bouillet",
+   "commune": "Saint-Méen-le-Grand",
+   "dit": "Vue 2, ligne 10. Aimé Bouillet, journalier, cinquante-huit ans, est domestique chez Marie Mathieu, une débitante célibataire. Sa femme et son fils ne sont pas là. Archives départementales d’Ille-et-Vilaine, 11 NUM 35297 11.",
+   "fichier": "actes/1886-recensement-aime-bouillet-saint-meen.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=545947&idfic=708153&ref=545947&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
   },
   {
    "date": "1er mars 1887",
