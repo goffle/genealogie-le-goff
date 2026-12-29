@@ -1391,7 +1391,7 @@
    "deces": "1er mars 1887",
    "lieu_deces": "Saint-Méen-le-Grand, Ille-et-Vilaine",
    "metier": "journalier",
-   "note": "Il naît au village de la Ménais. Il vit à Saint-Méen avec sa femme quand leur fils Mathurin passe devant l’armée. Il meurt veuf, à l’hospice de Saint-Méen, à cinquante-huit ans. L’acte lui en donne cinquante-neuf. Le lien avec Sébastien passe par la fiche militaire de Mathurin, retrouvée par le nom, l’année et la commune de naissance.",
+   "note": "Il naît au village de la Ménais. Il vit à Saint-Méen avec sa femme quand leur fils Mathurin passe devant l’armée. En 1876, il est compté dans une auberge de la rue de Merdrignac, à Saint-Méen, marié mais sans sa femme. Il meurt veuf, à l’hospice de Saint-Méen, à cinquante-huit ans. L’acte lui en donne cinquante-neuf. Le lien avec Sébastien passe par la fiche militaire de Mathurin, retrouvée par le nom, l’année et la commune de naissance.",
    "sources": [
     {
      "nom": "Fiche militaire, classe 1882, matricule 300 (archives d’Ille-et-Vilaine)",
@@ -1400,6 +1400,10 @@
     {
      "nom": "Acte de naissance, Saint-Méen-le-Grand, 12 septembre 1828, n°108 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227795&idfic=269393&ref=227795&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Recensement de Saint-Méen-le-Grand, 1876, vue 7 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=545945&idfic=708149&ref=545945&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     },
     {
      "nom": "Acte de décès, Saint-Méen-le-Grand, 2 mars 1887, n°18 (archives d’Ille-et-Vilaine)",
@@ -1414,7 +1418,7 @@
    "prenoms": "Marie",
    "nom": "Hervé",
    "deces": "avant mars 1887",
-   "note": "Elle a son fils Mathurin à Plumaugat en 1862. Elle meurt avant son mari. Son mariage n’est pas à Saint-Méen-le-Grand entre 1853 et 1862.",
+   "note": "Elle a son fils Mathurin à Plumaugat en 1862. Elle meurt avant son mari. Son mariage n’est pas à Saint-Méen-le-Grand ni dans sept communes voisines entre 1853 et 1862.",
    "sources": [
     {
      "nom": "Fiche militaire, classe 1882, matricule 300 (archives d’Ille-et-Vilaine)",
@@ -2338,13 +2342,17 @@
    "sosa": 113,
    "prenoms": "Jeanne",
    "nom": "Brard",
-   "naissance": "vers 1792",
+   "naissance": "27 décembre 1791",
    "lieu_naissance": "Saint-Méen-le-Grand, Ille-et-Vilaine",
    "deces": "avant mars 1887",
    "mariage": "18 mai 1822 à Saint-Méen-le-Grand, Ille-et-Vilaine",
    "metier": "cultivatrice",
-   "note": "Ses deux parents sont morts quand elle se marie, à trente ans. Elle a des jumeaux en 1828, à environ trente-six ans.",
+   "note": "Elle naît à la Ménais. Ses deux parents sont morts quand elle se marie, à trente ans. Elle a des jumeaux en 1828, à trente-six ans.",
    "sources": [
+    {
+     "nom": "Acte de baptême, Saint-Méen-le-Grand, 28 décembre 1791 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227923&idfic=269521&ref=227923&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
     {
      "nom": "Acte de mariage, Saint-Méen-le-Grand, 18 mai 1822, n°49 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227789&idfic=269387&ref=227789&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
@@ -3666,13 +3674,21 @@
    "sosa": 226,
    "prenoms": "François",
    "nom": "Brard",
-   "naissance": "vers 1749",
+   "naissance": "11 mars 1750",
    "lieu_naissance": "Saint-Méen-le-Grand, Ille-et-Vilaine",
    "deces": "3 novembre 1821",
    "lieu_deces": "Saint-Méen-le-Grand, Ille-et-Vilaine",
    "metier": "laboureur",
-   "note": "Il habite la Ménais, à Saint-Méen. En 1813, il déclare la mort de sa femme et dit ne pas savoir signer. Il a aussi un fils François, laboureur, qui déclare sa mort en 1821.",
+   "note": "Il naît au village de la Haye. Plus tard, il habite la Ménais, à Saint-Méen. En 1813, il déclare la mort de sa femme et dit ne pas savoir signer. Il a aussi un fils François, laboureur, qui déclare sa mort en 1821. L’acte de décès lui donne soixante-douze ans, il en a soixante et onze.",
    "sources": [
+    {
+     "nom": "Acte de baptême, Saint-Méen-le-Grand, 11 mars 1750 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227882&idfic=269480&ref=227882&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de baptême de sa fille Jeanne, Saint-Méen-le-Grand, 28 décembre 1791 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227923&idfic=269521&ref=227923&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
     {
      "nom": "Acte de décès, Saint-Méen-le-Grand, 10 octobre 1813 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227514&idfic=269112&ref=227514&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
@@ -3699,6 +3715,10 @@
    "metier": "cultivatrice",
    "note": "Elle meurt à six heures du matin, chez elle, à soixante et un ans.",
    "sources": [
+    {
+     "nom": "Acte de baptême de sa fille Jeanne, Saint-Méen-le-Grand, 28 décembre 1791 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227923&idfic=269521&ref=227923&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
     {
      "nom": "Acte de décès, Saint-Méen-le-Grand, 10 octobre 1813 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227514&idfic=269112&ref=227514&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
@@ -5003,8 +5023,16 @@
    "sosa": 452,
    "prenoms": "Joseph",
    "nom": "Brard",
-   "note": "L’acte de décès de son fils le nomme. Il nomme aussi la mère, Marie, mais son nom de famille est difficile à lire.",
+   "note": "Il habite le village de la Haye, à Saint-Méen. Il a deux fils en onze mois : Joseph Jean en avril 1749, puis François en mars 1750.",
    "sources": [
+    {
+     "nom": "Acte de baptême de son fils François, Saint-Méen-le-Grand, 11 mars 1750 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227882&idfic=269480&ref=227882&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de baptême de son fils Joseph Jean, Saint-Méen-le-Grand, 14 avril 1749 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227881&idfic=269479&ref=227881&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
     {
      "nom": "Acte de décès, Saint-Méen-le-Grand, 4 novembre 1821, n°104 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227788&idfic=269386&ref=227788&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
@@ -5012,6 +5040,28 @@
    ],
    "preuve": "recoupe",
    "bref": "Père de François Brard"
+  },
+  {
+   "sosa": 453,
+   "prenoms": "Marie",
+   "nom": "Lucas",
+   "note": "Elle habite le village de la Haye, à Saint-Méen. Son nom est difficile à lire sur l’acte de décès de François. Les baptêmes de ses deux fils l’écrivent clairement.",
+   "sources": [
+    {
+     "nom": "Acte de baptême de son fils François, Saint-Méen-le-Grand, 11 mars 1750 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227882&idfic=269480&ref=227882&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de baptême de son fils Joseph Jean, Saint-Méen-le-Grand, 14 avril 1749 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227881&idfic=269479&ref=227881&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de décès, Saint-Méen-le-Grand, 4 novembre 1821, n°104 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227788&idfic=269386&ref=227788&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "recoupe",
+   "bref": "Mère de François Brard"
   },
   {
    "sosa": 454,
@@ -7187,7 +7237,7 @@
   {
    "titre": "Le mariage d’Aimé Bouillet et Marie Hervé",
    "sosa": 57,
-   "texte": "Cet acte nommerait les parents de Marie Hervé. Il n’est pas à Saint-Méen-le-Grand entre 1853 et 1862. Leur fils naît à Plumaugat en 1862 : le mariage y est peut-être. Le recensement de Saint-Méen-le-Grand de 1881, lu presque en entier, ne montre pas leur foyer."
+   "texte": "Cet acte nommerait les parents de Marie Hervé. Entre 1853 et 1862, il n’est ni à Saint-Méen-le-Grand, ni dans sept communes voisines : Quédillac, Le Crouais, Saint-Onen-la-Chapelle, Gaël, Muel, Montauban-de-Bretagne et Médréac. Leur fils naît à Plumaugat en 1862 : le mariage y est peut-être. À Saint-Méen-le-Grand, le recensement de 1876 montre Aimé seul dans une auberge. Celui de 1881 ne montre pas leur foyer. Ceux de 1872 et de 1886 restent à lire."
   }
  ],
  "parcours": [
@@ -8372,7 +8422,7 @@
     {
      "sosa": 226,
      "titre": "François Brard meurt six mois avant le mariage de sa fille Jeanne, en 1821",
-     "texte": "Il a soixante-douze ans. Il meurt chez lui, à la Ménais, le village où ses petits-enfants jumeaux naîtront sept ans plus tard.",
+     "texte": "L’acte lui donne soixante-douze ans, il en a soixante et onze. Il meurt chez lui, à la Ménais, le village où ses petits-enfants jumeaux naîtront sept ans plus tard.",
      "document": "Décès de François Brard, 3 novembre 1821",
      "lien": "actes/1821-deces-francois-brard-saint-meen.jpg"
     }
@@ -8687,6 +8737,14 @@
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/654"
   },
   {
+   "date": "11 mars 1750",
+   "titre": "Naissance de François Brard",
+   "commune": "Saint-Méen-le-Grand",
+   "dit": "Il naît au village de la Haye et est baptisé le jour même. Ses parents sont Joseph Brard et Marie Lucas. Son parrain, François Dragon, signe. Archives départementales d’Ille-et-Vilaine, 10 NUM 35297 584.",
+   "fichier": "actes/1750-naissance-francois-brard-saint-meen.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227882&idfic=269480&ref=227882&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
    "date": "16 février 1751",
    "titre": "Mariage de Hyacinthe Glais et Marie Michart",
    "commune": "Saint-Samson",
@@ -8901,6 +8959,14 @@
    "dit": "Sur la page de gauche. Joseph vient de Bréhan. Il est le fils de Louis Rouillard, déjà mort, et d’Hélène Ferteux. Joseph Nicolazo, le père de Marie, est présent.",
    "fichier": "actes/1791-mariage-rouillard-nicolazo-saint-samson.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0124ecf29c13919/daogrp/0/618"
+  },
+  {
+   "date": "27 décembre 1791",
+   "titre": "Naissance de Jeanne Brard",
+   "commune": "Saint-Méen-le-Grand",
+   "dit": "Elle naît à la Ménais, écrite « la ménez », et est baptisée le lendemain. Ses parents sont François Brard et Marie Christine Camus. Archives départementales d’Ille-et-Vilaine, 10 NUM 35297 625.",
+   "fichier": "actes/1791-naissance-jeanne-brard-saint-meen.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227923&idfic=269521&ref=227923&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
   },
   {
    "date": "19 juin 1792",
@@ -9369,6 +9435,14 @@
    "dit": "En bas de la page de gauche, n°3, juste sous l’acte de sa fille. Françoise est lingère. Elle meurt au bourg, à trente-six ans, deux jours après l’enfant. Son frère Joseph, tisserand, déclare sa mort.",
    "fichier": "actes/1871-deces-francoise-hameon-brignac.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/579"
+  },
+  {
+   "date": "1876",
+   "titre": "Recensement de Saint-Méen-le-Grand : Aimé Bouillet",
+   "commune": "Saint-Méen-le-Grand",
+   "dit": "Vue 7, ligne 26. Aimé Bouillet, journalier, quarante-huit ans, est compté dans l’auberge d’Emilie Marivin, rue de Merdrignac. Il est noté marié, mais sa femme n’est pas là. Archives départementales d’Ille-et-Vilaine, 11 NUM 35297 9.",
+   "fichier": "actes/1876-recensement-aime-bouillet-saint-meen.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=545945&idfic=708149&ref=545945&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
   },
   {
    "date": "2 février 1879",
