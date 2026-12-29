@@ -1012,13 +1012,17 @@
     {
      "nom": "Acte de décès, Brignac, 23 avril 1910, n°5 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/106"
+    },
+    {
+     "nom": "Acte de naissance, Brignac, 18 avril 1838, n°17 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/165"
     }
    ],
    "preuve": "acte",
    "metier": "ménagère",
-   "note": "Veuve en 1872, elle habite Brignac en 1894. Elle meurt à la Corbinais, la maison où vit son gendre Prosper Sohier.",
+   "note": "Elle naît à la Corbinais et y meurt, soixante-douze ans plus tard. Veuve en 1872, elle habite Brignac en 1894. À sa mort, son gendre Prosper Sohier vit dans la même maison.",
    "bref": "Ménagère",
-   "naissance": "vers 1838",
+   "naissance": "18 avril 1838",
    "lieu_naissance": "Brignac, Morbihan",
    "lieu_deces": "Brignac, Morbihan"
   },
@@ -1624,11 +1628,18 @@
     {
      "nom": "Acte de mariage, Guilliers, 25 juin 1869, n°14 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e6c88740/daogrp/0/32"
+    },
+    {
+     "nom": "Acte de décès, Ménéac, 23 avril 1849, n°91 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa7197e5b801c5c46/daogrp/0/65"
     }
    ],
    "preuve": "acte",
-   "note": "Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
-   "bref": "Morte à Ménéac en 1849"
+   "note": "Elle naît et meurt au village du Bé, à Ménéac. Elle a cinquante et un ans. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
+   "bref": "Morte à Ménéac en 1849",
+   "naissance": "vers 1798",
+   "lieu_naissance": "Ménéac, Morbihan",
+   "metier": "ménagère"
   },
   {
    "sosa": 86,
@@ -1640,27 +1651,40 @@
     {
      "nom": "Acte de mariage, Guilliers, 25 juin 1869, n°14 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e6c88740/daogrp/0/32"
+    },
+    {
+     "nom": "Acte de décès, Guilliers, 11 novembre 1853, n°144 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e6a90f01/daogrp/0/390"
     }
    ],
    "preuve": "acte",
-   "note": "Il meurt au Tertre, à Guilliers. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
-   "bref": "Mort à Guilliers en 1853"
+   "note": "Il naît et meurt au Tertre, à Guilliers. Il a soixante-trois ans. Son fils Julien et son gendre Joachim Mahieux déclarent sa mort. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
+   "bref": "Maçon, mort en 1853",
+   "naissance": "vers 1790",
+   "lieu_naissance": "Guilliers, Morbihan",
+   "metier": "maçon"
   },
   {
    "sosa": 87,
    "prenoms": "Jeanne",
    "nom": "Chaumorcel",
-   "deces": "9 février 1838",
+   "deces": "20 février 1838",
    "lieu_deces": "Guilliers, Morbihan",
    "sources": [
     {
      "nom": "Acte de mariage, Guilliers, 25 juin 1869, n°14 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e6c88740/daogrp/0/32"
+    },
+    {
+     "nom": "Acte de décès, Guilliers, 20 février 1838, n°23 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e6992c92/daogrp/0/465"
     }
    ],
    "preuve": "acte",
-   "note": "Elle meurt au Tertre quand sa fille Marie Anne a 7 ans. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
-   "bref": "Morte quand sa fille avait 7 ans"
+   "note": "Elle meurt au Tertre, à quarante-huit ans, quand sa fille Marie Anne a 7 ans. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
+   "bref": "Morte quand sa fille avait 7 ans",
+   "naissance": "vers 1790",
+   "metier": "cultivatrice"
   },
   {
    "sosa": 96,
@@ -6082,31 +6106,65 @@
   },
   {
    "sosa": 78,
-   "prenoms": "Joseph",
+   "prenoms": "Joseph Mathurin",
    "nom": "Androuet",
    "sources": [
     {
      "nom": "Acte de décès, Brignac, 23 avril 1910, n°5 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/106"
+    },
+    {
+     "nom": "Acte de mariage, Brignac, 12 février 1829, n°14 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/69"
+    },
+    {
+     "nom": "Acte de naissance de Marie Louise Androuet, Brignac, 18 avril 1838, n°17 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/165"
+    },
+    {
+     "nom": "Acte de décès de Guillaume Gastard, Brignac, 8 août 1858, n°22 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/358"
     }
    ],
    "preuve": "acte",
-   "note": "L’acte de décès de sa fille Marie Louise le nomme comme son père.",
-   "bref": "Connu par l’acte de sa fille"
+   "note": "Il perd sa mère à neuf ans et son père à seize. Il vit à la Corbinais, chez les parents de sa femme. Il signe à son mariage. En août 1858, il déclare la mort de son beau-père.",
+   "bref": "Laboureur, il sait signer",
+   "naissance": "7 janvier 1807",
+   "lieu_naissance": "Ménéac, Morbihan",
+   "deces": "après août 1858",
+   "metier": "laboureur",
+   "mariage": "12 février 1829 à Brignac, Morbihan"
   },
   {
    "sosa": 79,
-   "prenoms": "Marie",
+   "prenoms": "Marie Françoise",
    "nom": "Gastard",
    "sources": [
     {
      "nom": "Acte de décès, Brignac, 23 avril 1910, n°5 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/106"
+    },
+    {
+     "nom": "Acte de naissance, Brignac, 2 mai 1808, n°9 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/167"
+    },
+    {
+     "nom": "Acte de mariage, Brignac, 12 février 1829, n°14 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/69"
+    },
+    {
+     "nom": "Acte de naissance de Marie Louise Androuet, Brignac, 18 avril 1838, n°17 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/165"
     }
    ],
    "preuve": "acte",
-   "note": "L’acte de décès de sa fille Marie Louise la nomme comme sa mère. Le nom est difficile à lire : Gastard est la lecture la plus probable.",
-   "bref": "Nom difficile à lire"
+   "note": "Elle naît à la Corbinais et y vit après son mariage. Elle se marie à vingt ans.",
+   "bref": "Ménagère, mariée à 20 ans",
+   "naissance": "1er mai 1808",
+   "lieu_naissance": "Brignac, Morbihan",
+   "deces": "après avril 1838",
+   "metier": "ménagère",
+   "mariage": "12 février 1829 à Brignac, Morbihan"
   },
   {
    "sosa": 164,
@@ -6164,6 +6222,214 @@
    "preuve": "acte",
    "note": "L’acte de décès de sa fille Marie Rose la nomme comme sa mère. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
    "bref": "Connue par l’acte de sa fille"
+  },
+  {
+   "sosa": 156,
+   "prenoms": "Mathurin",
+   "nom": "Androuet",
+   "deces": "12 mai 1823",
+   "lieu_deces": "Ménéac, Morbihan",
+   "metier": "laboureur",
+   "sources": [
+    {
+     "nom": "Acte de mariage de Joseph Androuet, Brignac, 12 février 1829, n°14 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/69"
+    }
+   ],
+   "preuve": "acte",
+   "note": "L’acte de mariage de son fils Joseph donne la date de sa mort.",
+   "bref": "Laboureur, mort en 1823"
+  },
+  {
+   "sosa": 157,
+   "prenoms": "Bibianne Reine",
+   "nom": "Guilloux",
+   "deces": "1816",
+   "lieu_deces": "Ménéac, Morbihan",
+   "metier": "laboureuse",
+   "sources": [
+    {
+     "nom": "Acte de mariage de Joseph Androuet, Brignac, 12 février 1829, n°14 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/69"
+    }
+   ],
+   "preuve": "acte",
+   "note": "L’acte de mariage de son fils Joseph dit qu’elle meurt « le seize 1816 » : le mois manque.",
+   "bref": "Morte en 1816"
+  },
+  {
+   "sosa": 158,
+   "prenoms": "Guillaume",
+   "nom": "Gastard",
+   "naissance": "vers 1784",
+   "lieu_naissance": "Brignac, Morbihan",
+   "deces": "8 août 1858",
+   "lieu_deces": "Brignac, Morbihan",
+   "metier": "laboureur, puis rentier",
+   "sources": [
+    {
+     "nom": "Acte de décès, Brignac, 8 août 1858, n°22 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/358"
+    },
+    {
+     "nom": "Acte de naissance de Marie Françoise Gastard, Brignac, 2 mai 1808, n°9 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/167"
+    },
+    {
+     "nom": "Acte de mariage de Marie Françoise Gastard, Brignac, 12 février 1829, n°14 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/69"
+    },
+    {
+     "nom": "Acte de naissance de Marie Louise Androuet, Brignac, 18 avril 1838, n°17 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/165"
+    }
+   ],
+   "preuve": "acte",
+   "note": "Il vit à la Corbinais. Cultivateur en 1808, il est rentier à sa mort, cinquante ans plus tard. Il a soixante-quatorze ans. Il sait signer.",
+   "bref": "Laboureur, puis rentier"
+  },
+  {
+   "sosa": 159,
+   "prenoms": "Louise",
+   "nom": "Gaudaire",
+   "naissance": "vers 1784",
+   "metier": "ménagère",
+   "sources": [
+    {
+     "nom": "Acte de naissance de Marie Françoise Gastard, Brignac, 2 mai 1808, n°9 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/167"
+    },
+    {
+     "nom": "Acte de mariage de Marie Françoise Gastard, Brignac, 12 février 1829, n°14 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/69"
+    },
+    {
+     "nom": "Acte de décès de Guillaume Gastard, Brignac, 8 août 1858, n°22 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/358"
+    }
+   ],
+   "preuve": "acte",
+   "note": "Elle vit à la Corbinais. Elle a quarante-cinq ans au mariage de sa fille, en 1829. L’acte de décès de son mari, en 1858, ne dit pas qu’elle est morte. Son frère Joseph Gaudaire, du Villot à Ménéac, signe à la naissance de sa fille.",
+   "bref": "Ménagère à la Corbinais"
+  },
+  {
+   "sosa": 170,
+   "prenoms": "Louis",
+   "nom": "Josse",
+   "deces": "avant avril 1849",
+   "sources": [
+    {
+     "nom": "Acte de décès de Marie Josse, Ménéac, 23 avril 1849, n°91 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa7197e5b801c5c46/daogrp/0/65"
+    }
+   ],
+   "preuve": "acte",
+   "note": "L’acte de décès de sa fille Marie le nomme et dit qu’il est mort. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
+   "bref": "Mort avant 1849"
+  },
+  {
+   "sosa": 171,
+   "prenoms": "Guillemette",
+   "nom": "Mercier",
+   "deces": "avant avril 1849",
+   "sources": [
+    {
+     "nom": "Acte de décès de Marie Josse, Ménéac, 23 avril 1849, n°91 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa7197e5b801c5c46/daogrp/0/65"
+    }
+   ],
+   "preuve": "acte",
+   "note": "L’acte de décès de sa fille Marie la nomme et dit qu’elle est morte. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
+   "bref": "Morte avant 1849"
+  },
+  {
+   "sosa": 172,
+   "prenoms": "Julien",
+   "nom": "Blain",
+   "deces": "avant novembre 1853",
+   "sources": [
+    {
+     "nom": "Acte de décès de Julien Blain, son fils, Guilliers, 11 novembre 1853, n°144 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e6a90f01/daogrp/0/390"
+    }
+   ],
+   "preuve": "acte",
+   "note": "L’acte de décès de son fils le nomme et dit qu’il est mort. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
+   "bref": "Mort avant 1853"
+  },
+  {
+   "sosa": 173,
+   "prenoms": "Jeanne",
+   "nom": "Gaillard",
+   "deces": "avant novembre 1853",
+   "sources": [
+    {
+     "nom": "Acte de décès de Julien Blain, son fils, Guilliers, 11 novembre 1853, n°144 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e6a90f01/daogrp/0/390"
+    }
+   ],
+   "preuve": "acte",
+   "note": "L’acte de décès de son fils Julien la nomme et dit qu’elle est morte. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
+   "bref": "Morte avant 1853"
+  },
+  {
+   "sosa": 174,
+   "prenoms": "Jean",
+   "nom": "Chaumorcel",
+   "deces": "avant février 1838",
+   "sources": [
+    {
+     "nom": "Acte de décès de Jeanne Chaumorcel, Guilliers, 20 février 1838, n°23 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e6992c92/daogrp/0/465"
+    }
+   ],
+   "preuve": "acte",
+   "note": "L’acte de décès de sa fille Jeanne le nomme et dit qu’il est mort. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
+   "bref": "Mort avant 1838"
+  },
+  {
+   "sosa": 175,
+   "prenoms": "Jeanne",
+   "nom": "Sevestre",
+   "sources": [
+    {
+     "nom": "Acte de décès de Jeanne Chaumorcel, Guilliers, 20 février 1838, n°23 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e6992c92/daogrp/0/465"
+    }
+   ],
+   "preuve": "acte",
+   "note": "L’acte de décès de sa fille Jeanne la nomme comme sa mère. Sevestre est la lecture la plus probable. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
+   "bref": "Nom difficile à lire"
+  },
+  {
+   "sosa": 316,
+   "prenoms": "Joseph",
+   "nom": "Gastard",
+   "deces": "avant août 1858",
+   "sources": [
+    {
+     "nom": "Acte de décès de Guillaume Gastard, Brignac, 8 août 1858, n°22 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/358"
+    }
+   ],
+   "preuve": "acte",
+   "note": "L’acte de décès de son fils Guillaume le nomme et dit qu’il est mort.",
+   "bref": "Mort avant 1858"
+  },
+  {
+   "sosa": 317,
+   "prenoms": "Jeanne",
+   "nom": "Josse",
+   "deces": "avant août 1858",
+   "sources": [
+    {
+     "nom": "Acte de décès de Guillaume Gastard, Brignac, 8 août 1858, n°22 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/358"
+    }
+   ],
+   "preuve": "acte",
+   "note": "L’acte de décès de son fils Guillaume la nomme et dit qu’elle est morte.",
+   "bref": "Morte avant 1858"
   }
  ],
  "pistes": [
@@ -6968,6 +7234,11 @@
      "sosa": 11,
      "titre": "Trois générations de Groseil vivent à la Ville-ès-Moreux, en 1931",
      "texte": "Le recensement y montre Louis Groseil et sa femme Marie Tempier, puis leur fils Joseph et sa femme Léontine Hue, avec leur petite fille."
+    },
+    {
+     "sosa": 39,
+     "titre": "La même famille vit à la Corbinais, à Brignac, de 1808 à 1931",
+     "texte": "Marie Françoise Gastard y naît en 1808. Son père Guillaume y meurt en 1858. Sa fille Marie Louise Androuet y naît en 1838 et y meurt en 1910. Prosper Sohier, le gendre de Marie Louise, y meurt en 1928. En 1931, Pierre Le Goff y vit avec sa belle-mère."
     }
    ]
   },
@@ -7003,6 +7274,11 @@
      "sosa": 200,
      "titre": "Les deux pères signent au mariage de 1811, pas les mariés",
      "texte": "François Marie Michard épouse Jeanne Louise Chatel à Bréhan. L’acte dit que les pères, Jérôme Michard et Joseph Chatel, ont signé. Les époux et leurs mères ont déclaré ne pas savoir."
+    },
+    {
+     "sosa": 78,
+     "titre": "Joseph Androuet et son beau-père signent au mariage de 1829",
+     "texte": "Marie Françoise Gastard, la mariée, déclare ne pas savoir signer. Neuf ans plus tard, les deux hommes signent encore à la naissance de Marie Louise."
     }
    ]
   },
@@ -7028,6 +7304,11 @@
      "sosa": 17,
      "titre": "Jeanne Lemarchand est cuisinière dans un château quand elle épouse un sabotier, en 1893",
      "texte": "Elle travaille au château de la Salle, à Sérent. Elle a vingt-six ans et vient de Landéhen, dans les Côtes-d’Armor. Pierre Marie Le Goff est sabotier au bourg de Brignac."
+    },
+    {
+     "sosa": 158,
+     "titre": "Guillaume Gastard, laboureur, meurt rentier, en 1858",
+     "texte": "Il est cultivateur à la Corbinais en 1808, à la naissance de sa fille. Il est encore laboureur en 1838. Son acte de décès, à soixante-quatorze ans, le dit rentier."
     }
    ]
   },
@@ -7148,6 +7429,21 @@
      "sosa": 32,
      "titre": "Le maire donne à Pierre Le Goff la mère de sa femme, en 1904",
      "texte": "L’acte de décès de Pierre dit que sa mère est Françoise Coudray. Elle s’appelle Françoise Groseil. Coudrais est le nom de la mère de sa femme."
+    },
+    {
+     "sosa": 87,
+     "titre": "Jeanne Chaumorcel meurt le 9 ou le 20 février 1838, selon l’acte",
+     "texte": "Son acte de décès est du 20 février 1838, et il dit qu’elle est morte le jour même. L’acte de mariage de sa fille Marie Anne, en 1869, écrit le 9 février."
+    },
+    {
+     "sosa": 79,
+     "titre": "Marie Françoise Gastard est dite majeure à vingt ans, en 1829",
+     "texte": "Son acte de mariage donne sa date de naissance, mai 1808, et la dit « fille majeure ». La majorité est à vingt et un ans. Ses parents sont là et donnent leur accord."
+    },
+    {
+     "sosa": 157,
+     "titre": "Bibianne Guilloux meurt « le seize 1816 » : le mois manque",
+     "texte": "Le maire de Brignac oublie le mois dans l’acte de mariage de son fils Joseph, en 1829."
     }
    ]
   }
@@ -7602,6 +7898,14 @@
    "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=381576&idfic=473408&ref=381576&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
   },
   {
+   "date": "2 mai 1808",
+   "titre": "Naissance de Marie Françoise Gastard",
+   "commune": "Brignac",
+   "dit": "Sur la page de droite, n°9. Marie Françoise naît la veille à sept heures du matin, à la Corbinais. Son père Guillaume, cultivateur, signe, et son oncle Joseph Gaudaire aussi.",
+   "fichier": "actes/1808-naissance-marie-francoise-gastard-brignac.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/167"
+  },
+  {
    "date": "4 juin 1809",
    "titre": "Décès d’Anne Pierre",
    "commune": "Iffendic",
@@ -7690,6 +7994,14 @@
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/60"
   },
   {
+   "date": "12 février 1829",
+   "titre": "Mariage de Joseph Mathurin Androuet et Marie Françoise Gastard",
+   "commune": "Brignac",
+   "dit": "Sur la page de gauche, n°14. Joseph a vingt-deux ans et ses parents sont morts. Marie Françoise a vingt ans, ses parents sont là. Joseph et son beau-père signent, pas elle.",
+   "fichier": "actes/1829-mariage-joseph-androuet-marie-francoise-gastard-brignac.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/69"
+  },
+  {
    "date": "15 mars 1830",
    "titre": "Décès de Jeanne Odye",
    "commune": "Iffendic",
@@ -7714,6 +8026,22 @@
    "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265532&idfic=307617&ref=265532&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
   },
   {
+   "date": "20 février 1838",
+   "titre": "Décès de Jeanne Chaumorcel",
+   "commune": "Guilliers",
+   "dit": "En haut de la page de gauche, n°23. Jeanne, cultivatrice, meurt à six heures du matin au Tertre, à quarante-huit ans. Elle est la femme de Julien Blain. Le nom de sa mère, Jeanne Sevestre, est la lecture la plus probable.",
+   "fichier": "actes/1838-deces-jeanne-chaumorcel-guilliers.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e6992c92/daogrp/0/465"
+  },
+  {
+   "date": "18 avril 1838",
+   "titre": "Naissance de Marie Louise Androuet",
+   "commune": "Brignac",
+   "dit": "En bas de la page de droite, n°17. Marie Louise naît vers une heure de l’après-midi à la Corbinais. Son père Joseph, laboureur, et son grand-père Guillaume Gastard signent.",
+   "fichier": "actes/1838-naissance-marie-louise-androuet-brignac.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/165"
+  },
+  {
    "date": "21 janvier 1843",
    "titre": "Mariage de Joseph Marie Michard et Marie Joseph Le Guernic",
    "commune": "Bréhan",
@@ -7730,6 +8058,14 @@
    "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265365&idfic=307450&ref=265365&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
   },
   {
+   "date": "23 avril 1849",
+   "titre": "Décès de Marie Josse",
+   "commune": "Ménéac",
+   "dit": "En bas de la page de droite, n°91, avec la fin en haut de la page suivante. Marie, ménagère, meurt à deux heures du matin au village du Bé, où elle est née. Elle a cinquante et un ans et elle est la femme de Joseph Tempier.",
+   "fichier": "actes/1849-deces-marie-josse-meneac.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa7197e5b801c5c46/daogrp/0/65"
+  },
+  {
    "date": "17 décembre 1849",
    "titre": "Décès de François Denouard",
    "commune": "Iffendic",
@@ -7738,12 +8074,28 @@
    "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265304&idfic=307389&ref=265304&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
   },
   {
+   "date": "11 novembre 1853",
+   "titre": "Décès de Julien Blain",
+   "commune": "Guilliers",
+   "dit": "Sur la page de gauche, n°144. Julien, maçon, meurt la veille à neuf heures du matin au Tertre, où il est né. Il a soixante-trois ans. Son gendre Joachim Mahieux et son fils Julien déclarent sa mort.",
+   "fichier": "actes/1853-deces-julien-blain-guilliers.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e6a90f01/daogrp/0/390"
+  },
+  {
    "date": "31 décembre 1854",
    "titre": "Mariage de Louis Marie Rouillard et Marie Anne Rouillard",
    "commune": "Crédin",
    "dit": "En bas de la page de gauche, puis en haut de celle de droite. Louis a vingt-neuf ans et vient de Saint-Samson, Marie Anne en a vingt-deux. Tous deux portent le même nom.",
    "fichier": "actes/1854-mariage-rouillard-rouillard-credin.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5b3095ab7ed08884/daogrp/0/330"
+  },
+  {
+   "date": "8 août 1858",
+   "titre": "Décès de Guillaume Gastard",
+   "commune": "Brignac",
+   "dit": "Sur la page de gauche, n°22. Guillaume, rentier, meurt à quatre heures du matin à la Corbinais, à soixante-quatorze ans. Son gendre Joseph Androuet déclare sa mort.",
+   "fichier": "actes/1858-deces-guillaume-gastard-brignac.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/358"
   },
   {
    "date": "22 novembre 1858",
