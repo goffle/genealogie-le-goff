@@ -422,11 +422,15 @@
     {
      "nom": "Acte de décès de Marie Modeste, Guilliers, 1er avril 1940, n°16 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta148ce1bb98045da9/daogrp/0/131"
+    },
+    {
+     "nom": "Recensement de Guilliers, 1911, vue 14 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3541906/daogrp/0/14"
     }
    ],
    "preuve": "acte",
    "metier": "cultivatrice",
-   "note": "Son acte de naissance dit que son père n’est pas nommé, et appelle sa mère Jeanne Leray, 32 ans. Sa mère est sans doute la Jeanne Leray née en 1872 et morte à Guilliers en 1928 : ce n’est pas prouvé. Le 9 décembre 1913, Marie Modeste Leray la reconnaît pour sa fille à la mairie du 12e arrondissement de Paris : Jeanne a neuf ans. Marie Modeste est peut-être sa tante. En 1926, Jeanne habite la Ville-Jan, à Guilliers, quand elle se marie. Elle naît 11 rue Focillon, chez la sage-femme.",
+   "note": "Son acte de naissance dit que son père n’est pas nommé, et appelle sa mère Jeanne Leray, 32 ans. Sa mère est sans doute la Jeanne Leray née en 1872 et morte à Guilliers en 1928 : ce n’est pas prouvé. Le 9 décembre 1913, Marie Modeste Leray la reconnaît pour sa fille à la mairie du 12e arrondissement de Paris : Jeanne a neuf ans. Marie Modeste est peut-être une cousine de sa mère. En 1911, le recensement compte Jeanne au Liéroux, à Guilliers, chez Marie Modeste et son mari, et la dit « cousine ». En 1926, Jeanne habite la Ville-Jan, à Guilliers, quand elle se marie. Elle naît 11 rue Focillon, chez la sage-femme.",
    "bref": "Née à Paris, cultivatrice à Guilliers"
   },
   {
@@ -934,14 +938,26 @@
     {
      "nom": "Acte de naissance de Marie Joséphine, Saint-Père-en-Retz, 6 avril 1865, image 6, n°24 (archives de Loire-Atlantique)",
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
+     "nom": "Acte de naissance de Louis Augustin, Arthon, 29 janvier 1872, image 2, n°3 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
+     "nom": "Acte de naissance d’Anne Leray, Arthon, 18 mai 1834, image 5, n°18 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
+     "nom": "Recensement de Guilliers, 1911, vue 14 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3541906/daogrp/0/14"
     }
    ],
    "preuve": "recoupe",
    "metier": "domestique, journalière",
-   "note": "Mère probable de Jeanne : aucun acte ne le prouve. Sa date et son lieu de naissance viennent de son acte de décès. Elle meurt célibataire à la Ville Trémal, à 56 ans. Ce qui colle : en 1904, l’acte de naissance de Jeanne appelle la mère Jeanne Leray et lui donne 32 ans, l’âge exact de celle-ci. En 1926, l’acte de mariage de Jeanne nomme sa mère Jeanne Leray, de la Ville Trémal. Ce qui manque ou s’y oppose : son acte de naissance n’est pas trouvé à Saint-Père-en-Retz. En 1913, c’est Marie Modeste Leray qui reconnaît l’enfant « pour sa fille ». En 1926, le recensement montre Marie Modeste à la Ville Trémal, et pas elle.",
+   "note": "Mère probable de Jeanne : aucun acte ne le prouve. Sa date et son lieu de naissance viennent de son acte de décès. Elle meurt célibataire à la Ville Trémal, à 56 ans. Ce qui colle : en 1904, l’acte de naissance de Jeanne appelle la mère Jeanne Leray et lui donne 32 ans, l’âge exact de celle-ci. En 1926, l’acte de mariage de Jeanne nomme sa mère Jeanne Leray, de la Ville Trémal. Ce qui manque ou s’y oppose : son acte de naissance n’est pas trouvé, ni à Saint-Père-en-Retz ni dans les communes voisines. Sa mère n’est pas Anne Bichon, si la date de 1872 est juste : Anne Bichon accouche d’un fils le 28 janvier 1872, deux mois plus tôt. Sa mère est peut-être Anne Leray, née à Arthon le 18 mai 1834, la sœur de Pierre Leray : c’est une hypothèse. En 1913, c’est Marie Modeste Leray qui reconnaît l’enfant « pour sa fille ». En 1926, le recensement montre Marie Modeste à la Ville Trémal, et pas elle.",
    "bref": "Mère probable de Jeanne, morte à Guilliers",
    "lieu_naissance": "Saint-Père-en-Retz, Loire-Atlantique",
-   "fratrie": "Trois sœurs possibles, si sa mère « Anne Leray » est bien Anne Bichon, ce qui n’est pas prouvé. Marie Joséphine, née le 5 avril 1865. Thérèse Marie, née le 26 mars 1867 : en 1931, une Thérèse Leray née la même année est domestique dans la maison où vit Jeanne, au Faux. Marie Modeste (5 septembre 1869 - 31 mars 1940) : domestique à Paris, elle y épouse Mathurin Guéhenneux, un garçon grainetier né à Ploërmel, le 14 février 1903. Le 9 décembre 1913, elle reconnaît Jeanne pour sa fille. En 1926, elle vit seule à la Ville Trémal et elle est journalière. Elle meurt au Faux, veuve, à 70 ans. Thérèse Marie et Marie Modeste seraient alors les tantes de Jeanne.",
+   "fratrie": "Aucune sœur n’est prouvée. Marie Joséphine (née le 5 avril 1865), Thérèse Marie (née le 26 mars 1867) et Marie Modeste (5 septembre 1869 - 31 mars 1940) sont les filles de Pierre Leray et d’Anne Bichon. Si la mère de Jeanne est la sœur de Pierre, ce sont ses cousines. Marie Modeste est domestique à Paris. Elle y épouse Mathurin Félix Guéhenneux, un garçon grainetier né à Ploërmel, le 14 février 1903. En 1911, le couple est cultivateur au Liéroux, à Guilliers, et l’enfant Jeanne vit chez eux. Le 9 décembre 1913, Marie Modeste reconnaît Jeanne pour sa fille. En 1926, elle vit seule à la Ville Trémal et elle est journalière. Elle meurt au Faux, veuve, à 70 ans.",
    "deces": "9 avril 1928",
    "lieu_deces": "Guilliers, Morbihan"
   },
@@ -1773,7 +1789,7 @@
    "nom": "Leray",
    "naissance": "15 novembre 1831",
    "lieu_deces": "Arthon-en-Retz, Loire-Atlantique",
-   "deces": "avant 1903",
+   "deces": "15 janvier 1872",
    "sources": [
     {
      "nom": "Acte de mariage, Arthon, 19 juin 1862, image 3, n°4 (archives de Loire-Atlantique)",
@@ -1794,12 +1810,24 @@
     {
      "nom": "Acte de naissance de Thérèse Marie, Saint-Père-en-Retz, 26 mars 1867, image 4, n°17 (archives de Loire-Atlantique)",
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
+     "nom": "Acte de décès de Pierre Leray, Arthon, 16 janvier 1872, n°5 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
+     "nom": "Acte de naissance de Louis Augustin, Arthon, 29 janvier 1872, image 2, n°3 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
+     "nom": "Acte de naissance d’Anne Leray, Arthon, 18 mai 1834, image 5, n°18 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
    "preuve": "recoupe",
    "metier": "cultivateur, laboureur",
    "bref": "Laboureur à Arthon et à Saint-Père-en-Retz",
-   "note": "Son lien avec Jeanne Leray, morte en 1928, n’est pas prouvé. L’acte de décès de Jeanne nomme seulement sa mère, « feue Anne Leray », et aucun père. C’est peut-être Anne Bichon sous le nom de son mari, Pierre Leray. Toute cette branche de l’arbre dépend de ce lien. Il perd son père à 3 ans et sa mère à 17 ans. Quand il se marie, il est cultivateur à la métairie de Coprès, à Arthon. En 1869, il habite la Boisserpière, à Saint-Père-en-Retz. Ses filles Marie Joséphine, Thérèse Marie et Marie Modeste y naissent en 1865, 1867 et 1869. L’acte de naissance de Marie Modeste lui donne 43 ans ; il en a 37. L’acte de mariage de Marie Modeste dit qu’il est mort à Arthon.",
+   "note": "Il n’est sans doute pas le père de la Jeanne Leray morte en 1928. Elle serait née le 28 mars 1872, et la femme de Pierre accouche d’un fils le 28 janvier 1872. Il est peut-être son oncle : sa sœur Anne Leray naît à Arthon le 18 mai 1834, et l’acte de 1928 dit Jeanne fille d’« Anne Leray ». Il reste dans l’arbre pour un autre cas : si la mère de l’enfant de 1904 est Marie Modeste, sa fille. Il perd son père à 3 ans et sa mère à 17 ans. Quand il se marie, il est cultivateur à la métairie de Coprès, à Arthon. En 1869, il habite la Boisserpière, à Saint-Père-en-Retz. Ses filles Marie Joséphine, Thérèse Marie et Marie Modeste y naissent en 1865, 1867 et 1869. L’acte de naissance de Marie Modeste lui donne 43 ans ; il en a 37. Il meurt à la petite Bodinière, à Arthon, à 40 ans. Son fils Louis Augustin naît treize jours après sa mort et ne vit qu’un jour.",
    "lieu_naissance": "Arthon-en-Retz, Loire-Atlantique",
    "mariage": "19 juin 1862 à Arthon-en-Retz"
   },
@@ -1829,12 +1857,20 @@
     {
      "nom": "Acte de naissance de Thérèse Marie, Saint-Père-en-Retz, 26 mars 1867, image 4, n°17 (archives de Loire-Atlantique)",
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
+     "nom": "Acte de décès de Pierre Leray, Arthon, 16 janvier 1872, n°5 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
+     "nom": "Acte de naissance de Louis Augustin, Arthon, 29 janvier 1872, image 2, n°3 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
    "preuve": "recoupe",
    "metier": "cultivatrice, puis blanchisseuse",
    "bref": "Blanchisseuse à la Sicaudais",
-   "note": "Son lien avec Jeanne Leray, morte en 1928, n’est pas prouvé. L’acte de décès de Jeanne nomme seulement sa mère, « feue Anne Leray », et aucun père. C’est peut-être Anne Bichon sous le nom de son mari, Pierre Leray. Toute cette branche de l’arbre dépend de ce lien. Quand elle se marie, elle est cultivatrice à la Sicaudais. En 1869, elle habite la Boisserpière, à Saint-Père-en-Retz, où vivaient déjà les parents de sa mère. En 1903, elle est veuve et blanchisseuse à la Sicaudais. Le 16 décembre 1902, elle donne son accord au mariage de sa fille Marie Modeste devant le notaire de Vue.",
+   "note": "Elle n’est sans doute pas la mère de la Jeanne Leray morte en 1928. Le 28 janvier 1872, à Arthon, elle accouche d’un fils, Louis Augustin, qui meurt le lendemain. Elle ne peut pas avoir une fille le 28 mars suivant. Elle reste dans l’arbre pour un autre cas : si la mère de l’enfant de 1904 est sa fille Marie Modeste. Quand elle se marie, elle est cultivatrice à la Sicaudais. En 1869, elle habite la Boisserpière, à Saint-Père-en-Retz, où vivaient déjà les parents de sa mère. Veuve à 35 ans, elle vit à Arthon en 1872 et en 1876 avec ses enfants. En 1903, elle est blanchisseuse à la Sicaudais. Le 16 décembre 1902, elle donne son accord au mariage de sa fille Marie Modeste devant le notaire de Vue.",
    "lieu_naissance": "Saint-Père-en-Retz, Loire-Atlantique",
    "mariage": "19 juin 1862 à Arthon-en-Retz"
   },
@@ -3019,7 +3055,7 @@
    "lieu_deces": "Arthon-en-Retz, Loire-Atlantique",
    "mariage": "21 septembre 1830 à Arthon-en-Retz",
    "metier": "laboureur",
-   "note": "Il meurt à 33 ans. Son fils Pierre a 3 ans. La table des mariages date son mariage du 27 septembre ; l’acte dit le 21. Cette branche dépend d’un lien qui n’est pas prouvé : voir Pierre Leray et Anne Bichon."
+   "note": "Il meurt à 33 ans. Son fils Pierre a 3 ans. La table des mariages date son mariage du 27 septembre ; l’acte dit le 21. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray."
   },
   {
    "sosa": 125,
@@ -3042,7 +3078,7 @@
    "lieu_deces": "Arthon-en-Retz, Loire-Atlantique",
    "mariage": "21 septembre 1830 à Arthon-en-Retz",
    "metier": "cultivatrice",
-   "note": "Ses parents sont morts quand elle se marie. Son frère Pierre, laboureur, et son oncle Pierre Bourreau, laboureur à Vue, sont témoins. Cette branche dépend d’un lien qui n’est pas prouvé : voir Pierre Leray et Anne Bichon."
+   "note": "Ses parents sont morts quand elle se marie. Son frère Pierre, laboureur, et son oncle Pierre Bourreau, laboureur à Vue, sont témoins. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray."
   },
   {
    "sosa": 126,
@@ -3064,7 +3100,7 @@
    "deces": "après 1862",
    "mariage": "16 juin 1834 à Saint-Père-en-Retz",
    "metier": "laboureur",
-   "note": "Il perd son père à 1 an et sa mère à 5 ans. Quand il se marie, il habite la métairie de la Lande Popine. En 1862, il est cultivateur au Bois-Hamon, à Arthon. Cette branche dépend d’un lien qui n’est pas prouvé : voir Pierre Leray et Anne Bichon."
+   "note": "Il perd son père à 1 an et sa mère à 5 ans. Quand il se marie, il habite la métairie de la Lande Popine. En 1862, il est cultivateur au Bois-Hamon, à Arthon. Cette branche n’est sans doute pas la bonne : elle ne tient que si la mère de Jeanne est Marie Modeste Leray. Voir Anne Bichon."
   },
   {
    "sosa": 127,
@@ -3086,7 +3122,7 @@
    "deces": "16 décembre 1854",
    "lieu_deces": "Saint-Père-en-Retz, Loire-Atlantique",
    "mariage": "16 juin 1834 à Saint-Père-en-Retz",
-   "note": "Elle habite la métairie de la Boisserpière avec ses parents quand elle se marie. Ses frères Pierre et Joachim, laboureurs, sont témoins. L’acte écrit son nom Hamond. Cette branche dépend d’un lien qui n’est pas prouvé : voir Pierre Leray et Anne Bichon."
+   "note": "Elle habite la métairie de la Boisserpière avec ses parents quand elle se marie. Ses frères Pierre et Joachim, laboureurs, sont témoins. L’acte écrit son nom Hamond. Cette branche n’est sans doute pas la bonne : elle ne tient que si la mère de Jeanne est Marie Modeste Leray. Voir Anne Bichon."
   },
   {
    "sosa": 128,
@@ -4618,7 +4654,7 @@
    "preuve": "acte",
    "deces": "après 1830",
    "metier": "laboureur",
-   "note": "En 1830, il habite le village de la Boulais, à Arthon. Cette branche dépend d’un lien qui n’est pas prouvé : voir Pierre Leray et Anne Bichon."
+   "note": "En 1830, il habite le village de la Boulais, à Arthon. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray."
   },
   {
    "sosa": 249,
@@ -4632,7 +4668,7 @@
    ],
    "preuve": "acte",
    "deces": "après 1830",
-   "note": "Cette branche dépend d’un lien qui n’est pas prouvé : voir Pierre Leray et Anne Bichon."
+   "note": "Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray."
   },
   {
    "sosa": 250,
@@ -4647,7 +4683,7 @@
    "preuve": "acte",
    "deces": "1817",
    "lieu_deces": "Arthon-en-Retz, Loire-Atlantique",
-   "note": "Cette branche dépend d’un lien qui n’est pas prouvé : voir Pierre Leray et Anne Bichon."
+   "note": "Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray."
   },
   {
    "sosa": 251,
@@ -4662,7 +4698,7 @@
    "preuve": "acte",
    "deces": "31 décembre 1827",
    "lieu_deces": "Arthon-en-Retz, Loire-Atlantique",
-   "note": "Cette branche dépend d’un lien qui n’est pas prouvé : voir Pierre Leray et Anne Bichon."
+   "note": "Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray."
   },
   {
    "sosa": 252,
@@ -4678,7 +4714,7 @@
    "deces": "25 janvier 1812",
    "lieu_deces": "Saint-Père-en-Retz, Loire-Atlantique",
    "metier": "laboureur",
-   "note": "Cette branche dépend d’un lien qui n’est pas prouvé : voir Pierre Leray et Anne Bichon."
+   "note": "Cette branche n’est sans doute pas la bonne : elle ne tient que si la mère de Jeanne est Marie Modeste Leray. Voir Anne Bichon."
   },
   {
    "sosa": 253,
@@ -4693,7 +4729,7 @@
    "preuve": "acte",
    "deces": "28 février 1816",
    "lieu_deces": "Saint-Père-en-Retz, Loire-Atlantique",
-   "note": "Cette branche dépend d’un lien qui n’est pas prouvé : voir Pierre Leray et Anne Bichon."
+   "note": "Cette branche n’est sans doute pas la bonne : elle ne tient que si la mère de Jeanne est Marie Modeste Leray. Voir Anne Bichon."
   },
   {
    "sosa": 254,
@@ -4708,7 +4744,7 @@
    "preuve": "acte",
    "deces": "après 1834",
    "metier": "laboureur",
-   "note": "En 1834, il habite la métairie de la Boisserpière, à Saint-Père-en-Retz. Il ne sait pas signer. Cette branche dépend d’un lien qui n’est pas prouvé : voir Pierre Leray et Anne Bichon."
+   "note": "En 1834, il habite la métairie de la Boisserpière, à Saint-Père-en-Retz. Il ne sait pas signer. Cette branche n’est sans doute pas la bonne : elle ne tient que si la mère de Jeanne est Marie Modeste Leray. Voir Anne Bichon."
   },
   {
    "sosa": 255,
@@ -4722,7 +4758,7 @@
    ],
    "preuve": "acte",
    "deces": "après 1834",
-   "note": "Cette branche dépend d’un lien qui n’est pas prouvé : voir Pierre Leray et Anne Bichon."
+   "note": "Cette branche n’est sans doute pas la bonne : elle ne tient que si la mère de Jeanne est Marie Modeste Leray. Voir Anne Bichon."
   },
   {
    "sosa": 256,
@@ -8298,12 +8334,12 @@
   {
    "titre": "La naissance de Jeanne Leray, en 1872",
    "sosa": 31,
-   "texte": "Son acte de décès la dit née le 28 mars 1872 à Saint-Père-en-Retz, fille d’Anne Leray. Aucune Jeanne n’est dans la table des naissances de cette commune pour 1863-1872. Son acte de naissance dirait si elle est la fille de Pierre Leray et d’Anne Bichon, et donc la sœur de Marie Modeste."
+   "texte": "Son acte de décès la dit née le 28 mars 1872 à Saint-Père-en-Retz, fille d’Anne Leray. L’acte n’est ni dans cette commune, ni dans les tables d’Arthon, Frossay, Chauvé, Chéméré, Vue, Saint-Viaud et Paimbœuf. Elle n’est pas la fille d’Anne Bichon, qui accouche d’un fils le 28 janvier 1872. Reste à trouver Anne Leray, née à Arthon en 1834, la sœur de Pierre Leray : était-elle sa mère ?"
   },
   {
    "titre": "Le père de Jeanne Leray",
    "sosa": 15,
-   "texte": "Son acte de naissance dit que son père n’est pas nommé. Aucun acte lu ne donne un nom. Sa mère est sans doute la Jeanne Leray morte à Guilliers en 1928, et on ne sait rien de sa vie à Paris. Mathurin Guéhenneux est le mari de Marie Modeste, peut-être la tante de Jeanne : rien ne le désigne comme le père."
+   "texte": "Son acte de naissance dit que son père n’est pas nommé. Aucun acte lu ne donne un nom. Sa mère est sans doute la Jeanne Leray morte à Guilliers en 1928, et on ne sait rien de sa vie à Paris. Mathurin Guéhenneux est le mari de Marie Modeste, qui élève Jeanne à Guilliers en 1911 : rien ne le désigne comme le père."
   },
   {
    "titre": "Les parents de Louis Rouillard",
@@ -9723,14 +9759,14 @@
     {
      "sosa": 62,
      "titre": "Marie Modeste Leray se marie à Paris, quatorze mois avant la naissance de Jeanne",
-     "texte": "Le 14 février 1903, elle épouse Mathurin Guéhenneux, garçon grainetier, né à Ploërmel. En 1913, elle reconnaît Jeanne, née en avril 1904. Elle est peut-être sa tante. L’acte de naissance de Jeanne ne parle pas de ce mari.",
+     "texte": "Le 14 février 1903, elle épouse Mathurin Guéhenneux, garçon grainetier, né à Ploërmel. En 1913, elle reconnaît Jeanne, née en avril 1904. En 1911, l’enfant vit déjà chez eux, à Guilliers. L’acte de naissance de Jeanne ne parle pas de ce mari.",
      "cle": "marie-modeste-leray-se-marie-a-paris-quatorze-mois-avant-la-naissance-de-sa-fille",
      "image": "actes/1903-mariage-guehenneux-leray-paris-15e.jpg",
      "legende": "Mariage de Mathurin Guéhenneux et Marie Modeste Leray, 14 février 1903",
      "credit": "Archives de Paris",
      "credit_url": "https://archives.paris.fr/archives-numerisees/etat-civil-de-paris/etat-civil-a-partir-de-1860/consulter-les-actes-detat-civil",
      "confiance": 50,
-     "pourquoi": "Le mariage est écrit en clair. Mais aucun acte ne dit qu’elle est la tante de Jeanne, et celui de 1913 dit « pour sa fille ». La parenté est déduite du mot « neveu », en 1940.",
+     "pourquoi": "Le mariage est écrit en clair. Mais les papiers se contredisent sur la parenté avec Jeanne : « cousine » en 1911, « pour sa fille » en 1913.",
      "sources": [
       {
        "document": "Mariage de Mathurin Guéhenneux et Marie Modeste Leray, Paris 15e",
@@ -9772,7 +9808,7 @@
      "credit": "Archives de Paris",
      "credit_url": "https://archives.paris.fr/archives-numerisees/etat-civil-de-paris/etat-civil-a-partir-de-1860/consulter-les-actes-detat-civil",
      "confiance": 93,
-     "pourquoi": "L’acte de mariage cite la mère, son métier, le notaire et la date. Les 33 ans se calculent avec la naissance de 1869. Le lien d’Anne Bichon avec Jeanne Leray, morte en 1928, reste à prouver.",
+     "pourquoi": "L’acte de mariage cite la mère, son métier, le notaire et la date. Les 33 ans se calculent avec la naissance de 1869. Anne Bichon n’est sans doute pas la mère de la Jeanne Leray morte en 1928.",
      "sources": [
       {
        "document": "Mariage de Mathurin Guéhenneux et Marie Modeste Leray, Paris 15e",
@@ -10001,14 +10037,14 @@
     {
      "sosa": 15,
      "titre": "Jeanne Leray naît à Paris en 1904, et Marie Modeste Leray la reconnaît neuf ans plus tard",
-     "texte": "L’acte de naissance dit que la mère est domestique et que le père n’est pas nommé. Le 9 décembre 1913, à la mairie du 12e arrondissement, Marie Modeste reconnaît Jeanne pour sa fille. La mère est plus probablement une autre Jeanne Leray, morte à Guilliers en 1928. Marie Modeste est peut-être la tante.",
+     "texte": "L’acte de naissance dit que la mère est domestique et que le père n’est pas nommé. Le 9 décembre 1913, à la mairie du 12e arrondissement, Marie Modeste reconnaît Jeanne pour sa fille. La mère est plus probablement une autre Jeanne Leray, morte à Guilliers en 1928. Marie Modeste élève l’enfant dès 1911, et le recensement dit « cousine ».",
      "cle": "jeanne-leray-nait-a-paris-en-1904-sa-mere-la-reconnait-neuf-ans-plus-tard",
      "image": "actes/1913-reconnaissance-jeanne-leray-paris-12e.jpg",
      "legende": "Reconnaissance de Jeanne Leray par Marie Modeste Leray, 9 décembre 1913",
      "credit": "Archives de Paris",
      "credit_url": "https://archives.paris.fr/archives-numerisees/etat-civil-de-paris/etat-civil-a-partir-de-1860/consulter-les-actes-detat-civil",
      "confiance": 50,
-     "pourquoi": "La naissance et la reconnaissance sont écrites en clair. Que Marie Modeste soit la tante est une déduction : en 1940, le mari de Jeanne se dit son neveu. Contre : l’acte de 1913 dit « pour sa fille ».",
+     "pourquoi": "La naissance et la reconnaissance sont écrites en clair. La parenté reste ouverte : « cousine » en 1911, « pour sa fille » en 1913, et le mari de Jeanne se dit « neveu » en 1940.",
      "sources": [
       {
        "document": "Naissance de Jeanne Leray, Paris 14e",
@@ -10378,7 +10414,7 @@
      "credit": "Archives départementales de Loire-Atlantique",
      "credit_url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux",
      "confiance": 92,
-     "pourquoi": "Les actes nomment tous la Boisserpière. Ceux des trois naissances disent que l’enfant naît chez son père. Leur lien avec Jeanne Leray, morte en 1928, reste à prouver.",
+     "pourquoi": "Les actes nomment tous la Boisserpière. Ceux des trois naissances disent que l’enfant naît chez son père. Elles ne sont sans doute pas les sœurs de la Jeanne Leray morte en 1928.",
      "sources": [
       {
        "document": "Mariage de Joseph Bichon et Anne Marie Françoise Hamon, Saint-Père-en-Retz",
@@ -10696,14 +10732,14 @@
     {
      "sosa": 31,
      "titre": "En 1904, l’acte de naissance appelle la mère Jeanne Leray, 32 ans",
-     "texte": "Une Jeanne Leray née le 28 mars 1872 a exactement cet âge. Elle meurt en 1928 à la Ville Trémal, à Guilliers. En 1926, l’acte de mariage de la fille dit que sa mère, Jeanne Leray, habite ce village. C’est sans doute la même femme.",
+     "texte": "Une Jeanne Leray née le 28 mars 1872 a exactement cet âge. Elle meurt en 1928 à la Ville Trémal, à Guilliers. En 1926, l’acte de mariage de la fille dit que sa mère, Jeanne Leray, habite ce village. C’est peut-être la même femme.",
      "cle": "en-1904-marie-modeste-leray-est-inscrite-sous-un-autre-prenom",
      "image": "actes/1904-naissance-jeanne-leray-paris.jpg",
      "legende": "Naissance de Jeanne Leray, 2 mai 1904",
      "credit": "Archives de Paris",
      "credit_url": "https://archives.paris.fr/archives-numerisees/etat-civil-de-paris/etat-civil-a-partir-de-1860/consulter-les-actes-detat-civil",
-     "confiance": 60,
-     "pourquoi": "Le prénom, l’âge et le village vont ensemble, dans trois actes. Mais aucun ne dit que c’est la même femme. Marie Modeste Leray reconnaît l’enfant en 1913, et c’est elle que le recensement de 1926 montre à la Ville Trémal.",
+     "confiance": 50,
+     "pourquoi": "Le prénom, l’âge et le village vont ensemble, dans trois actes. Mais aucun ne dit que c’est la même femme. Marie Modeste Leray élève l’enfant en 1911 et la reconnaît en 1913, et c’est elle que le recensement de 1926 montre à la Ville Trémal.",
      "sources": [
       {
        "document": "Naissance de Jeanne Leray, Paris 14e",
@@ -11056,14 +11092,14 @@
     {
      "sosa": 15,
      "titre": "En 1931, Thérèse Leray est domestique dans la maison où vit Jeanne",
-     "texte": "Au Faux, à Guilliers, le recensement la compte chez les Bouillet, avec Jeanne, son mari et leurs deux enfants. Il la dit née en 1867 à Saint-Père-en-Retz. C’est l’année et la commune de naissance de Thérèse Marie, la sœur de Marie Modeste. Elle est peut-être une tante de Jeanne.",
+     "texte": "Au Faux, à Guilliers, le recensement la compte chez les Bouillet, avec Jeanne, son mari et leurs deux enfants. Il la dit née en 1867 à Saint-Père-en-Retz. C’est l’année et la commune de naissance de Thérèse Marie, la sœur de Marie Modeste. Mais c’est peut-être Marie Modeste elle-même : en 1911, le recensement l’appelle déjà Thérèse.",
      "cle": "en-1931-therese-leray-est-domestique-dans-la-maison-ou-vit-jeanne",
      "image": "actes/1931-recensement-therese-leray-guilliers.jpg",
      "legende": "Recensement de Guilliers, le Faux, 1931 : Thérèse Leray est à la dernière ligne",
      "credit": "Archives départementales du Morbihan",
      "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3541909/daogrp/0/26",
      "confiance": 50,
-     "pourquoi": "La ligne se lit bien. Mais le recensement dit « domestique », et aucune parenté. Il peut aussi se tromper de prénom : Marie Modeste vit à Guilliers en 1926 et meurt au Faux en 1940.",
+     "pourquoi": "La ligne se lit bien. Mais le recensement dit « domestique », et aucune parenté. Marie Modeste vit à Guilliers en 1926 et meurt au Faux en 1940.",
      "sources": [
       {
        "document": "Recensement de Guilliers, le Faux",
@@ -11528,7 +11564,7 @@
      "image": "recit/ferme.jpg",
      "legende": "Dessin fait par une intelligence artificielle pour évoquer l’époque. Ce n’est ni la famille, ni un lieu réel.",
      "confiance": 94,
-     "pourquoi": "L’acte de mariage donne sa naissance et la date de mort de ses deux parents. Les âges se calculent. Sa place dans l’arbre dépend d’un lien pas prouvé, entre Anne Bichon et Jeanne Leray.",
+     "pourquoi": "L’acte de mariage donne sa naissance et la date de mort de ses deux parents. Les âges se calculent. Sa place dans l’arbre est douteuse : sa fille Anne Bichon n’est sans doute pas la mère de la Jeanne Leray morte en 1928.",
      "sources": [
       {
        "document": "Mariage de Joseph Bichon et Anne Marie Françoise Hamon, Saint-Père-en-Retz",
@@ -11684,14 +11720,14 @@
     {
      "sosa": 31,
      "titre": "Jeanne Leray meurt à la Ville Trémal en 1928, deux ans après le mariage de sa fille",
-     "texte": "Elle a cinquante-six ans. Elle est célibataire et journalière agricole. Un cultivateur du village, Pierre Gillet, déclare le décès. L’acte la dit fille d’Anne Leray, et ne nomme pas de père. C’est sans doute la mère de Jeanne, née à Paris en 1904.",
+     "texte": "Elle a cinquante-six ans. Elle est célibataire et journalière agricole. Un cultivateur du village, Pierre Gillet, déclare le décès. L’acte la dit fille d’Anne Leray, et ne nomme pas de père. C’est peut-être la mère de Jeanne, née à Paris en 1904.",
      "cle": "jeanne-leray-meurt-a-la-ville-tremal-en-1928-deux-ans-apres-le-mariage-de-sa-fille",
      "image": "actes/1928-deces-jeanne-leray-guilliers.jpg",
      "legende": "Décès de Jeanne Leray, 9 avril 1928",
      "credit": "Archives départementales du Morbihan",
      "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta08cf43802411a207/daogrp/0/215",
-     "confiance": 60,
-     "pourquoi": "L’acte se lit bien. Mais il ne parle pas de sa fille : le lien se déduit du prénom, de l’âge et du village. Son acte de naissance n’est pas trouvé, et Marie Modeste a reconnu l’enfant en 1913.",
+     "confiance": 50,
+     "pourquoi": "L’acte se lit bien. Mais il ne parle pas de sa fille : le lien se déduit du prénom, de l’âge et du village. Son acte de naissance n’est pas trouvé, et Marie Modeste élève l’enfant en 1911 et la reconnaît en 1913.",
      "sources": [
       {
        "document": "Décès de Jeanne Leray, Guilliers",
@@ -11726,7 +11762,7 @@
     {
      "sosa": 15,
      "titre": "En 1940, le mari de Jeanne se dit neveu de Marie Modeste Leray",
-     "texte": "Marie Modeste meurt au Faux, à Guilliers, le 31 mars 1940, à 70 ans. Mathurin Bouillet déclare le décès. L’acte le dit « neveu de la défunte », pas gendre. Marie Modeste est donc peut-être la tante de Jeanne, et non sa mère.",
+     "texte": "Marie Modeste meurt au Faux, à Guilliers, le 31 mars 1940, à 70 ans. Mathurin Bouillet déclare le décès. L’acte le dit « neveu de la défunte », pas gendre. Marie Modeste n’est donc peut-être pas la mère de Jeanne, mais une parente.",
      "cle": "en-1940-le-mari-de-jeanne-se-dit-neveu-de-marie-modeste-leray",
      "image": "actes/1940-deces-marie-modeste-leray-guilliers.jpg",
      "legende": "Décès de Marie Modeste Leray, 31 mars 1940",
@@ -12320,6 +12356,41 @@
        "archives": "Archives départementales de Loire-Atlantique",
        "lien": "actes/1862-mariage-leray-bichon-arthon.jpg",
        "passage": "Pierre Leray, âgé de trente ans, né en cette commune, le quinze Novembre mil huit cent trente-un […] Et Anne-Marie Bichon, âgée de vingt-cinq ans, née en la commune de Saint-Père-en-Retz le quatorze Janvier, mil huit cent trente-sept"
+      }
+     ]
+    },
+    {
+     "sosa": 15,
+     "titre": "En 1911, Jeanne vit chez Marie Modeste Leray, et le recensement écrit « Le Rais »",
+     "texte": "Au Liéroux, à Guilliers, Félix Guéhenneuc et sa femme élèvent une Jeanne Le Rais, née en 1904, dite « cousine ». Félix est Mathurin Félix Guéhenneux, le mari de Marie Modeste. Le recensement appelle Marie Modeste « Thérèse » et fait naître tout le monde à Guilliers.",
+     "cle": "en-1911-jeanne-vit-au-lieroux-chez-marie-modeste-leray",
+     "image": "actes/1911-recensement-guehenneux-guilliers.jpg",
+     "legende": "Recensement de Guilliers, 1911 : la maison Guéhenneuc, en bas d’une page et en haut de la suivante",
+     "credit": "Archives départementales du Morbihan",
+     "credit_url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3541906/daogrp/0/14",
+     "confiance": 78,
+     "pourquoi": "Les lignes se lisent bien, sauf la fin du mot « cousine ». Que ce soient eux est déduit : le nom et l’année du mari, l’âge de la femme, le prénom et l’année de l’enfant collent. Le nom de Leray est mal écrit.",
+     "sources": [
+      {
+       "document": "Recensement de Guilliers, le Liéroux",
+       "date": "1911",
+       "archives": "Archives départementales du Morbihan, 6 M 108/1911, vue 14, pages 25 et 26",
+       "lien": "actes/1911-recensement-guehenneux-guilliers.jpg",
+       "passage": "Guéhenneuc Félix 1869 […] Chef Cultivateur […] Guéhenneuc Thérèse 1870 […] épouse […] Le Rais Jeanne 1904 Guilliers […] cousine (?)"
+      },
+      {
+       "document": "Mariage de Mathurin Guéhenneux et Marie Modeste Leray, Paris 15e",
+       "date": "1903-02-14",
+       "archives": "Archives de Paris, registre 15M 171",
+       "lien": "actes/1903-mariage-guehenneux-leray-paris-15e.jpg",
+       "passage": "L’An mil neuf cent trois […] le quatorze Février, Acte de Mariage de : Mathurin Félix Guéhenneux garçon grainetier, né à Ploermel (Morbihan) […] Et de Marie Modeste Leray, domestique"
+      },
+      {
+       "document": "Reconnaissance de Jeanne Leray par Marie Modeste Leray, Paris 12e",
+       "date": "1913-12-09",
+       "archives": "Archives de Paris, registre 12N 263",
+       "lien": "actes/1913-reconnaissance-jeanne-leray-paris-12e.jpg",
+       "passage": "nous a déclaré reconnaître pour sa fille une enfant née à Paris, quatorzième arrondissement le trente avril mil neuf cent quatre"
       }
      ]
     }
@@ -13502,6 +13573,14 @@
    "dit": "En haut de la page de gauche, n°5. Marie Louise meurt à la Corbinais, à soixante-douze ans, veuve de François Sotinel. Son gendre Prosper Sohier déclare sa mort et signe.",
    "fichier": "actes/1910-deces-marie-louise-androuet-brignac.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/106"
+  },
+  {
+   "date": "1911",
+   "titre": "Recensement du Liéroux : Jeanne chez les Guéhenneux",
+   "commune": "Guilliers",
+   "dit": "Vue 14, pages 25 et 26. Félix Guéhenneuc, né en 1869, est cultivateur. Sa femme est appelée Thérèse, née en 1870 : c’est sans doute Marie Modeste Leray. Jeanne « Le Rais », née en 1904, vit avec eux. Le recensement la dit cousine. Archives départementales du Morbihan.",
+   "fichier": "actes/1911-recensement-guehenneux-guilliers.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3541906/daogrp/0/14"
   },
   {
    "date": "9 décembre 1913",
