@@ -5129,16 +5129,24 @@
    "sosa": 466,
    "prenoms": "Jacques",
    "nom": "Pierre",
-   "deces": "avant juin 1809",
+   "deces": "entre juillet 1777 et juin 1809",
    "sources": [
     {
      "nom": "Acte de décès, Iffendic, 4 juin 1809 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265507&idfic=307592&ref=265507&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage de son fils André, Iffendic, 23 janvier 1776, vue 4 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265293&idfic=307378&ref=265293&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage de sa fille Marie, Iffendic, juillet 1777, vue 19 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265294&idfic=307379&ref=265294&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "recoupe",
    "bref": "Père d’Anne Pierre",
-   "note": "Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination."
+   "note": "Il a aussi un fils, André, marié en janvier 1776 avec Anne Nogues, et une fille, Marie, mariée en juillet 1777 avec Antoine Argentais. Il donne son accord au premier mariage et assiste au second. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination."
   },
   {
    "sosa": 467,
@@ -5148,11 +5156,19 @@
     {
      "nom": "Acte de décès, Iffendic, 4 juin 1809 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265507&idfic=307592&ref=265507&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage de son fils André, Iffendic, 23 janvier 1776, vue 4 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265293&idfic=307378&ref=265293&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage de sa fille Marie, Iffendic, juillet 1777, vue 19 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265294&idfic=307379&ref=265294&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "recoupe",
    "bref": "Mère d’Anne Pierre",
-   "note": "Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination."
+   "note": "Elle a aussi un fils, André, marié en 1776, et une fille, Marie, mariée en 1777. Pierre Le Breton, oncle de Marie, assiste au second mariage. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination."
   },
   {
    "sosa": 470,
@@ -7273,6 +7289,11 @@
    "titre": "Le mariage d’Aimé Bouillet et Marie Hervé",
    "sosa": 57,
    "texte": "Cet acte nommerait les parents de Marie Hervé. Entre 1853 et 1862, il n’est ni à Saint-Méen-le-Grand, ni dans sept communes voisines : Quédillac, Le Crouais, Saint-Onen-la-Chapelle, Gaël, Muel, Montauban-de-Bretagne et Médréac. Leur fils naît à Plumaugat en 1862 : le mariage y est peut-être. À Saint-Méen-le-Grand, les recensements de 1872 et de 1881 ne montrent pas leur foyer. Ceux de 1876 et de 1886 montrent Aimé sans sa femme."
+  },
+  {
+   "titre": "Le mariage de Joseph Lenormand et Anne Pierre",
+   "sosa": 232,
+   "texte": "Cet acte nommerait les parents de Joseph Lenormand. Leur fils Jean naît à Iffendic en juin 1778. Une lecture rapide du registre d’Iffendic de 1777 ne montre pas ce mariage. Celui de 1776 est lu jusqu’à la vue 5. Les années d’avant restent à lire."
   }
  ],
  "parcours": [
@@ -8897,6 +8918,14 @@
    "dit": "Deux morceaux de l’acte. En haut, le début. En bas, les signatures, avec « françois brar ». Les mariés sont orphelins de père et de mère. Archives départementales d’Ille-et-Vilaine, 10 NUM 35297 609.",
    "fichier": "actes/1775-mariage-brard-camus-saint-meen.jpg",
    "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227907&idfic=269505&ref=227907&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
+   "date": "juillet 1777",
+   "titre": "Mariage d’Antoine Argentais et Marie Pierre, sœur d’Anne",
+   "commune": "Iffendic",
+   "dit": "Vue 19, en bas de la page de gauche. Le jour, le 8 ou le 9, est mal lisible. Marie est mineure, fille de Jacques Pierre et de Guillemette Le Breton. Son père et son oncle Pierre Le Breton sont là. Archives départementales d’Ille-et-Vilaine, 10 NUM 35133 196.",
+   "fichier": "actes/1777-mariage-argentais-pierre-iffendic.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265294&idfic=307379&ref=265294&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
   },
   {
    "date": "9 juin 1778",
