@@ -3600,8 +3600,20 @@
    "nom": "Bouillet",
    "metier": "laboureur",
    "deces": "après mai 1822",
-   "note": "En 1801, il habite le bourg du Crouais. En 1822, il habite la Landelle, à Saint-Méen, et il est au mariage de son fils.",
+   "note": "Il se marie à vingt-huit ans, une semaine avant son frère Jean. Il a une fille, Jeanne, au Crouais le 24 juin 1791. En 1801, il habite le bourg du Crouais. En 1822, il habite la Landelle, à Saint-Méen, et il est au mariage de son fils. Il ne sait pas signer.",
    "sources": [
+    {
+     "nom": "Acte de baptême, Le Crouais, 9 janvier 1762 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=362083&idfic=453914&ref=362083&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de mariage, Saint-Méen-le-Grand, 1er juillet 1790 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227922&idfic=269520&ref=227922&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de baptême de sa fille Jeanne, Le Crouais, 24 juin 1791 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=362113&idfic=453944&ref=362113&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
     {
      "nom": "Acte de naissance, Le Crouais, 4 ventôse an 9 (23 février 1801), n°8 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=362343&idfic=454174&ref=362343&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
@@ -3612,14 +3624,29 @@
     }
    ],
    "preuve": "recoupe",
-   "bref": "Laboureur au Crouais, puis à Saint-Méen"
+   "bref": "Laboureur au Crouais, puis à Saint-Méen",
+   "naissance": "9 janvier 1762",
+   "lieu_naissance": "Le Crouais, Ille-et-Vilaine",
+   "mariage": "1er juillet 1790 à Saint-Méen-le-Grand, Ille-et-Vilaine"
   },
   {
    "sosa": 225,
    "prenoms": "Catherine",
    "nom": "Maladrie",
-   "note": "L’acte de naissance de son fils, en 1801, écrit son nom Maladrie et son prénom « Quatrerinne ».",
+   "note": "Elle naît dans la ville de Saint-Méen et se marie à vingt-six ans. Les prêtres écrivent son nom Maladry ou Maladri. L’acte de naissance de son fils, en 1801, écrit Maladrie et « Quatrerinne ». Elle ne sait pas signer.",
    "sources": [
+    {
+     "nom": "Acte de baptême, Saint-Méen-le-Grand, 24 novembre 1763 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227895&idfic=269493&ref=227895&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de mariage, Saint-Méen-le-Grand, 1er juillet 1790 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227922&idfic=269520&ref=227922&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de baptême de sa fille Jeanne, Le Crouais, 24 juin 1791 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=362113&idfic=453944&ref=362113&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
     {
      "nom": "Acte de naissance, Le Crouais, 4 ventôse an 9 (23 février 1801), n°8 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=362343&idfic=454174&ref=362343&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
@@ -3630,7 +3657,10 @@
     }
    ],
    "preuve": "recoupe",
-   "bref": "Mère de Jean Mathurin Bouillet"
+   "bref": "Mère de Jean Mathurin Bouillet",
+   "naissance": "24 novembre 1763",
+   "lieu_naissance": "Saint-Méen-le-Grand, Ille-et-Vilaine",
+   "mariage": "1er juillet 1790 à Saint-Méen-le-Grand, Ille-et-Vilaine"
   },
   {
    "sosa": 226,
@@ -4876,6 +4906,98 @@
    ],
    "preuve": "arbre",
    "bref": "Morte vers 66 ans, née sous Louis XV"
+  },
+  {
+   "sosa": 448,
+   "prenoms": "Pierre",
+   "nom": "Bouillet",
+   "deces": "avant juin 1790",
+   "note": "Il a au moins trois fils au Crouais : Sébastien en 1760, Mathurin en 1762, et Jean.",
+   "sources": [
+    {
+     "nom": "Acte de baptême, Le Crouais, 9 janvier 1762 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=362083&idfic=453914&ref=362083&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de baptême de son fils Sébastien, Le Crouais, 16 février 1760 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=362082&idfic=453913&ref=362082&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de mariage, Saint-Méen-le-Grand, 1er juillet 1790 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227922&idfic=269520&ref=227922&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de mariage de son fils Jean, Le Crouais, 8 juillet 1790 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=362112&idfic=453943&ref=362112&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "recoupe",
+   "bref": "Père de Mathurin Bouillet, au Crouais"
+  },
+  {
+   "sosa": 449,
+   "prenoms": "Louise",
+   "nom": "Pellouais",
+   "deces": "après juillet 1790",
+   "note": "Elle est présente au mariage de Mathurin et consent à celui de Jean, une semaine plus tard. Les prêtres écrivent son nom Pelouas, Pellouais ou Pelois.",
+   "sources": [
+    {
+     "nom": "Acte de baptême, Le Crouais, 9 janvier 1762 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=362083&idfic=453914&ref=362083&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de baptême de son fils Sébastien, Le Crouais, 16 février 1760 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=362082&idfic=453913&ref=362082&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de mariage, Saint-Méen-le-Grand, 1er juillet 1790 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227922&idfic=269520&ref=227922&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de mariage de son fils Jean, Le Crouais, 8 juillet 1790 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=362112&idfic=453943&ref=362112&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "recoupe",
+   "bref": "Elle marie deux fils en une semaine, en 1790"
+  },
+  {
+   "sosa": 450,
+   "prenoms": "Pierre",
+   "nom": "Maladrie",
+   "deces": "avant juin 1790",
+   "note": "Il habite la ville de Saint-Méen quand Catherine naît, en 1763. Le prêtre écrit son nom Maladry.",
+   "sources": [
+    {
+     "nom": "Acte de baptême, Saint-Méen-le-Grand, 24 novembre 1763 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227895&idfic=269493&ref=227895&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de mariage, Saint-Méen-le-Grand, 1er juillet 1790 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227922&idfic=269520&ref=227922&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "recoupe",
+   "bref": "Père de Catherine Maladrie, à Saint-Méen"
+  },
+  {
+   "sosa": 451,
+   "prenoms": "Laurence",
+   "nom": "Guillouet",
+   "deces": "après juin 1790",
+   "note": "Elle est présente au mariage de sa fille Catherine, en 1790.",
+   "sources": [
+    {
+     "nom": "Acte de baptême, Saint-Méen-le-Grand, 24 novembre 1763 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227895&idfic=269493&ref=227895&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de mariage, Saint-Méen-le-Grand, 1er juillet 1790 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227922&idfic=269520&ref=227922&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "recoupe",
+   "bref": "Mère de Catherine Maladrie"
   },
   {
    "sosa": 452,
@@ -7065,7 +7187,7 @@
   {
    "titre": "Le mariage d’Aimé Bouillet et Marie Hervé",
    "sosa": 57,
-   "texte": "Cet acte nommerait les parents de Marie Hervé. Il n’est pas à Saint-Méen-le-Grand entre 1853 et 1862. Leur fils naît à Plumaugat en 1862 : le mariage y est peut-être."
+   "texte": "Cet acte nommerait les parents de Marie Hervé. Il n’est pas à Saint-Méen-le-Grand entre 1853 et 1862. Leur fils naît à Plumaugat en 1862 : le mariage y est peut-être. Le recensement de Saint-Méen-le-Grand de 1881, lu presque en entier, ne montre pas leur foyer."
   }
  ],
  "parcours": [
@@ -7911,6 +8033,13 @@
      "texte": "Joseph Gastard naît à la Corbinais en 1864. La grand-mère de Louise, Marie Louise Androuet, y naît en 1838. Il est maire de Brignac pendant plus de trente ans et le préfet demande pour lui la Légion d’honneur en 1937. La mère de Marie Louise s’appelle aussi Gastard, mais aucun document lu ne relie les deux familles.",
      "document": "Légion d’honneur de Jean Joseph Gastard, maire de Brignac, 20 mai 1937",
      "lien": "actes/1937-legion-honneur-jean-joseph-gastard-brignac.jpg"
+    },
+    {
+     "sosa": 449,
+     "titre": "Louise Pellouais marie deux fils en une semaine, en juillet 1790",
+     "texte": "Mathurin se marie le 1er juillet à Saint-Méen-le-Grand, Jean le 8 juillet au Crouais. Mathurin est présent au mariage de son frère.",
+     "document": "Mariage de Mathurin Bouillet et Catherine Maladrie, 1er juillet 1790",
+     "lien": "actes/1790-mariage-bouillet-maladrie-saint-meen.jpg"
     }
    ]
   },
@@ -8606,6 +8735,14 @@
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0124ecf29c13919/daogrp/0/238"
   },
   {
+   "date": "9 janvier 1762",
+   "titre": "Naissance de Mathurin Bouillet",
+   "commune": "Le Crouais",
+   "dit": "Il est baptisé le jour même. Ses parents sont Pierre Bouillet et Louise Pellouais, écrite « pelouas ». L’acte est à la fin du registre de 1761. Archives départementales d’Ille-et-Vilaine, 10 NUM 35091 12.",
+   "fichier": "actes/1762-naissance-mathurin-bouillet-le-crouais.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=362083&idfic=453914&ref=362083&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
    "date": "8 avril 1762",
    "titre": "Baptême de Guillemette Rouillard",
    "commune": "Bréhan",
@@ -8628,6 +8765,14 @@
    "dit": "Sur la page de gauche. Thérèse naît le jour même à la Brousse, fille de Hyacinthe Glais et de Marie Michart. La marraine est Thérèse Le Mercier.",
    "fichier": "actes/1763-bapteme-therese-glais-saint-samson.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0124ecf29c13919/daogrp/0/262"
+  },
+  {
+   "date": "24 novembre 1763",
+   "titre": "Naissance de Catherine Maladrie",
+   "commune": "Saint-Méen-le-Grand",
+   "dit": "Elle naît en ville et est baptisée le jour même. Ses parents sont Pierre Maladry et Laurence Guillouet. Archives départementales d’Ille-et-Vilaine, 10 NUM 35297 597.",
+   "fichier": "actes/1763-naissance-catherine-maladrie-saint-meen.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227895&idfic=269493&ref=227895&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
   },
   {
    "date": "23 octobre 1770",
@@ -8732,6 +8877,14 @@
    "dit": "Au milieu de la page de droite. Jeanne Louise est née le jour même. Elle est la fille de Joseph Chatel et de Mathurine Le Texier. Joseph signe.",
    "fichier": "actes/1790-bapteme-jeanne-louise-chatel-brehan.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/315"
+  },
+  {
+   "date": "1er juillet 1790",
+   "titre": "Mariage de Mathurin Bouillet et Catherine Maladrie",
+   "commune": "Saint-Méen-le-Grand",
+   "dit": "Il a vingt-huit ans, elle vingt-six. Leurs deux pères sont morts, leurs deux mères sont là. Les mariés ne savent pas signer. Archives départementales d’Ille-et-Vilaine, 10 NUM 35297 624.",
+   "fichier": "actes/1790-mariage-bouillet-maladrie-saint-meen.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227922&idfic=269520&ref=227922&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
   },
   {
    "date": "30 octobre 1791",
