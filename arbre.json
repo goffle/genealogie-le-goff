@@ -764,9 +764,9 @@
   },
   {
    "sosa": 28,
-   "prenoms": "Mathurin",
+   "prenoms": "Mathurin Marie Méen",
    "nom": "Bouillet",
-   "naissance": "1862",
+   "naissance": "2 octobre 1862",
    "lieu_naissance": "Plumaugat, Côtes-d’Armor",
    "sources": [
     {
@@ -776,11 +776,16 @@
     {
      "nom": "Recensement de Guilliers, 1931 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3541909"
+    },
+    {
+     "nom": "Fiche militaire, classe 1882, matricule 300 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=THOPDESC_573034&idfic=836148&ref=573034&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
    "metier": "cultivateur",
-   "bref": "Cultivateur au Faux, à Guilliers"
+   "bref": "Cultivateur au Faux, à Guilliers",
+   "note": "En 1882, il est cultivateur à Saint-Méen-le-Grand. Ses parents y habitent aussi. Il fait moins d’un an de service, au 19e bataillon de chasseurs, à partir de décembre 1883. En juin 1885, il habite Loscouët-sur-Meu, où son fils naît en 1896. En janvier 1895, l’armée le réforme : son genou gauche est bloqué. Cette fiche est retenue parce que le nom, l’année, la commune de naissance et Loscouët-sur-Meu vont ensemble."
   },
   {
    "sosa": 29,
@@ -813,7 +818,7 @@
    "preuve": "acte",
    "metier": "cultivatrice",
    "bref": "Cultivatrice au Faux, à Guilliers",
-   "note": "Deux Marie Louise Lenormand naissent à Iffendic en 1863. L’autre, née le 3 août, épouse Alexis Rigourd en 1888. Il reste donc celle du 16 janvier, fille de Joseph et de Rose Denouard. Son mariage avec Mathurin Bouillet, qui nommerait ses parents, n’est pas à Iffendic entre 1883 et 1896. Son oncle Jean Lenormand, laboureur à la Ville Jehan, est aussi son parrain. Ses frère et sœurs aînés, d’après le recensement de 1861 : François, Jeanne, Marie Rose, Marie Sainte et Marie Joseph."
+   "note": "Deux Marie Louise Lenormand naissent à Iffendic en 1863. L’autre, née le 3 août, épouse Alexis Rigourd en 1888. Il reste donc celle du 16 janvier, fille de Joseph et de Rose Denouard. Son mariage avec Mathurin Bouillet, qui nommerait ses parents, n’est pas à Iffendic entre 1883 et 1896, ni à Saint-Méen-le-Grand, où vivaient les parents de Mathurin. Son oncle Jean Lenormand, laboureur à la Ville Jehan, est aussi son parrain. Ses frère et sœurs aînés, d’après le recensement de 1861 : François, Jeanne, Marie Rose, Marie Sainte et Marie Joseph."
   },
   {
    "sosa": 31,
@@ -1376,6 +1381,52 @@
    ],
    "preuve": "arbre",
    "bref": "Née à Plumieux"
+  },
+  {
+   "sosa": 56,
+   "prenoms": "Aimé Désiré",
+   "nom": "Bouillet",
+   "naissance": "11 septembre 1828",
+   "lieu_naissance": "Saint-Méen-le-Grand, Ille-et-Vilaine",
+   "deces": "1er mars 1887",
+   "lieu_deces": "Saint-Méen-le-Grand, Ille-et-Vilaine",
+   "metier": "journalier",
+   "note": "Il naît au village de la Ménais. Il vit à Saint-Méen avec sa femme quand leur fils Mathurin passe devant l’armée. Il meurt veuf, à l’hospice de Saint-Méen, à cinquante-huit ans. L’acte lui en donne cinquante-neuf. Le lien avec Sébastien passe par la fiche militaire de Mathurin, retrouvée par le nom, l’année et la commune de naissance.",
+   "sources": [
+    {
+     "nom": "Fiche militaire, classe 1882, matricule 300 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=THOPDESC_573034&idfic=836148&ref=573034&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de naissance, Saint-Méen-le-Grand, 12 septembre 1828, n°108 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227795&idfic=269393&ref=227795&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de décès, Saint-Méen-le-Grand, 2 mars 1887, n°18 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227561&idfic=269159&ref=227561&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "recoupe",
+   "bref": "Né avec une sœur jumelle"
+  },
+  {
+   "sosa": 57,
+   "prenoms": "Marie",
+   "nom": "Hervé",
+   "deces": "avant mars 1887",
+   "note": "Elle a son fils Mathurin à Plumaugat en 1862. Elle meurt avant son mari. Son mariage n’est pas à Saint-Méen-le-Grand entre 1853 et 1862.",
+   "sources": [
+    {
+     "nom": "Fiche militaire, classe 1882, matricule 300 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=THOPDESC_573034&idfic=836148&ref=573034&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de décès, Saint-Méen-le-Grand, 2 mars 1887, n°18 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227561&idfic=269159&ref=227561&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "recoupe",
+   "bref": "Mère de Mathurin Bouillet"
   },
   {
    "sosa": 58,
@@ -2251,6 +2302,64 @@
    ],
    "preuve": "arbre",
    "bref": "Morte à 38 ans"
+  },
+  {
+   "sosa": 112,
+   "prenoms": "Jean Mathurin",
+   "nom": "Bouillet",
+   "naissance": "23 février 1801",
+   "lieu_naissance": "Le Crouais, Ille-et-Vilaine",
+   "deces": "avant mars 1887",
+   "mariage": "18 mai 1822 à Saint-Méen-le-Grand, Ille-et-Vilaine",
+   "metier": "laboureur",
+   "note": "Il naît à trois heures du matin, au bourg du Crouais. Ses parents habitent la Landelle, à Saint-Méen, quand il se marie. Il vit ensuite à la Ménais, le village de ses beaux-parents. Il ne sait pas signer. L’acte de mariage l’appelle Jean au début et Mathurin à la fin.",
+   "sources": [
+    {
+     "nom": "Acte de naissance, Le Crouais, 4 ventôse an 9 (23 février 1801), n°8 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=362343&idfic=454174&ref=362343&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de mariage, Saint-Méen-le-Grand, 18 mai 1822, n°49 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227789&idfic=269387&ref=227789&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de naissance, Saint-Méen-le-Grand, 12 septembre 1828, n°108 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227795&idfic=269393&ref=227795&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de décès, Saint-Méen-le-Grand, 2 mars 1887, n°18 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227561&idfic=269159&ref=227561&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "recoupe",
+   "bref": "Laboureur à la Ménais, à Saint-Méen"
+  },
+  {
+   "sosa": 113,
+   "prenoms": "Jeanne",
+   "nom": "Brard",
+   "naissance": "vers 1792",
+   "lieu_naissance": "Saint-Méen-le-Grand, Ille-et-Vilaine",
+   "deces": "avant mars 1887",
+   "mariage": "18 mai 1822 à Saint-Méen-le-Grand, Ille-et-Vilaine",
+   "metier": "cultivatrice",
+   "note": "Ses deux parents sont morts quand elle se marie, à trente ans. Elle a des jumeaux en 1828, à environ trente-six ans.",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Méen-le-Grand, 18 mai 1822, n°49 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227789&idfic=269387&ref=227789&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de naissance, Saint-Méen-le-Grand, 12 septembre 1828, n°108 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227795&idfic=269393&ref=227795&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de décès, Saint-Méen-le-Grand, 2 mars 1887, n°18 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227561&idfic=269159&ref=227561&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "recoupe",
+   "bref": "Elle signe à son mariage, pas son mari"
   },
   {
    "sosa": 116,
@@ -3486,6 +3595,93 @@
    "bref": "Morte vers 38 ans, sa fille Marie en a 13"
   },
   {
+   "sosa": 224,
+   "prenoms": "Mathurin",
+   "nom": "Bouillet",
+   "metier": "laboureur",
+   "deces": "après mai 1822",
+   "note": "En 1801, il habite le bourg du Crouais. En 1822, il habite la Landelle, à Saint-Méen, et il est au mariage de son fils.",
+   "sources": [
+    {
+     "nom": "Acte de naissance, Le Crouais, 4 ventôse an 9 (23 février 1801), n°8 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=362343&idfic=454174&ref=362343&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de mariage, Saint-Méen-le-Grand, 18 mai 1822, n°49 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227789&idfic=269387&ref=227789&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "recoupe",
+   "bref": "Laboureur au Crouais, puis à Saint-Méen"
+  },
+  {
+   "sosa": 225,
+   "prenoms": "Catherine",
+   "nom": "Maladrie",
+   "note": "L’acte de naissance de son fils, en 1801, écrit son nom Maladrie et son prénom « Quatrerinne ».",
+   "sources": [
+    {
+     "nom": "Acte de naissance, Le Crouais, 4 ventôse an 9 (23 février 1801), n°8 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=362343&idfic=454174&ref=362343&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de mariage, Saint-Méen-le-Grand, 18 mai 1822, n°49 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227789&idfic=269387&ref=227789&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "recoupe",
+   "bref": "Mère de Jean Mathurin Bouillet"
+  },
+  {
+   "sosa": 226,
+   "prenoms": "François",
+   "nom": "Brard",
+   "naissance": "vers 1749",
+   "lieu_naissance": "Saint-Méen-le-Grand, Ille-et-Vilaine",
+   "deces": "3 novembre 1821",
+   "lieu_deces": "Saint-Méen-le-Grand, Ille-et-Vilaine",
+   "metier": "laboureur",
+   "note": "Il habite la Ménais, à Saint-Méen. En 1813, il déclare la mort de sa femme et dit ne pas savoir signer. Il a aussi un fils François, laboureur, qui déclare sa mort en 1821.",
+   "sources": [
+    {
+     "nom": "Acte de décès, Saint-Méen-le-Grand, 10 octobre 1813 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227514&idfic=269112&ref=227514&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de décès, Saint-Méen-le-Grand, 4 novembre 1821, n°104 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227788&idfic=269386&ref=227788&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de mariage, Saint-Méen-le-Grand, 18 mai 1822, n°49 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227789&idfic=269387&ref=227789&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "recoupe",
+   "bref": "Laboureur à la Ménais, à Saint-Méen"
+  },
+  {
+   "sosa": 227,
+   "prenoms": "Marie Christine",
+   "nom": "Camus",
+   "naissance": "vers 1752",
+   "deces": "10 octobre 1813",
+   "lieu_deces": "Saint-Méen-le-Grand, Ille-et-Vilaine",
+   "metier": "cultivatrice",
+   "note": "Elle meurt à six heures du matin, chez elle, à soixante et un ans.",
+   "sources": [
+    {
+     "nom": "Acte de décès, Saint-Méen-le-Grand, 10 octobre 1813 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227514&idfic=269112&ref=227514&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de mariage, Saint-Méen-le-Grand, 18 mai 1822, n°49 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227789&idfic=269387&ref=227789&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "recoupe",
+   "bref": "Cultivatrice à la Ménais, à Saint-Méen"
+  },
+  {
    "sosa": 232,
    "prenoms": "Joseph",
    "nom": "Lenormand",
@@ -4680,6 +4876,47 @@
    ],
    "preuve": "arbre",
    "bref": "Morte vers 66 ans, née sous Louis XV"
+  },
+  {
+   "sosa": 452,
+   "prenoms": "Joseph",
+   "nom": "Brard",
+   "note": "L’acte de décès de son fils le nomme. Il nomme aussi la mère, Marie, mais son nom de famille est difficile à lire.",
+   "sources": [
+    {
+     "nom": "Acte de décès, Saint-Méen-le-Grand, 4 novembre 1821, n°104 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227788&idfic=269386&ref=227788&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "recoupe",
+   "bref": "Père de François Brard"
+  },
+  {
+   "sosa": 454,
+   "prenoms": "Jean",
+   "nom": "Camus",
+   "sources": [
+    {
+     "nom": "Acte de décès, Saint-Méen-le-Grand, 10 octobre 1813 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227514&idfic=269112&ref=227514&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "recoupe",
+   "bref": "Père de Marie Christine Camus"
+  },
+  {
+   "sosa": 455,
+   "prenoms": "Jeanne",
+   "nom": "Grandière",
+   "note": "Son nom n’est lu que sur l’acte de décès de sa fille.",
+   "sources": [
+    {
+     "nom": "Acte de décès, Saint-Méen-le-Grand, 10 octobre 1813 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227514&idfic=269112&ref=227514&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "recoupe",
+   "bref": "Mère de Marie Christine Camus"
   },
   {
    "sosa": 466,
@@ -6823,7 +7060,12 @@
   {
    "titre": "Le mariage de Mathurin Bouillet et Marie Louise Lenormand",
    "sosa": 29,
-   "texte": "Cet acte nommerait les parents de Marie Louise et confirmerait sa branche d’Iffendic. Leur fils naît à Loscouët-sur-Meu le 20 octobre 1896. Le mariage n’est pas à Iffendic entre 1883 et 1896, ni à Gaël, Muel et Saint-Méen-le-Grand entre 1883 et 1902, d’après les tables décennales. Il est peut-être à Loscouët-sur-Meu ou à Plumaugat, dans les Côtes-d’Armor : les images de ce site ne s’affichaient pas les 28 et 29 décembre 2026."
+   "texte": "Cet acte nommerait les parents de Marie Louise et confirmerait sa branche d’Iffendic. Mathurin habite Loscouët-sur-Meu en juin 1885, d’après sa fiche militaire, et leur fils y naît en 1896 : le mariage y est peut-être. Il n’est pas à Iffendic entre 1883 et 1896, ni à Gaël, Muel et Saint-Méen-le-Grand entre 1883 et 1902. Joseph Lenormand et Rose Denouard ne sont pas dans les tables des décès de Gaël, Muel et Saint-Méen-le-Grand entre 1883 et 1892. Les images des Côtes-d’Armor ne s’affichaient pas les 28 et 29 décembre 2026."
+  },
+  {
+   "titre": "Le mariage d’Aimé Bouillet et Marie Hervé",
+   "sosa": 57,
+   "texte": "Cet acte nommerait les parents de Marie Hervé. Il n’est pas à Saint-Méen-le-Grand entre 1853 et 1862. Leur fils naît à Plumaugat en 1862 : le mariage y est peut-être."
   }
  ],
  "parcours": [
@@ -7462,6 +7704,14 @@
   "Frossay": [
    47.244,
    -1.935
+  ],
+  "Saint-Méen-le-Grand": [
+   48.1923,
+   -2.1903
+  ],
+  "Le Crouais": [
+   48.2067,
+   -2.1524
   ]
  },
  "faits": [
@@ -7516,6 +7766,13 @@
      "texte": "Le journal du 67e régiment raconte le 20 février 1915. Les Allemands reviennent par un grand boyau. Les soldats n’ont pas de quoi le boucher, alors que 600 sacs avaient été demandés la veille.",
      "document": "Journal du 67e régiment, 20 février 1915, 26 N 657 bis/18, images 13 et 14",
      "lien": "https://www.memoiredeshommes.defense.gouv.fr/conflits-et-operations-2/premiere-guerre-mondiale/journaux-des-unites-engagees-dans-la-premiere-guerre-mondiale/faire-une-recherche"
+    },
+    {
+     "sosa": 28,
+     "titre": "Mathurin Bouillet, le père, est réformé pour un genou bloqué, en 1895",
+     "texte": "Il a trente-deux ans. L’armée écrit « ankylose complète du genou gauche ». Son fils, né l’année suivante, ne fera pas la guerre non plus.",
+     "document": "Fiche militaire de Mathurin Bouillet, classe 1882",
+     "lien": "actes/1882-fiche-militaire-mathurin-bouillet.jpg"
     }
    ]
   },
@@ -7743,6 +8000,13 @@
      "texte": "Sa grand-mère, Anne Hamon, y vit avec ses parents quand elle se marie, en 1834. Marie Modeste y naît en 1869, trente-cinq ans plus tard.",
      "document": "Naissance de Marie Modeste Leray, 5 septembre 1869",
      "lien": "actes/1869-naissance-marie-modeste-leray-saint-pere-en-retz.jpg"
+    },
+    {
+     "sosa": 56,
+     "titre": "Aimé Bouillet naît une demi-heure avant sa sœur jumelle, en 1828",
+     "texte": "Il naît à neuf heures du soir, Anne Marie à neuf heures et demie, au village de la Ménais, à Saint-Méen-le-Grand.",
+     "document": "Naissance d’Aimé Désiré et Anne Marie Bouillet, 11 septembre 1828",
+     "lien": "actes/1828-naissance-jumeaux-bouillet-saint-meen.jpg"
     }
    ]
   },
@@ -7811,6 +8075,13 @@
      "texte": "L’acte de naissance de sa fille l’appelle Jeanne et lui donne 32 ans. Elle en a 34. Elle donne son vrai prénom en 1913.",
      "document": "Naissance de Jeanne Leray, 2 mai 1904",
      "lien": "actes/1904-naissance-jeanne-leray-paris.jpg"
+    },
+    {
+     "sosa": 113,
+     "titre": "Jeanne Brard signe à son mariage, en 1822, pas son mari",
+     "texte": "Elle est cultivatrice et a trente ans. Lui est laboureur, il en a vingt et un.",
+     "document": "Mariage de Jean Bouillet et Jeanne Brard, 18 mai 1822",
+     "lien": "actes/1822-mariage-bouillet-brard-saint-meen.jpg"
     }
    ]
   },
@@ -7968,6 +8239,13 @@
      "texte": "Son père meurt en janvier 1812 et sa mère en février 1816. Il se marie à 24 ans, en 1834.",
      "document": "Mariage de Joseph Bichon et Anne Marie Françoise Hamon, 16 juin 1834",
      "lien": "actes/1834-mariage-bichon-hamon-saint-pere-en-retz.jpg"
+    },
+    {
+     "sosa": 226,
+     "titre": "François Brard meurt six mois avant le mariage de sa fille Jeanne, en 1821",
+     "texte": "Il a soixante-douze ans. Il meurt chez lui, à la Ménais, le village où ses petits-enfants jumeaux naîtront sept ans plus tard.",
+     "document": "Décès de François Brard, 3 novembre 1821",
+     "lien": "actes/1821-deces-francois-brard-saint-meen.jpg"
     }
    ]
   },
@@ -8536,6 +8814,14 @@
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5639a1125916d566/daogrp/0/275"
   },
   {
+   "date": "23 février 1801",
+   "titre": "Naissance de Jean Bouillet",
+   "commune": "Le Crouais",
+   "dit": "Acte n°8, le 4 ventôse an 9. Jean naît à trois heures du matin, au bourg. Ses parents sont Mathurin Bouillet et Catherine Maladrie, laboureurs. Archives départementales d’Ille-et-Vilaine, 10 NUM 35091 272.",
+   "fichier": "actes/1801-naissance-jean-bouillet-le-crouais.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=362343&idfic=454174&ref=362343&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
    "date": "5 octobre 1803",
    "titre": "Décès d’Eustache Denouard",
    "commune": "Iffendic",
@@ -8592,6 +8878,14 @@
    "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=788866&idfic=1681037&ref=788866&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
   },
   {
+   "date": "10 octobre 1813",
+   "titre": "Décès de Marie Christine Camus",
+   "commune": "Saint-Méen-le-Grand",
+   "dit": "Elle a soixante et un ans. Elle est la fille de Jean Camus et de Jeanne Grandière. Son mari, François Brard, déclare sa mort. Le bord droit manque sur l’image. Archives départementales d’Ille-et-Vilaine, 10 NUM 35297 197.",
+   "fichier": "actes/1813-deces-marie-christine-camus-saint-meen.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227514&idfic=269112&ref=227514&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
    "date": "17 janvier 1816",
    "titre": "Mariage de François Le Guernic et Marie Jeanne Françoise Briand",
    "commune": "Bréhan",
@@ -8632,6 +8926,22 @@
    "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265515&idfic=307600&ref=265515&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
   },
   {
+   "date": "3 novembre 1821",
+   "titre": "Décès de François Brard",
+   "commune": "Saint-Méen-le-Grand",
+   "dit": "Acte n°104. Il a soixante-douze ans et meurt à onze heures du matin, à la Ménais. Son fils François déclare sa mort. Archives départementales d’Ille-et-Vilaine, 10 NUM 35297 486.",
+   "fichier": "actes/1821-deces-francois-brard-saint-meen.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227788&idfic=269386&ref=227788&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
+   "date": "18 mai 1822",
+   "titre": "Mariage de Jean Bouillet et Jeanne Brard",
+   "commune": "Saint-Méen-le-Grand",
+   "dit": "Acte n°49. Il nomme les parents des deux mariés. En bas, la mariée signe « j brard ». Le marié ne sait pas signer. Archives départementales d’Ille-et-Vilaine, 10 NUM 35297 487.",
+   "fichier": "actes/1822-mariage-bouillet-brard-saint-meen.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227789&idfic=269387&ref=227789&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
    "date": "8 août 1822",
    "titre": "Mariage de François Denouard et Noëlle Minier",
    "commune": "Iffendic",
@@ -8654,6 +8964,14 @@
    "dit": "Sur la page de droite. Joseph est né à Merdrignac, Mathurine au village de Perqué, à Brignac. Julien Hameon, le père du marié, signe. Les mariés ne savent pas.",
    "fichier": "actes/1828-mariage-hameon-coudrais-brignac.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/60"
+  },
+  {
+   "date": "11 septembre 1828",
+   "titre": "Naissance d’Aimé Désiré Bouillet et de sa sœur jumelle, Anne Marie",
+   "commune": "Saint-Méen-le-Grand",
+   "dit": "Actes n°108 et 109. Aimé naît à neuf heures du soir, Anne Marie à neuf heures et demie. Leur père, Jean Mathurin, a vingt-sept ans et habite la Ménais. Archives départementales d’Ille-et-Vilaine, 10 NUM 35297 493.",
+   "fichier": "actes/1828-naissance-jumeaux-bouillet-saint-meen.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227795&idfic=269393&ref=227795&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
   },
   {
    "date": "12 février 1829",
@@ -8912,6 +9230,14 @@
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a4ff442127/daogrp/0/33"
   },
   {
+   "date": "classe 1882",
+   "titre": "Fiche militaire de Mathurin Bouillet, le père",
+   "commune": "Bureau de Rennes",
+   "dit": "Quatre morceaux de la fiche de Mathurin Marie Méen Bouillet, matricule 300. Il est né à Plumaugat le 2 octobre 1862, fils d’Aimé et de Marie Hervé. Il part le 8 décembre 1883 au 19e bataillon de chasseurs. En bas, sa réforme de 1895. Archives départementales d’Ille-et-Vilaine, 1 R 1615.",
+   "fichier": "actes/1882-fiche-militaire-mathurin-bouillet.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=THOPDESC_573034&idfic=836148&ref=573034&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
    "date": "31 janvier 1883",
    "titre": "Mariage de Pierre Marie Rouillard et Philomène Michard",
    "commune": "Bréhan",
@@ -8934,6 +9260,14 @@
    "dit": "En bas de la page de gauche, n°11. Marie Rose meurt à la Noë Bénard, à soixante-treize ans. Elle est née à Trémorel. Son gendre Louis Groseil déclare sa mort.",
    "fichier": "actes/1885-deces-marie-rose-marivin-brignac.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a4ff442127/daogrp/0/75"
+  },
+  {
+   "date": "1er mars 1887",
+   "titre": "Décès d’Aimé Bouillet",
+   "commune": "Saint-Méen-le-Grand",
+   "dit": "Acte n°18. Il meurt à midi et demi à l’hospice de Saint-Méen. Il est veuf de Marie Hervé. L’acte nomme ses parents, Jean Mathurin Bouillet et Jeanne Brard. Archives départementales d’Ille-et-Vilaine, 10 NUM 35297 244.",
+   "fichier": "actes/1887-deces-aime-bouillet-saint-meen.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227561&idfic=269159&ref=227561&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
   },
   {
    "date": "18 juillet 1893",
