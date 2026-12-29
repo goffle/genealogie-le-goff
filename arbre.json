@@ -415,7 +415,7 @@
    "nom": "Le Goff",
    "naissance": "10 octobre 1863",
    "lieu_naissance": "Brignac, Morbihan",
-   "deces": "après février 1927",
+   "deces": "30 novembre 1935",
    "sources": [
     {
      "nom": "Acte de mariage, Sérent, 18 juillet 1893, n°20 (archives du Morbihan)",
@@ -432,19 +432,25 @@
     {
      "nom": "Arbre yvaca04 (Geneanet)",
      "url": "https://gw.geneanet.org/yvaca04?lang=fr&n=le+goff&p=pierre+marie+jean+baptiste"
+    },
+    {
+     "nom": "Acte de décès, Brignac, 30 novembre 1935, n°8 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta90ef3e9cb385e737/daogrp/0/129"
     }
    ],
    "preuve": "acte",
    "metier": "sabotier",
    "mariage": "18 juillet 1893 à Sérent, Morbihan",
-   "bref": "Sabotier à Brignac"
+   "bref": "Sabotier à Brignac",
+   "lieu_deces": "Brignac, Morbihan",
+   "note": "En 1893, il est sabotier au bourg de Brignac. Il meurt vingt-sept jours après sa femme."
   },
   {
    "sosa": 17,
    "prenoms": "Jeanne Marie Françoise",
    "nom": "Lemarchand",
    "naissance": "4 septembre 1866",
-   "deces": "après 1927",
+   "deces": "3 novembre 1935",
    "sources": [
     {
      "nom": "Acte de mariage, Sérent, 18 juillet 1893, n°20 (archives du Morbihan)",
@@ -461,13 +467,18 @@
     {
      "nom": "Arbre de Nathalie Trillard Guillemet (Geneanet)",
      "url": "https://gw.geneanet.org/nguillemet?lang=fr&n=le+goff&p=pierre+marie+jean+baptiste"
+    },
+    {
+     "nom": "Acte de décès, Brignac, 3 novembre 1935, n°6 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta90ef3e9cb385e737/daogrp/0/129"
     }
    ],
    "preuve": "acte",
    "metier": "cultivatrice",
    "bref": "Cuisinière au château de la Salle, à Sérent",
    "lieu_naissance": "Landéhen, Côtes-d'Armor",
-   "note": "En 1893, elle est cuisinière au château de la Salle, à Sérent. Elle signe son acte de mariage. En 1921, elle est cultivatrice à Brignac."
+   "note": "En 1893, elle est cuisinière au château de la Salle, à Sérent. Elle signe son acte de mariage. En 1921, elle est cultivatrice à Brignac. Elle meurt vingt-sept jours avant son mari.",
+   "lieu_deces": "Brignac, Morbihan"
   },
   {
    "sosa": 18,
@@ -487,13 +498,23 @@
     {
      "nom": "Acte de mariage, Brignac, 19 juillet 1921, n°3 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa615e3de735ca8df/daogrp/0/68"
+    },
+    {
+     "nom": "Acte de décès, Brignac, 27 mai 1928, n°7 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta90ef3e9cb385e737/daogrp/0/91"
+    },
+    {
+     "nom": "Acte de décès de Prosper, son fils, Brignac, 16 juin 1903, n°9 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/60"
     }
    ],
    "preuve": "acte",
    "metier": "cultivateur",
    "mariage": "4 juillet 1894 à Brignac, Morbihan",
-   "note": "Il naît au bourg de Brignac. Il perd sa mère à 4 ans. Un sabotier de Brignac nommé Pierre Marie Le Goff est témoin à son mariage.",
-   "bref": "Cultivateur à Brignac"
+   "note": "Il naît au bourg de Brignac. Il perd sa mère à 4 ans. Un sabotier de Brignac nommé Pierre Marie Le Goff est témoin à son mariage. Il perd un fils de trois mois, Prosper, en juin 1903. Il meurt à la Corbinais.",
+   "bref": "Cultivateur à Brignac",
+   "deces": "27 mai 1928",
+   "lieu_deces": "Brignac, Morbihan"
   },
   {
    "sosa": 19,
@@ -812,7 +833,7 @@
    "nom": "Le Goff",
    "naissance": "3 mai 1830",
    "lieu_naissance": "Brignac, Morbihan",
-   "deces": "après juillet 1893",
+   "deces": "18 mai 1904",
    "sources": [
     {
      "nom": "Acte de mariage, Sérent, 18 juillet 1893, n°20 (archives du Morbihan)",
@@ -825,13 +846,18 @@
     {
      "nom": "Arbre yvaca04 (Geneanet)",
      "url": "https://gw.geneanet.org/yvaca04?lang=fr&n=le+goff&p=pierre+marie+jean+baptiste"
+    },
+    {
+     "nom": "Acte de décès, Brignac, 18 mai 1904, n°12 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/67"
     }
    ],
    "preuve": "acte",
    "metier": "sabotier",
    "mariage": "22 novembre 1858 à Brignac, Morbihan",
-   "note": "Il habite le village de la Touche Margla, à Brignac, avec ses parents quand il se marie. Un arbre le dit mort en 1863. C’est faux : il est présent au mariage de son fils à Sérent, en 1893.",
-   "bref": "Sabotier"
+   "note": "Il habite le village de la Touche Margla, à Brignac, avec ses parents quand il se marie. Un arbre le dit mort en 1863. C’est faux : il est présent au mariage de son fils à Sérent, en 1893. Il meurt au bourg de Brignac.",
+   "bref": "Sabotier",
+   "lieu_deces": "Brignac, Morbihan"
   },
   {
    "sosa": 33,
@@ -852,11 +878,19 @@
     {
      "nom": "Arbre yvaca04 (Geneanet)",
      "url": "https://gw.geneanet.org/yvaca04?lang=fr&n=le+goff&p=pierre+marie+jean+baptiste"
+    },
+    {
+     "nom": "Acte de décès, Brignac, 17 janvier 1871, n°3 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/579"
+    },
+    {
+     "nom": "Acte de décès de Marie Joseph, sa fille, Brignac, 15 janvier 1871, n°2 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/579"
     }
    ],
    "preuve": "acte",
    "metier": "lingère",
-   "note": "Elle est née à la Touche Margla, le village de son mari.",
+   "note": "Elle est née à la Touche Margla, le village de son mari. Elle meurt au bourg de Brignac, deux jours après sa fille Marie Joseph, qui n’a vécu que deux minutes d’après l’acte.",
    "bref": "Lingère",
    "lieu_deces": "Brignac, Morbihan"
   },
@@ -938,12 +972,17 @@
     {
      "nom": "Acte de naissance, Brignac, 1er novembre 1859, n°30 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/370"
+    },
+    {
+     "nom": "Acte de décès, Brignac, 12 janvier 1864, n°3 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/444"
     }
    ],
    "preuve": "acte",
    "metier": "cabaretière",
-   "note": "Elle tient un cabaret au bourg de Brignac. Elle meurt vers 38 ans, quand son fils Prosper en a 4.",
-   "bref": "Tenait un cabaret, morte vers 38 ans"
+   "note": "Elle tient un cabaret au bourg de Brignac. Elle meurt vers 38 ans, quand son fils Prosper en a 4. Son acte de décès la dit aubergiste et buraliste, née à Bréhan-Loudéac, l’ancien nom de Bréhan.",
+   "bref": "Tenait un cabaret, morte vers 38 ans",
+   "lieu_naissance": "Bréhan, Morbihan"
   },
   {
    "sosa": 38,
@@ -964,17 +1003,24 @@
    "sosa": 39,
    "prenoms": "Marie Louise",
    "nom": "Androuet",
-   "deces": "après juillet 1894",
+   "deces": "23 avril 1910",
    "sources": [
     {
      "nom": "Acte de mariage, Brignac, 4 juillet 1894, n°2 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544c35ae0453d/daogrp/0/105"
+    },
+    {
+     "nom": "Acte de décès, Brignac, 23 avril 1910, n°5 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/106"
     }
    ],
    "preuve": "acte",
    "metier": "ménagère",
-   "note": "Veuve en 1872, elle habite Brignac en 1894.",
-   "bref": "Ménagère"
+   "note": "Veuve en 1872, elle habite Brignac en 1894. Elle meurt à la Corbinais, la maison où vit son gendre Prosper Sohier.",
+   "bref": "Ménagère",
+   "naissance": "vers 1838",
+   "lieu_naissance": "Brignac, Morbihan",
+   "lieu_deces": "Brignac, Morbihan"
   },
   {
    "sosa": 40,
@@ -982,7 +1028,7 @@
    "nom": "Groseil",
    "naissance": "14 mars 1833",
    "lieu_naissance": "Brignac, Morbihan",
-   "deces": "après mai 1900",
+   "deces": "14 janvier 1901",
    "sources": [
     {
      "nom": "Acte de mariage, Brignac, 25 mai 1863, n°1 (archives du Morbihan)",
@@ -991,13 +1037,18 @@
     {
      "nom": "Acte de mariage, Brignac, 28 mai 1900, n°2 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544c35ae0453d/daogrp/0/131"
+    },
+    {
+     "nom": "Acte de décès, Brignac, 14 janvier 1901, n°1 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/47"
     }
    ],
    "preuve": "acte",
    "metier": "laboureur",
    "mariage": "25 mai 1863 à Brignac, Morbihan",
-   "note": "Il a 13 ans quand sa mère meurt. En 1900, il est cultivateur à la Noë Bénard. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
-   "bref": "Laboureur"
+   "note": "Il a 13 ans quand sa mère meurt. En 1900, il est cultivateur à la Noë Bénard. Il déclare la mort de son beau-père en 1867, puis de sa belle-mère en 1885. Il meurt à la Noë Bénard. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
+   "bref": "Laboureur",
+   "lieu_deces": "Brignac, Morbihan"
   },
   {
    "sosa": 41,
@@ -1005,7 +1056,7 @@
    "nom": "Souasbaud",
    "naissance": "25 août 1844",
    "lieu_naissance": "Trémorel, Côtes-d’Armor",
-   "deces": "après mai 1900",
+   "deces": "23 avril 1904",
    "sources": [
     {
      "nom": "Acte de mariage, Brignac, 25 mai 1863, n°1 (archives du Morbihan)",
@@ -1014,12 +1065,17 @@
     {
      "nom": "Acte de mariage, Brignac, 28 mai 1900, n°2 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544c35ae0453d/daogrp/0/131"
+    },
+    {
+     "nom": "Acte de décès, Brignac, 23 avril 1904, n°11 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/67"
     }
    ],
    "preuve": "acte",
    "metier": "cultivatrice",
-   "note": "Mineure quand elle se marie. La fin de son année de naissance est cachée par la reliure : 1844 est la lecture la plus probable. L’acte de 1900 écrit son nom Soibeaux. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
-   "bref": "Mariée avant ses 21 ans"
+   "note": "Mineure quand elle se marie. La fin de son année de naissance est cachée par la reliure : 1844 est la lecture la plus probable. L’acte de 1900 écrit son nom Soibeaux. Elle meurt à Coëffero. L’acte lui donne soixante-trois ans : elle en aurait cinquante-neuf si elle est née en 1844. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
+   "bref": "Mariée avant ses 21 ans",
+   "lieu_deces": "Brignac, Morbihan"
   },
   {
    "sosa": 42,
@@ -1027,7 +1083,7 @@
    "nom": "Tempier",
    "naissance": "16 janvier 1827",
    "lieu_naissance": "Ménéac, Morbihan",
-   "deces": "après mai 1900",
+   "deces": "après janvier 1904",
    "sources": [
     {
      "nom": "Acte de mariage, Guilliers, 25 juin 1869, n°14 (archives du Morbihan)",
@@ -1036,12 +1092,16 @@
     {
      "nom": "Acte de mariage, Brignac, 28 mai 1900, n°2 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544c35ae0453d/daogrp/0/131"
+    },
+    {
+     "nom": "Acte de décès de sa femme, Brignac, 22 janvier 1904, n°1 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/65"
     }
    ],
    "preuve": "acte",
    "metier": "cultivateur",
    "mariage": "25 juin 1869 à Guilliers, Morbihan",
-   "note": "Il est veuf quand il épouse Marie Anne. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
+   "note": "Il est veuf quand il épouse Marie Anne. Il est encore en vie quand sa femme meurt, en janvier 1904. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
    "bref": "Cultivateur"
   },
   {
@@ -1050,7 +1110,7 @@
    "nom": "Blain",
    "naissance": "22 juillet 1830",
    "lieu_naissance": "Guilliers, Morbihan",
-   "deces": "après mai 1900",
+   "deces": "22 janvier 1904",
    "sources": [
     {
      "nom": "Acte de mariage, Guilliers, 25 juin 1869, n°14 (archives du Morbihan)",
@@ -1059,12 +1119,17 @@
     {
      "nom": "Acte de mariage, Brignac, 28 mai 1900, n°2 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544c35ae0453d/daogrp/0/131"
+    },
+    {
+     "nom": "Acte de décès, Brignac, 22 janvier 1904, n°1 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/65"
     }
    ],
    "preuve": "acte",
    "metier": "domestique",
-   "note": "Elle naît au Tertre, à Guilliers. Domestique, elle se marie à 38 ans et a sa fille Anne Marie à 43 ans. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
-   "bref": "Domestique, mariée à 38 ans"
+   "note": "Elle naît au Tertre, à Guilliers. Domestique, elle se marie à 38 ans et a sa fille Anne Marie à 43 ans. Elle meurt à Coëffero. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
+   "bref": "Domestique, mariée à 38 ans",
+   "lieu_deces": "Brignac, Morbihan"
   },
   {
    "sosa": 48,
@@ -1290,7 +1355,7 @@
    "lieu_naissance": "Iffendic, Ille-et-Vilaine",
    "mariage": "19 juillet 1846 à Iffendic, Ille-et-Vilaine",
    "metier": "laboureur",
-   "note": "Il signe l’acte de naissance de sa fille en 1863. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination.",
+   "note": "Il signe l’acte de naissance de sa fille en 1863. Il naît à la Ville Jehan. Il perd sa mère à dix ans et son père à dix-sept. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination.",
    "sources": [
     {
      "nom": "Acte de mariage, Iffendic, 19 juillet 1846, n°24 (archives d’Ille-et-Vilaine)",
@@ -1299,6 +1364,10 @@
     {
      "nom": "Acte de naissance, Iffendic, 17 janvier 1863, n°5 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265456&idfic=307541&ref=265456&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de naissance, Iffendic, 1er mars 1820 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265515&idfic=307600&ref=265515&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "recoupe",
@@ -1319,11 +1388,15 @@
     {
      "nom": "Acte de naissance, Iffendic, 17 janvier 1863, n°5 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265456&idfic=307541&ref=265456&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de naissance, Iffendic, 26 juin 1825 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265520&idfic=307605&ref=265520&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "recoupe",
    "bref": "Cultivatrice à Iffendic",
-   "note": "Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination."
+   "note": "Elle naît à Canlou. Son père a cinquante-cinq ans d’après l’acte, cinquante-quatre d’après son baptême. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination."
   },
   {
    "sosa": 64,
@@ -1348,12 +1421,16 @@
     {
      "nom": "Arbre yvaca04 (Geneanet)",
      "url": "https://gw.geneanet.org/yvaca04?lang=fr&n=le+goff&p=pierre+marie+jean+baptiste"
+    },
+    {
+     "nom": "Acte de décès de sa femme, Brignac, 2 février 1879, n°1 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a4ff442127/daogrp/0/33"
     }
    ],
    "preuve": "acte",
    "metier": "sabotier",
    "mariage": "19 avril 1819 à Brignac, Morbihan",
-   "note": "Il naît au village de la Ville Derré, à Brignac. Il perd son père à 9 ans. En 1858, il assiste au mariage de son fils. L’année de sa mort vient d’un arbre, pas d’un acte.",
+   "note": "Il naît au village de la Ville Derré, à Brignac. Il perd son père à 9 ans. En 1858, il assiste au mariage de son fils. L’année de sa mort vient d’un arbre, pas d’un acte. Il est mort avant février 1879 : sa femme est alors veuve.",
    "bref": "Sabotier, fils et père de sabotiers"
   },
   {
@@ -1362,7 +1439,7 @@
    "nom": "Groseil",
    "naissance": "18 février 1802",
    "lieu_naissance": "Brignac, Morbihan",
-   "deces": "après novembre 1858",
+   "deces": "2 février 1879",
    "sources": [
     {
      "nom": "Acte de mariage, Brignac, 19 avril 1819, n°16 (archives du Morbihan)",
@@ -1371,12 +1448,17 @@
     {
      "nom": "Acte de mariage, Brignac, 22 novembre 1858, n°30 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/359"
+    },
+    {
+     "nom": "Acte de décès, Brignac, 2 février 1879, n°1 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a4ff442127/daogrp/0/33"
     }
    ],
    "preuve": "acte",
    "metier": "cultivatrice",
-   "note": "Née le 29 pluviôse an X à la Touche Margla. Orpheline à 16 ans, elle se marie à 17 ans avec l’accord de son tuteur, Étienne Guillemot, de Ménéac.",
-   "bref": "Orpheline à 16 ans, mariée à 17 ans"
+   "note": "Née le 29 pluviôse an X à la Touche Margla. Orpheline à 16 ans, elle se marie à 17 ans avec l’accord de son tuteur, Étienne Guillemot, de Ménéac. Elle meurt à la Touche Margla, le village où elle est née.",
+   "bref": "Orpheline à 16 ans, mariée à 17 ans",
+   "lieu_deces": "Brignac, Morbihan"
   },
   {
    "sosa": 66,
@@ -1474,33 +1556,47 @@
    "sosa": 82,
    "prenoms": "Joseph",
    "nom": "Souasbaud",
-   "deces": "après mai 1863",
+   "deces": "16 mai 1867",
    "sources": [
     {
      "nom": "Acte de mariage, Brignac, 25 mai 1863, n°1 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/417"
+    },
+    {
+     "nom": "Acte de décès, Brignac, 16 mai 1867, n°3 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/498"
     }
    ],
    "preuve": "acte",
    "metier": "laboureur",
-   "note": "En 1863, il habite la ferme de la Noë Bénard, à Brignac. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
-   "bref": "Laboureur"
+   "note": "En 1863, il habite la ferme de la Noë Bénard, à Brignac. Il meurt à la Noë Bénard. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
+   "bref": "Laboureur",
+   "naissance": "vers 1806",
+   "lieu_naissance": "Trémorel, Côtes-d’Armor",
+   "lieu_deces": "Brignac, Morbihan"
   },
   {
    "sosa": 83,
    "prenoms": "Marie Rose",
    "nom": "Marivin",
-   "deces": "après mai 1863",
+   "deces": "3 octobre 1885",
    "sources": [
     {
      "nom": "Acte de mariage, Brignac, 25 mai 1863, n°1 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/417"
+    },
+    {
+     "nom": "Acte de décès, Brignac, 3 octobre 1885, n°11 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a4ff442127/daogrp/0/75"
     }
    ],
    "preuve": "acte",
    "metier": "ménagère",
-   "note": "Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
-   "bref": "Ménagère"
+   "note": "Elle meurt à la Noë Bénard. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
+   "bref": "Ménagère",
+   "naissance": "vers 1812",
+   "lieu_naissance": "Trémorel, Côtes-d’Armor",
+   "lieu_deces": "Brignac, Morbihan"
   },
   {
    "sosa": 84,
@@ -1933,11 +2029,19 @@
     {
      "nom": "Acte de mariage, Iffendic, 19 juillet 1846, n°24 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265365&idfic=307450&ref=265365&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Baptême, Iffendic, 9 juin 1778 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265295&idfic=307380&ref=265295&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de décès, Iffendic, 8 avril 1837, n°85 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265532&idfic=307617&ref=265532&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "recoupe",
    "bref": "Cultivateur à Iffendic",
-   "note": "Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination."
+   "note": "Après la mort de Jeanne, en 1830, il se remarie : une cultivatrice prénommée Marie déclare la mort de « son époux ». Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination."
   },
   {
    "sosa": 117,
@@ -1948,7 +2052,7 @@
    "deces": "13 mars 1830",
    "lieu_deces": "Iffendic, Ille-et-Vilaine",
    "metier": "cultivatrice",
-   "note": "Son acte de mariage date sa naissance du 8 vendémiaire an III, soit le 29 septembre 1794. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination.",
+   "note": "Son acte de mariage date sa naissance du 8 vendémiaire an III, soit le 29 septembre 1794. Elle naît et meurt à la Ville Jehan. Son père Louis est présent à la déclaration de sa mort. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination.",
    "sources": [
     {
      "nom": "Acte de mariage, Iffendic, 23 juin 1816 (archives d’Ille-et-Vilaine)",
@@ -1957,6 +2061,10 @@
     {
      "nom": "Acte de mariage, Iffendic, 19 juillet 1846, n°24 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265365&idfic=307450&ref=265365&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de décès, Iffendic, 15 mars 1830, n°100 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265525&idfic=307610&ref=265525&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "recoupe",
@@ -2780,7 +2888,7 @@
    "sosa": 234,
    "prenoms": "Louis",
    "nom": "Odye",
-   "deces": "après juin 1816",
+   "deces": "après mars 1830",
    "sources": [
     {
      "nom": "Acte de mariage, Iffendic, 23 juin 1816 (archives d’Ille-et-Vilaine)",
@@ -2789,11 +2897,15 @@
     {
      "nom": "Acte de décès de Perrine Ronsin, Iffendic, 22 juin 1813 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=788866&idfic=1681037&ref=788866&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de décès de Jeanne Odye, sa fille, Iffendic, 15 mars 1830, n°100 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265525&idfic=307610&ref=265525&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "recoupe",
    "bref": "Cultivateur à Iffendic",
-   "note": "Il a cinquante-trois ans quand il déclare la mort de sa femme en 1813. Il vit à la Ville Jehan, à Iffendic. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination.",
+   "note": "Il a cinquante-trois ans quand il déclare la mort de sa femme en 1813. Il vit à la Ville Jehan, à Iffendic. En mars 1830, à soixante-dix ans, il déclare la mort de sa fille Jeanne avec son gendre. Le lien avec Sébastien passe par Marie Louise Lenormand, retrouvée par élimination.",
    "naissance": "vers 1760",
    "metier": "cultivateur"
   },
@@ -5937,6 +6049,121 @@
     }
    ],
    "preuve": "recoupe"
+  },
+  {
+   "sosa": 74,
+   "prenoms": "Jean Marie",
+   "nom": "Uguet",
+   "deces": "avant janvier 1864",
+   "sources": [
+    {
+     "nom": "Acte de décès, Brignac, 12 janvier 1864, n°3 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/444"
+    }
+   ],
+   "preuve": "acte",
+   "note": "L’acte de décès de sa fille Louise le nomme et dit qu’il est mort.",
+   "bref": "Mort avant 1864"
+  },
+  {
+   "sosa": 75,
+   "prenoms": "Anne Marie",
+   "nom": "Boudard",
+   "deces": "après janvier 1864",
+   "sources": [
+    {
+     "nom": "Acte de décès, Brignac, 12 janvier 1864, n°3 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/444"
+    }
+   ],
+   "preuve": "acte",
+   "note": "Elle est encore en vie quand sa fille Louise meurt, en janvier 1864.",
+   "bref": "En vie en 1864"
+  },
+  {
+   "sosa": 78,
+   "prenoms": "Joseph",
+   "nom": "Androuet",
+   "sources": [
+    {
+     "nom": "Acte de décès, Brignac, 23 avril 1910, n°5 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/106"
+    }
+   ],
+   "preuve": "acte",
+   "note": "L’acte de décès de sa fille Marie Louise le nomme comme son père.",
+   "bref": "Connu par l’acte de sa fille"
+  },
+  {
+   "sosa": 79,
+   "prenoms": "Marie",
+   "nom": "Gastard",
+   "sources": [
+    {
+     "nom": "Acte de décès, Brignac, 23 avril 1910, n°5 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/106"
+    }
+   ],
+   "preuve": "acte",
+   "note": "L’acte de décès de sa fille Marie Louise la nomme comme sa mère. Le nom est difficile à lire : Gastard est la lecture la plus probable.",
+   "bref": "Nom difficile à lire"
+  },
+  {
+   "sosa": 164,
+   "prenoms": "Mathurin",
+   "nom": "Souasbaud",
+   "deces": "avant mai 1867",
+   "sources": [
+    {
+     "nom": "Acte de décès, Brignac, 16 mai 1867, n°3 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/498"
+    }
+   ],
+   "preuve": "acte",
+   "note": "L’acte de décès de son fils Joseph le nomme et dit qu’il est mort. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
+   "bref": "Mort avant 1867"
+  },
+  {
+   "sosa": 165,
+   "prenoms": "Jeanne",
+   "nom": "Thomas",
+   "sources": [
+    {
+     "nom": "Acte de décès, Brignac, 16 mai 1867, n°3 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/498"
+    }
+   ],
+   "preuve": "acte",
+   "note": "L’acte de décès de son fils Joseph la nomme comme sa mère. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
+   "bref": "Connue par l’acte de son fils"
+  },
+  {
+   "sosa": 166,
+   "prenoms": "Paul (?)",
+   "nom": "Marivin",
+   "sources": [
+    {
+     "nom": "Acte de décès, Brignac, 3 octobre 1885, n°11 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a4ff442127/daogrp/0/75"
+    }
+   ],
+   "preuve": "acte",
+   "note": "L’acte de décès de sa fille Marie Rose le nomme comme son père. Le prénom est difficile à lire. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
+   "bref": "Prénom difficile à lire"
+  },
+  {
+   "sosa": 167,
+   "prenoms": "Mathurine",
+   "nom": "Daniel",
+   "sources": [
+    {
+     "nom": "Acte de décès, Brignac, 3 octobre 1885, n°11 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a4ff442127/daogrp/0/75"
+    }
+   ],
+   "preuve": "acte",
+   "note": "L’acte de décès de sa fille Marie Rose la nomme comme sa mère. Cette branche dépend du lien entre Lucienne et Joseph Groseil, à confirmer par l’acte de naissance de Lucienne.",
+   "bref": "Connue par l’acte de sa fille"
   }
  ],
  "pistes": [
@@ -6769,8 +6996,8 @@
     },
     {
      "sosa": 41,
-     "titre": "Souasbaud en 1863, Soibeaux en 1900",
-     "texte": "C’est la même Anne Marie. Son nom change entre son mariage et celui de son fils Louis."
+     "titre": "Souasbaud, Soisbaut, Soibeaux ou Soibaud, selon l’acte",
+     "texte": "C’est la même Anne Marie. Son nom change entre son mariage et celui de son fils Louis. Son père est « Soisbaut » en 1867. Elle est « Soibaud » en 1904."
     },
     {
      "sosa": 200,
@@ -6814,8 +7041,8 @@
     },
     {
      "sosa": 1750,
-     "titre": "Cinq couples de l’arbre meurent la même année",
-     "texte": "Henri Goueche et Yvonne Louedon en 1708, Yves Glay et Marie Angoujart en 1724, Joseph Chausson et Françoise Glay en 1743, Louis Collet et Jeanne Cherel en 1761, Jacques Quinio et Anne Collet en 1775. Ces dates viennent d’un arbre d’amateur, pas d’un acte."
+     "titre": "Au moins six couples de l’arbre meurent la même année",
+     "texte": "Pierre Marie Le Goff et Jeanne Lemarchand en 1935, d’après leurs actes. Et avant eux, d’après un arbre d’amateur : Henri Goueche et Yvonne Louedon en 1708, Yves Glay et Marie Angoujart en 1724, Joseph Chausson et Françoise Glay en 1743, Louis Collet et Jeanne Cherel en 1761, Jacques Quinio et Anne Collet en 1775."
     },
     {
      "sosa": 206,
@@ -6836,6 +7063,36 @@
      "sosa": 1589,
      "titre": "Françoise Robert est enterrée le jour du baptême de son petit-fils, en 1721",
      "texte": "Elle meurt le 1er septembre, à environ soixante ans. Le 2, son fils Vincent Michart est à son enterrement. Le même jour, il fait baptiser son fils Mathurin dans la même église."
+    },
+    {
+     "sosa": 33,
+     "titre": "Françoise Hameon meurt deux jours après sa fille, en janvier 1871",
+     "texte": "L’enfant s’appelle Marie Joseph. L’acte dit qu’elle a vécu deux minutes, le 15 janvier. Françoise meurt le 17, à trente-six ans. Les deux actes se suivent sur la même page. Son fils Pierre Marie a sept ans."
+    },
+    {
+     "sosa": 16,
+     "titre": "Pierre Marie Le Goff meurt vingt-sept jours après sa femme, en 1935",
+     "texte": "Jeanne Lemarchand meurt le 3 novembre 1935, Pierre Marie le 30. Ils étaient mariés depuis quarante-deux ans. Leur fils Pierre déclare la mort de son père et signe."
+    },
+    {
+     "sosa": 20,
+     "titre": "Louis Groseil perd sa belle-mère et sa mère en trois mois, en 1904",
+     "texte": "Marie Anne Blain meurt le 22 janvier, Anne Marie Souasbaud le 23 avril. Toutes les deux meurent à Coëffero, à Brignac. Louis déclare les deux décès et signe les deux actes."
+    },
+    {
+     "sosa": 40,
+     "titre": "Louis Mathurin Groseil enterre ses deux beaux-parents à la Noë Bénard",
+     "texte": "Il déclare la mort de Joseph Souasbaud en 1867, puis celle de Marie Rose Marivin en 1885. Il meurt au même endroit, en 1901."
+    },
+    {
+     "sosa": 18,
+     "titre": "Prosper Sohier perd un fils de trois mois, en 1903",
+     "texte": "L’enfant porte son prénom. Il meurt à la Corbinais le 16 juin. Prosper meurt au même endroit vingt-cinq ans plus tard, et son gendre Pierre Le Goff déclare sa mort."
+    },
+    {
+     "sosa": 58,
+     "titre": "Joseph Lenormand perd sa mère à dix ans et son père à dix-sept",
+     "texte": "Jeanne Odye meurt en mars 1830, Jean Lenormand en avril 1837. Les deux meurent à la Ville Jehan, à Iffendic, où Joseph est né."
     }
    ]
   },
@@ -6886,6 +7143,11 @@
      "sosa": 10,
      "titre": "Un autre couple signe sur l’acte de mariage de Joseph Groseil, en 1925",
      "texte": "En bas de l’acte n°15 de Ménéac, on lit Eugénie Bazin et Joseph Gourier, mariés deux semaines plus tôt. Leurs signatures sont rayées, avec celles de leurs témoins. Joseph et Léontine signent à côté."
+    },
+    {
+     "sosa": 32,
+     "titre": "Le maire donne à Pierre Le Goff la mère de sa femme, en 1904",
+     "texte": "L’acte de décès de Pierre dit que sa mère est Françoise Coudray. Elle s’appelle Françoise Groseil. Coudrais est le nom de la mère de sa femme."
     }
    ]
   }
@@ -6948,6 +7210,22 @@
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/382"
   },
   {
+   "date": "16 février 1696",
+   "titre": "Baptême de Louise Michart",
+   "commune": "Saint-Samson",
+   "dit": "Sur la page de droite, abîmée. Louise est la fille de Marc Michart et de Françoise Robert, de la Vieille Ville.",
+   "fichier": "actes/1696-bapteme-louise-michart-saint-samson.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/396"
+  },
+  {
+   "date": "1er mars 1696",
+   "titre": "Mariage de Jan Guilmot et Mathurine Glais",
+   "commune": "Saint-Samson",
+   "dit": "En bas de la page de droite. Mathurine est la fille de Laurent Glais et de Michelle Le Rétif, de la Brousse. L’encre est très pâle.",
+   "fichier": "actes/1696-mariage-mathurine-glais-saint-samson.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/396"
+  },
+  {
    "date": "5 juillet 1697",
    "titre": "Sépulture de Pierre (?) Robert",
    "commune": "Saint-Samson",
@@ -6956,12 +7234,44 @@
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/412"
   },
   {
+   "date": "8 janvier 1699",
+   "titre": "Sépulture de Michelle Le Rétif",
+   "commune": "Saint-Samson",
+   "dit": "Sur la page de droite. Michelle meurt le 7 janvier, à environ quarante-cinq ans. C’est la femme de Laurent Glais, de la Brousse. C’est le premier acte du registre de 1699.",
+   "fichier": "actes/1699-sepulture-michelle-le-retif-saint-samson.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/418"
+  },
+  {
+   "date": "29 juillet 1702",
+   "titre": "Sépulture de Marc Michart",
+   "commune": "Saint-Samson",
+   "dit": "En haut de la page de gauche. Marc meurt le 27 juillet, à environ trente-huit ans, au village de la Vieille Ville. Son frère Julien est présent.",
+   "fichier": "actes/1702-sepulture-marc-michart-saint-samson.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/440"
+  },
+  {
    "date": "9 novembre 1713",
    "titre": "Premier mariage d’Olive Herpe, avec Pierre Busson",
    "commune": "Saint-Samson",
    "dit": "En bas de la page de gauche. Olive a environ vingt-deux ans, Pierre Busson environ vingt. Le père d’Olive, Vincent Herpe, est présent et donne son accord.",
    "fichier": "actes/1713-mariage-herpe-busson-saint-samson.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/506"
+  },
+  {
+   "date": "21 août 1714",
+   "titre": "Sépulture de Pierre Busson, premier mari d’Olive Herpe",
+   "commune": "Saint-Samson",
+   "dit": "En bas de la page de gauche. Pierre meurt le 20 août, à environ vingt-trois ans. Sa femme, sa mère et ses frères sont présents. Olive est enceinte.",
+   "fichier": "actes/1714-sepulture-pierre-busson-saint-samson.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/514"
+  },
+  {
+   "date": "15 novembre 1714",
+   "titre": "Baptême de Vincent Busson, fils d’Olive Herpe",
+   "commune": "Saint-Samson",
+   "dit": "En haut de la page de gauche. Le prêtre écrit que le père est mort depuis trois mois. Le parrain est Vincent Herpe.",
+   "fichier": "actes/1714-bapteme-vincent-busson-saint-samson.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/515"
   },
   {
    "date": "7 février 1718",
@@ -6996,6 +7306,14 @@
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/594"
   },
   {
+   "date": "24 juin 1727",
+   "titre": "Baptême de Marie Michart",
+   "commune": "Saint-Samson",
+   "dit": "Sur la page de droite. Marie naît la veille, fille de Vincent Michart et d’Olive Herpe. La marraine est Marie Hanri, « grande mere » de l’enfant. Cette Marie meurt à onze mois : une autre fille du même prénom est l’ancêtre de Sébastien.",
+   "fichier": "actes/1727-bapteme-marie-michart-saint-samson.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/595"
+  },
+  {
    "date": "12 mars 1735",
    "titre": "Baptême de Hyacinthe Joseph Glais",
    "commune": "Saint-Samson",
@@ -7018,6 +7336,78 @@
    "dit": "Sur la page de gauche. Gilles est le fils de Hyacinthe Glais et de Marie Michart, de la Brousse. Son parrain est son grand-père Gilles Glais, sa marraine sa grand-mère Olive Herpe.",
    "fichier": "actes/1754-bapteme-gilles-glais-saint-samson.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0124ecf29c13919/daogrp/0/156"
+  },
+  {
+   "date": "21 mars 1756",
+   "titre": "Baptême de Vincent Glais",
+   "commune": "Saint-Samson",
+   "dit": "Sur la page de gauche. Vincent naît le jour même à la Brousse, fils de Hyacinthe Glais et de Marie Michart. Le parrain est Vincent Michart.",
+   "fichier": "actes/1756-bapteme-vincent-glais-saint-samson.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0124ecf29c13919/daogrp/0/180"
+  },
+  {
+   "date": "25 mars 1758",
+   "titre": "Baptême de Joseph Josse",
+   "commune": "Saint-Samson",
+   "dit": "Sur la page de gauche. Joseph est le fils naturel de Perrine Josse. L’acte sert de preuve pour Olive Herpe : elle est la marraine, et l’acte la dit épouse de Vincent Michart.",
+   "fichier": "actes/1758-bapteme-joseph-josse-saint-samson.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0124ecf29c13919/daogrp/0/202"
+  },
+  {
+   "date": "juin 1759",
+   "titre": "Mariage de Mathurin Le Came et Marie Glais",
+   "commune": "Saint-Samson",
+   "dit": "Sur la page de droite. Marie a environ seize ans. Elle est la fille de Gilles Glais, présent, et de Françoise Garault, déjà morte.",
+   "fichier": "actes/1759-mariage-marie-glais-saint-samson.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0124ecf29c13919/daogrp/0/212"
+  },
+  {
+   "date": "7 février 1761",
+   "titre": "Baptême de Joseph Glais",
+   "commune": "Saint-Samson",
+   "dit": "Sur la page de droite. Joseph naît la veille à la Brousse, fils de Hyacinthe Glais et de Marie Michart. La marraine est Marie Glais, sa tante.",
+   "fichier": "actes/1761-bapteme-joseph-glais-saint-samson.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0124ecf29c13919/daogrp/0/238"
+  },
+  {
+   "date": "8 avril 1762",
+   "titre": "Baptême de Guillemette Rouillard",
+   "commune": "Bréhan",
+   "dit": "Sur la page de droite. Guillemette naît le jour même à Quenvray, fille de Louis Rouillard et d’Hélène Ferteux. Le parrain, Pierre Pichart, signe.",
+   "fichier": "actes/1762-bapteme-guillemette-rouillard-brehan.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtacfe85e18739470c7/daogrp/0/10"
+  },
+  {
+   "date": "13 février 1763",
+   "titre": "Sépulture de Joseph Glais, deux ans",
+   "commune": "Saint-Samson",
+   "dit": "Sur la page de droite. Joseph meurt à la Brousse, à environ deux ans. Vincent Michart, son grand-père, est présent.",
+   "fichier": "actes/1763-sepulture-joseph-glais-saint-samson.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0124ecf29c13919/daogrp/0/265"
+  },
+  {
+   "date": "10 novembre 1763",
+   "titre": "Baptême de Thérèse Françoise Glais",
+   "commune": "Saint-Samson",
+   "dit": "Sur la page de gauche. Thérèse naît le jour même à la Brousse, fille de Hyacinthe Glais et de Marie Michart. La marraine est Thérèse Le Mercier.",
+   "fichier": "actes/1763-bapteme-therese-glais-saint-samson.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0124ecf29c13919/daogrp/0/262"
+  },
+  {
+   "date": "23 octobre 1770",
+   "titre": "Baptême de François Denouard",
+   "commune": "La Nouaye",
+   "dit": "Vue 4, page de gauche. François naît la veille à Iffendic. Il est baptisé à La Nouaye « par nécessité ». Le parrain est François Bedel, la marraine Ollive Denouard.",
+   "fichier": "actes/1770-bapteme-francois-denouard-la-nouaye.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=373470&idfic=465301&ref=373470&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
+   "date": "9 juin 1778",
+   "titre": "Baptême de Jean Lenormand",
+   "commune": "Iffendic",
+   "dit": "Vue 15, page de droite. Jean naît le matin même, fils de Joseph Lenormand et d’Anne Pierre.",
+   "fichier": "actes/1778-bapteme-jean-lenormand-iffendic.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265295&idfic=307380&ref=265295&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
   },
   {
    "date": "1er février 1780",
@@ -7068,12 +7458,36 @@
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0124ecf29c13919/daogrp/0/520"
   },
   {
+   "date": "27 janvier 1787",
+   "titre": "Promesses de mariage de Louis Le Floch et Thérèse Glais",
+   "commune": "Saint-Samson",
+   "dit": "Sur la page de gauche. Thérèse est mineure. L’acte dit que son père Hyacinthe est mort et nomme sa mère, Marie Michart.",
+   "fichier": "actes/1787-promesses-therese-glais-saint-samson.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0124ecf29c13919/daogrp/0/552"
+  },
+  {
    "date": "23 novembre 1787",
    "titre": "Mariage de Michel Briand et Louise Chevé",
    "commune": "Bréhan",
    "dit": "En bas de la page de gauche, puis en haut de celle de droite. Michel a environ vingt-sept ans, Louise environ vingt-trois. Leurs deux pères sont morts. Vincente Travaillé, la mère de Louise, est présente.",
    "fichier": "actes/1787-mariage-briand-cheve-brehan.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/248"
+  },
+  {
+   "date": "20 et 27 janvier 1788",
+   "titre": "Promesses de mariage de Mathurin Nicolazo et Anne Josse",
+   "commune": "Saint-Samson",
+   "dit": "Sur la page de droite, encre très pâle. Mathurin est le fils de Joseph Nicolazo et de Françoise Boschet. Les deux annonces à l’église sont notées l’une sous l’autre.",
+   "fichier": "actes/1788-promesses-mathurin-nicolazo-saint-samson.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0124ecf29c13919/daogrp/0/567"
+  },
+  {
+   "date": "9 août 1788",
+   "titre": "Sépulture d’un nouveau-né de Michel Briand et Louise Chevé",
+   "commune": "Bréhan",
+   "dit": "Sur la page de droite, n°62. L’enfant naît la veille à la Ville du Bos. Il est baptisé à la maison et meurt aussitôt. Il n’a pas de prénom dans l’acte.",
+   "fichier": "actes/1788-sepulture-enfant-briand-brehan.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/289"
   },
   {
    "date": "4 janvier 1790",
@@ -7084,12 +7498,28 @@
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/315"
   },
   {
+   "date": "30 octobre 1791",
+   "titre": "Promesses de mariage de Joseph Rouillard et Marie Nicolazo",
+   "commune": "Saint-Samson",
+   "dit": "Sur la page de gauche. Les trois annonces à l’église : 30 octobre, 1er et 6 novembre 1791. Joseph est le fils de Louis Rouillard et d’Hélène Ferteux, déjà morts.",
+   "fichier": "actes/1791-promesses-rouillard-nicolazo-saint-samson.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0124ecf29c13919/daogrp/0/617"
+  },
+  {
    "date": "22 novembre 1791",
    "titre": "Mariage de Joseph Rouillard et Marie Nicolazo",
    "commune": "Saint-Samson",
    "dit": "Sur la page de gauche. Joseph vient de Bréhan. Il est le fils de Louis Rouillard, déjà mort, et d’Hélène Ferteux. Joseph Nicolazo, le père de Marie, est présent.",
    "fichier": "actes/1791-mariage-rouillard-nicolazo-saint-samson.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0124ecf29c13919/daogrp/0/618"
+  },
+  {
+   "date": "19 juin 1792",
+   "titre": "Baptême de Noëlle Minier",
+   "commune": "Saint-Gonlay",
+   "dit": "Vue 8, en haut de la page de gauche. Noëlle naît le matin même au Plessis, fille d’Alexandre Minier et d’Anne Coudray. Le parrain et la marraine ne signent pas.",
+   "fichier": "actes/1792-bapteme-noelle-minier-saint-gonlay.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=381330&idfic=473162&ref=381330&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
   },
   {
    "date": "25 février 1794",
@@ -7148,6 +7578,14 @@
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5639a1125916d566/daogrp/0/275"
   },
   {
+   "date": "5 octobre 1803",
+   "titre": "Décès d’Eustache Denouard",
+   "commune": "Iffendic",
+   "dit": "Vue 3, page de droite. L’acte est daté du 12 vendémiaire an XII. Eustache est mort le 10, à Canlou. Son fils François déclare sa mort et dit ne pas savoir signer.",
+   "fichier": "actes/1803-deces-eustache-denouard-iffendic.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265360&idfic=307445&ref=265360&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
    "date": "30 mai 1806",
    "titre": "Naissance de Jean François Le Goff",
    "commune": "Brignac",
@@ -7156,12 +7594,36 @@
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/66"
   },
   {
+   "date": "mai 1807",
+   "titre": "Décès d’Alexandre Minier",
+   "commune": "Saint-Gonlay",
+   "dit": "Vue 7, en haut de la page de gauche, encre très pâle. Alexandre meurt le 6 mai au Plessis, à cinquante-huit ans. À la place de ses parents, le maire écrit « fils de Nihil ».",
+   "fichier": "actes/1807-deces-alexandre-minier-saint-gonlay.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=381576&idfic=473408&ref=381576&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
+   "date": "4 juin 1809",
+   "titre": "Décès d’Anne Pierre",
+   "commune": "Iffendic",
+   "dit": "Vue 56, en bas de la page de gauche. Anne meurt à la Croix tardive, à environ soixante ans. Elle est veuve de Mathurin Rigaud, son second mari. Son fils Jean Lenormand déclare sa mort.",
+   "fichier": "actes/1809-deces-anne-pierre-iffendic.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265507&idfic=307592&ref=265507&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
    "date": "19 février 1811",
    "titre": "Mariage de François Marie Michard et Jeanne Louise Chatel",
    "commune": "Bréhan",
    "dit": "En bas de la page de gauche, puis en haut de celle de droite. François a vingt-huit ans, Jeanne vingt et un. Leurs deux pères signent, les mariés ne savent pas.",
    "fichier": "actes/1811-mariage-michard-chatel-brehan.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtacf376ddb8eda90fc/daogrp/0/155"
+  },
+  {
+   "date": "22 juin 1813",
+   "titre": "Décès de Perrine Ronsin",
+   "commune": "Iffendic",
+   "dit": "Vue 34, page de droite. Perrine meurt le 20 juin à la Ville Jehan, à trente-neuf ans. Son mari Louis Odye, cinquante-trois ans, déclare sa mort.",
+   "fichier": "actes/1813-deces-perrine-ronsin-iffendic.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=788866&idfic=1681037&ref=788866&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
   },
   {
    "date": "17 janvier 1816",
@@ -7196,12 +7658,28 @@
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a250f03868/daogrp/0/249"
   },
   {
+   "date": "1er mars 1820",
+   "titre": "Naissance de Joseph Guillaume Lenormand",
+   "commune": "Iffendic",
+   "dit": "Vue 9, page de droite. Joseph naît à cinq heures du matin à la Ville Jehan. Son père Jean, quarante ans, ne sait pas signer. Sa mère est Jeanne Odye.",
+   "fichier": "actes/1820-naissance-joseph-lenormand-iffendic.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265515&idfic=307600&ref=265515&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
    "date": "8 août 1822",
    "titre": "Mariage de François Denouard et Noëlle Minier",
    "commune": "Iffendic",
    "dit": "Vue 41, en bas de la page de gauche. La fin de l’acte est à droite et n’est pas sur l’image. François a cinquante et un ans et est veuf de Françoise Robet. Noëlle a trente ans et vient de Saint-Gonlay.",
    "fichier": "actes/1822-mariage-denouard-minier-iffendic.jpg",
    "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265517&idfic=307602&ref=265517&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
+   "date": "26 juin 1825",
+   "titre": "Naissance de Rose Perrine Denouard",
+   "commune": "Iffendic",
+   "dit": "Vue 33, en haut de la page de gauche. Rose naît la veille à Canlou. Son père François a cinquante-cinq ans. Sa mère est Noëlle Minier.",
+   "fichier": "actes/1825-naissance-rose-denouard-iffendic.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265520&idfic=307605&ref=265520&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
   },
   {
    "date": "23 mai 1828",
@@ -7212,12 +7690,28 @@
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/60"
   },
   {
+   "date": "15 mars 1830",
+   "titre": "Décès de Jeanne Odye",
+   "commune": "Iffendic",
+   "dit": "Vue 21, page de droite, n°100. Jeanne meurt le 13 mars à dix heures du soir, à trente-cinq ans, à la Ville Jehan où elle est née. Son mari et son père, soixante-dix ans, déclarent sa mort.",
+   "fichier": "actes/1830-deces-jeanne-odye-iffendic.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265525&idfic=307610&ref=265525&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
    "date": "7 février 1831",
    "titre": "Mariage de Mathurin François Groseil et Renée Adélaïde Tempier",
    "commune": "Brignac",
    "dit": "En bas de la page de droite, puis en haut de la page suivante. Mathurin est laboureur. L’acte le dit né en 1817, ce qui lui donnerait treize ans : c’est une erreur. Son frère Louis signe.",
    "fichier": "actes/1831-mariage-groseil-tempier-brignac.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/91"
+  },
+  {
+   "date": "8 avril 1837",
+   "titre": "Décès de Jean Lenormand",
+   "commune": "Iffendic",
+   "dit": "Vue 17, en haut de la page de droite, n°85. Jean meurt la veille à deux heures du matin, à la Ville Jehan, à cinquante-neuf ans. Une cultivatrice prénommée Marie déclare la mort de « son époux ».",
+   "fichier": "actes/1837-deces-jean-lenormand-iffendic.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265532&idfic=307617&ref=265532&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
   },
   {
    "date": "21 janvier 1843",
@@ -7234,6 +7728,14 @@
    "dit": "Vue 15, sur la page de gauche. Les signatures sont en haut de celle de droite. Le père de Rose, François Denouard, a soixante-dix-sept ans et donne son accord. Joseph signe.",
    "fichier": "actes/1846-mariage-lenormand-denouard-iffendic.jpg",
    "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265365&idfic=307450&ref=265365&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
+   "date": "17 décembre 1849",
+   "titre": "Décès de François Denouard",
+   "commune": "Iffendic",
+   "dit": "Vue 20, en bas de la page de gauche, n°104. François meurt le 15 décembre à la Ville Riou. L’acte lui donne quatre-vingt-deux ans : il en a soixante-dix-neuf d’après son baptême. La fin de l’acte est sur la page suivante.",
+   "fichier": "actes/1849-deces-francois-denouard-iffendic.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265304&idfic=307389&ref=265304&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
   },
   {
    "date": "31 décembre 1854",
@@ -7276,12 +7778,52 @@
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/417"
   },
   {
+   "date": "12 janvier 1864",
+   "titre": "Décès de Louise Uguet",
+   "commune": "Brignac",
+   "dit": "En bas de la page de gauche, n°3. Louise meurt le 10 janvier au bourg, à trente-huit ans. Elle est aubergiste et buraliste, née à Bréhan-Loudéac. Son mari Désiré Sohier déclare sa mort et signe.",
+   "fichier": "actes/1864-deces-louise-uguet-brignac.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/444"
+  },
+  {
+   "date": "16 mai 1867",
+   "titre": "Décès de Joseph Souasbaud",
+   "commune": "Brignac",
+   "dit": "En bas de la page de gauche, n°3. Joseph meurt à la Noë Bénard, à soixante et un ans. Le maire écrit « Soisbaut ». Son gendre Louis Groseil déclare sa mort et ne sait pas signer.",
+   "fichier": "actes/1867-deces-joseph-souasbaud-brignac.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/498"
+  },
+  {
    "date": "25 juin 1869",
    "titre": "Mariage de Joseph Marie Tempier et Marie Anne Blain",
    "commune": "Guilliers",
    "dit": "Sur la page de droite. Joseph a quarante-deux ans et est veuf. Marie Anne en a trente-huit et est domestique. Les mariés ne savent pas signer.",
    "fichier": "actes/1869-mariage-tempier-blain-guilliers.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e6c88740/daogrp/0/32"
+  },
+  {
+   "date": "15 janvier 1871",
+   "titre": "Décès de Marie Joseph Le Goff, deux minutes",
+   "commune": "Brignac",
+   "dit": "En haut de la page de gauche, n°2. L’enfant est la fille de Pierre Le Goff et de Françoise Hameon. Elle meurt au bourg à une heure du matin. À la place de l’âge, l’acte dit « deux minutes ». Son oncle Joseph Hameon déclare sa mort.",
+   "fichier": "actes/1871-deces-marie-joseph-le-goff-brignac.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/579"
+  },
+  {
+   "date": "17 janvier 1871",
+   "titre": "Décès de Françoise Hameon",
+   "commune": "Brignac",
+   "dit": "En bas de la page de gauche, n°3, juste sous l’acte de sa fille. Françoise est lingère. Elle meurt au bourg, à trente-six ans, deux jours après l’enfant. Son frère Joseph, tisserand, déclare sa mort.",
+   "fichier": "actes/1871-deces-francoise-hameon-brignac.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/579"
+  },
+  {
+   "date": "2 février 1879",
+   "titre": "Décès de Françoise Groseil",
+   "commune": "Brignac",
+   "dit": "Sur la page de droite, n°1. Françoise meurt à la Touche Margla, veuve de Pierre Le Goff. Son fils Constant, sabotier au bourg de Guilliers, déclare sa mort et ne sait pas signer.",
+   "fichier": "actes/1879-deces-francoise-groseil-brignac.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a4ff442127/daogrp/0/33"
   },
   {
    "date": "31 janvier 1883",
@@ -7298,6 +7840,14 @@
    "dit": "En haut de la page de gauche. Mathurin naît la veille, à Maré. La marge note sa mort à Guilliers, le 23 juin 1956.",
    "fichier": "actes/1885-naissance-mathurin-rouillard-brehan.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaabdaf9bfc374d3f7/daogrp/0/98"
+  },
+  {
+   "date": "3 octobre 1885",
+   "titre": "Décès de Marie Rose Marivin",
+   "commune": "Brignac",
+   "dit": "En bas de la page de gauche, n°11. Marie Rose meurt à la Noë Bénard, à soixante-treize ans. Elle est née à Trémorel. Son gendre Louis Groseil déclare sa mort.",
+   "fichier": "actes/1885-deces-marie-rose-marivin-brignac.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a4ff442127/daogrp/0/75"
   },
   {
    "date": "18 juillet 1893",
@@ -7324,12 +7874,12 @@
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544c35ae0453d/daogrp/0/131"
   },
   {
-   "date": "16 avril 1902",
-   "titre": "Naissance de Léontine Marie Reine Hue",
-   "commune": "Ménéac",
-   "dit": "En bas de la page de droite. Léontine naît la veille, à la Ville-ès-Turniaux. La marge note sa mort à Brignac, le 10 juillet 1968, mais pas son mariage.",
-   "fichier": "actes/1902-naissance-leontine-hue-meneac.jpg",
-   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta88d8a4bb060831ee/daogrp/0/172"
+   "date": "14 janvier 1901",
+   "titre": "Décès de Louis Mathurin Groseil",
+   "commune": "Brignac",
+   "dit": "En haut de la page de gauche, n°1. Louis meurt à deux heures du matin à la Noë Bénard, à soixante-sept ans. Son fils Louis Henri déclare sa mort et signe.",
+   "fichier": "actes/1901-deces-louis-mathurin-groseil-brignac.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/47"
   },
   {
    "date": "15 avril 1902",
@@ -7340,12 +7890,60 @@
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta88d8a4bb060831ee/daogrp/0/172"
   },
   {
+   "date": "16 avril 1902",
+   "titre": "Naissance de Léontine Marie Reine Hue",
+   "commune": "Ménéac",
+   "dit": "En bas de la page de droite. Léontine naît la veille, à la Ville-ès-Turniaux. La marge note sa mort à Brignac, le 10 juillet 1968, mais pas son mariage.",
+   "fichier": "actes/1902-naissance-leontine-hue-meneac.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta88d8a4bb060831ee/daogrp/0/172"
+  },
+  {
+   "date": "16 juin 1903",
+   "titre": "Décès de Prosper Sohier, trois mois",
+   "commune": "Brignac",
+   "dit": "En haut de la page de gauche, n°9. L’enfant est le fils de Prosper Sohier et de Françoise Sotinel. Il meurt à la Corbinais. Son père et son parrain déclarent sa mort.",
+   "fichier": "actes/1903-deces-prosper-sohier-fils-brignac.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/60"
+  },
+  {
+   "date": "22 janvier 1904",
+   "titre": "Décès de Marie Anne Blain",
+   "commune": "Brignac",
+   "dit": "En haut de la page de gauche, n°1. Marie Anne meurt à Coëffero. Elle est la femme de Joseph Tempier. Son gendre Louis Groseil déclare sa mort et signe.",
+   "fichier": "actes/1904-deces-marie-anne-blain-brignac.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/65"
+  },
+  {
+   "date": "23 avril 1904",
+   "titre": "Décès d’Anne Marie Souasbaud",
+   "commune": "Brignac",
+   "dit": "En haut de la page de droite, n°11. Anne meurt à Coëffero, veuve de Louis Groseil. Le maire écrit « Soibaud ». Son fils Louis déclare sa mort et signe.",
+   "fichier": "actes/1904-deces-anne-souasbaud-brignac.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/67"
+  },
+  {
+   "date": "18 mai 1904",
+   "titre": "Décès de Pierre Marie Le Goff",
+   "commune": "Brignac",
+   "dit": "En bas de la page de droite, n°12. Pierre est sabotier. Il meurt au bourg, veuf de Françoise Hameon. L’acte donne à sa mère le nom de Coudray, celui de sa belle-mère. Son fils, sabotier aussi, signe.",
+   "fichier": "actes/1904-deces-pierre-le-goff-brignac.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/67"
+  },
+  {
    "date": "classe 1905",
    "titre": "Fiche militaire de Mathurin Rouillard",
    "commune": "Bureau de Vannes",
    "dit": "La fiche de Mathurin Marie Rouillard, matricule 2084. Il est classé « soutien de famille ». Il est aux armées de 1914 à 1919. En 1925, il habite Guilliers.",
    "fichier": "actes/1905-fiche-militaire-mathurin-rouillard.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta04ce10718501b8bd/daogrp/0/1"
+  },
+  {
+   "date": "23 avril 1910",
+   "titre": "Décès de Marie Louise Androuet",
+   "commune": "Brignac",
+   "dit": "En haut de la page de gauche, n°5. Marie Louise meurt à la Corbinais, à soixante-douze ans, veuve de François Sotinel. Son gendre Prosper Sohier déclare sa mort et signe.",
+   "fichier": "actes/1910-deces-marie-louise-androuet-brignac.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2f93041d8/daogrp/0/106"
   },
   {
    "date": "classe 1914",
@@ -7394,6 +7992,30 @@
    "dit": "Sur la page de gauche. Mathurin a vingt-neuf ans et habite le Faux. Jeanne a vingt et un ans et habite la Ville-Jan. L’acte ne nomme que sa mère, qui ne sait pas signer. Les mariés signent.",
    "fichier": "actes/1926-mariage-bouillet-leray-guilliers.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta4ddadf94a70c2e65/daogrp/0/106"
+  },
+  {
+   "date": "27 mai 1928",
+   "titre": "Décès de Prosper Marie Sohier",
+   "commune": "Brignac",
+   "dit": "En haut de la page de droite, n°7. Prosper meurt à neuf heures à la Corbinais. Son gendre Pierre Le Goff déclare sa mort et signe.",
+   "fichier": "actes/1928-deces-prosper-sohier-brignac.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta90ef3e9cb385e737/daogrp/0/91"
+  },
+  {
+   "date": "3 novembre 1935",
+   "titre": "Décès de Jeanne Marie Françoise Lemarchand",
+   "commune": "Brignac",
+   "dit": "En bas de la page de gauche, n°6. Jeanne meurt à sept heures. Un voisin, Victor Gaudaire, déclare sa mort.",
+   "fichier": "actes/1935-deces-jeanne-lemarchand-brignac.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta90ef3e9cb385e737/daogrp/0/129"
+  },
+  {
+   "date": "30 novembre 1935",
+   "titre": "Décès de Pierre Marie Le Goff",
+   "commune": "Brignac",
+   "dit": "En bas de la page de droite, n°8. Pierre meurt à cinq heures du matin, vingt-sept jours après sa femme. Son fils Pierre déclare sa mort et signe.",
+   "fichier": "actes/1935-deces-pierre-marie-le-goff-brignac.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta90ef3e9cb385e737/daogrp/0/129"
   }
  ]
 }
