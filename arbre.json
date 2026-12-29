@@ -10143,10 +10143,10 @@
      "titre": "Thérèse Marie et Marie Modeste Leray naissent à la Boisserpière, où vivait déjà leur grand-mère",
      "texte": "Leur grand-mère, Anne Hamon, y habite avec ses parents quand elle se marie, en 1834. Marie Joséphine y naît en 1865, Thérèse Marie en 1867 et Marie Modeste en 1869, dans la maison de leur père.",
      "cle": "marie-modeste-leray-nait-dans-la-ferme-de-sa-grand-mere-a-la-boisserpiere",
-     "image": "recit/retz.jpg",
-     "legende": "La mairie de Saint-Père-en-Retz, en 2015",
-     "credit": "Pymouss, CC BY-SA 4.0, Wikimedia Commons",
-     "credit_url": "https://commons.wikimedia.org/wiki/File:Saint-P%C3%A8re-en-Retz_-_Mairie.jpg",
+     "image": "actes/1867-naissance-therese-marie-leray-saint-pere-en-retz.jpg",
+     "legende": "Naissance de Thérèse Marie Leray, 26 mars 1867",
+     "credit": "Archives départementales de Loire-Atlantique",
+     "credit_url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux",
      "confiance": 92,
      "pourquoi": "Les actes nomment tous la Boisserpière. Ceux des trois naissances disent que l’enfant naît chez son père.",
      "sources": [
@@ -10161,14 +10161,14 @@
        "document": "Naissance de Marie Joséphine Leray, Saint-Père-en-Retz",
        "date": "1865-04-06",
        "archives": "Archives départementales de Loire-Atlantique, naissances 1865, image 6, n°24",
-       "lien": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux",
+       "lien": "actes/1865-naissance-marie-josephine-leray-saint-pere-en-retz.jpg",
        "passage": "Pierre Leray, laboureur, âgé de trente trois ans, demeurant à la Boisserpière en cette commune, lequel nous a présenté un enfant du sexe féminin, née le jour d’hier, à dix heures du soir, en sa demeure, de lui déclarant et de Anne Bichon, son épouse"
       },
       {
        "document": "Naissance de Thérèse Marie Leray, Saint-Père-en-Retz",
        "date": "1867-03-26",
        "archives": "Archives départementales de Loire-Atlantique, naissances 1867, image 4, n°17",
-       "lien": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux",
+       "lien": "actes/1867-naissance-therese-marie-leray-saint-pere-en-retz.jpg",
        "passage": "Pierre Leray, laboureur, âgé de trente six ans, demeurant à la Boisserpière en cette commune, lequel nous a présenté un enfant du sexe féminin né ce jour à trois heures du matin […] Anne Bichon, son épouse, cultivatrice, âgée de vingt neuf ans […] les prénoms de Thérèse Marie"
       },
       {
@@ -10500,7 +10500,7 @@
        "document": "Naissance de Thérèse Marie Leray, Saint-Père-en-Retz",
        "date": "1867-03-26",
        "archives": "Archives départementales de Loire-Atlantique, naissances 1867, image 4, n°17",
-       "lien": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux",
+       "lien": "actes/1867-naissance-therese-marie-leray-saint-pere-en-retz.jpg",
        "passage": "Pierre Leray, laboureur, âgé de trente six ans, demeurant à la Boisserpière en cette commune, lequel nous a présenté un enfant du sexe féminin né ce jour à trois heures du matin […] Anne Bichon, son épouse, cultivatrice, âgée de vingt neuf ans […] les prénoms de Thérèse Marie"
       },
       {
@@ -10847,7 +10847,7 @@
        "document": "Naissance de Thérèse Marie Leray, Saint-Père-en-Retz",
        "date": "1867-03-26",
        "archives": "Archives départementales de Loire-Atlantique, naissances 1867, image 4, n°17",
-       "lien": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux",
+       "lien": "actes/1867-naissance-therese-marie-leray-saint-pere-en-retz.jpg",
        "passage": "Pierre Leray, laboureur, âgé de trente six ans, demeurant à la Boisserpière en cette commune, lequel nous a présenté un enfant du sexe féminin né ce jour à trois heures du matin […] Anne Bichon, son épouse, cultivatrice, âgée de vingt neuf ans […] les prénoms de Thérèse Marie"
       }
      ]
@@ -12862,7 +12862,8 @@
    "titre": "Naissance de Marie Joséphine Leray",
    "commune": "Saint-Père-en-Retz",
    "dit": "Image 6, page de droite, n°24. Pierre Leray, laboureur, trente-trois ans, déclare sa fille, née la veille à dix heures du soir à la Boisserpière. La mère est Anne Bichon, vingt-sept ans. Archives départementales de Loire-Atlantique.",
-   "lien": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+   "lien": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux",
+   "fichier": "actes/1865-naissance-marie-josephine-leray-saint-pere-en-retz.jpg"
   },
   {
    "date": "16 mai 1867",
@@ -12877,7 +12878,8 @@
    "titre": "Naissance de Thérèse Marie Leray",
    "commune": "Saint-Père-en-Retz",
    "dit": "Image 4, page de droite, n°17. Pierre Leray, laboureur, trente-six ans, déclare sa fille, née le jour même à trois heures du matin à la Boisserpière. La mère est Anne Bichon, vingt-neuf ans. Rien en marge. Archives départementales de Loire-Atlantique.",
-   "lien": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+   "lien": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux",
+   "fichier": "actes/1867-naissance-therese-marie-leray-saint-pere-en-retz.jpg"
   },
   {
    "date": "25 juin 1869",
