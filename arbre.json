@@ -3096,7 +3096,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "acte",
+   "preuve": "recoupe",
    "naissance": "9 janvier 1802",
    "lieu_naissance": "Frossay, Loire-Atlantique",
    "deces": "27 février 1835",
@@ -3119,7 +3119,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "acte",
+   "preuve": "recoupe",
    "naissance": "6 décembre 1803",
    "lieu_naissance": "Arthon-en-Retz, Loire-Atlantique",
    "deces": "10 février 1849",
@@ -3142,7 +3142,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "acte",
+   "preuve": "recoupe",
    "naissance": "10 juin 1810",
    "lieu_naissance": "Saint-Père-en-Retz, Loire-Atlantique",
    "deces": "après 1862",
@@ -3164,7 +3164,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "acte",
+   "preuve": "recoupe",
    "naissance": "7 mai 1807",
    "lieu_naissance": "Saint-Père-en-Retz, Loire-Atlantique",
    "deces": "16 décembre 1854",
@@ -4792,7 +4792,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "acte",
+   "preuve": "recoupe",
    "deces": "après 1830",
    "metier": "laboureur",
    "note": "En 1830, il habite le village de la Boulais, à Arthon. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray."
@@ -4807,7 +4807,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "acte",
+   "preuve": "recoupe",
    "deces": "après 1830",
    "note": "Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray."
   },
@@ -4817,14 +4817,21 @@
    "nom": "Bourreau",
    "sources": [
     {
+     "nom": "Acte de décès, Arthon, 29 juillet 1817, image 7, n°24 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
      "nom": "Acte de mariage, Arthon, 21 septembre 1830, images 7 et 8, n°12 (archives de Loire-Atlantique)",
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "acte",
-   "deces": "1817",
+   "preuve": "recoupe",
+   "deces": "28 juillet 1817",
    "lieu_deces": "Arthon-en-Retz, Loire-Atlantique",
-   "note": "Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray."
+   "note": "Il meurt à 48 ans au village de la Janvrais. L’acte écrit son nom Bourraud. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray.",
+   "naissance": "vers 1769",
+   "lieu_naissance": "Vue, Loire-Atlantique",
+   "metier": "laboureur"
   },
   {
    "sosa": 251,
@@ -4832,14 +4839,20 @@
    "nom": "Mellerin",
    "sources": [
     {
+     "nom": "Acte de décès, Arthon, 1er janvier 1828, image 2, n°1 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
      "nom": "Acte de mariage, Arthon, 21 septembre 1830, images 7 et 8, n°12 (archives de Loire-Atlantique)",
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "acte",
+   "preuve": "recoupe",
    "deces": "31 décembre 1827",
    "lieu_deces": "Arthon-en-Retz, Loire-Atlantique",
-   "note": "Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray."
+   "note": "Elle meurt à la Janvrais, dix ans après son mari. L’acte lui donne 41 ans, sans doute trop peu : sa fille Jeanne Marie est née en 1803. Son frère Pierre Mellerin, de Vue, déclare sa mort. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray.",
+   "lieu_naissance": "Chauvé, Loire-Atlantique",
+   "metier": "cultivatrice"
   },
   {
    "sosa": 252,
@@ -4847,15 +4860,21 @@
    "nom": "Bichon",
    "sources": [
     {
+     "nom": "Acte de décès, Saint-Père-en-Retz, 25 janvier 1812, image 2, n°6 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
      "nom": "Acte de mariage, Saint-Père-en-Retz, 16 juin 1834, image 7, n°13 (archives de Loire-Atlantique)",
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "acte",
-   "deces": "25 janvier 1812",
+   "preuve": "recoupe",
+   "deces": "24 janvier 1812",
    "lieu_deces": "Saint-Père-en-Retz, Loire-Atlantique",
    "metier": "laboureur",
-   "note": "Cette branche n’est sans doute pas la bonne : elle ne tient que si la mère de Jeanne est Marie Modeste Leray. Voir Anne Bichon."
+   "note": "Il meurt à 36 ans à la Lande Popine. Son fils Joseph a 1 an. Cette branche n’est sans doute pas la bonne : elle ne tient que si la mère de Jeanne est Marie Modeste Leray. Voir Anne Bichon.",
+   "naissance": "vers 1776",
+   "lieu_naissance": "Chauvé, Loire-Atlantique"
   },
   {
    "sosa": 253,
@@ -4863,14 +4882,18 @@
    "nom": "Leclève",
    "sources": [
     {
+     "nom": "Acte de décès, Saint-Père-en-Retz, 28 février 1816, image 6, n°19 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
      "nom": "Acte de mariage, Saint-Père-en-Retz, 16 juin 1834, image 7, n°13 (archives de Loire-Atlantique)",
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "acte",
-   "deces": "28 février 1816",
+   "preuve": "recoupe",
+   "deces": "27 février 1816",
    "lieu_deces": "Saint-Père-en-Retz, Loire-Atlantique",
-   "note": "Cette branche n’est sans doute pas la bonne : elle ne tient que si la mère de Jeanne est Marie Modeste Leray. Voir Anne Bichon."
+   "note": "Veuve depuis quatre ans, elle meurt à la métairie de la Lande Popine. Son fils Joseph a 5 ans. Cette branche n’est sans doute pas la bonne : elle ne tient que si la mère de Jeanne est Marie Modeste Leray. Voir Anne Bichon."
   },
   {
    "sosa": 254,
@@ -4878,14 +4901,21 @@
    "nom": "Hamon",
    "sources": [
     {
+     "nom": "Acte de décès, Saint-Père-en-Retz, 6 juin 1848, image 9, n°50 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
      "nom": "Acte de mariage, Saint-Père-en-Retz, 16 juin 1834, image 7, n°13 (archives de Loire-Atlantique)",
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "acte",
-   "deces": "après 1834",
+   "preuve": "recoupe",
+   "deces": "6 juin 1848",
    "metier": "laboureur",
-   "note": "En 1834, il habite la métairie de la Boisserpière, à Saint-Père-en-Retz. Il ne sait pas signer. Cette branche n’est sans doute pas la bonne : elle ne tient que si la mère de Jeanne est Marie Modeste Leray. Voir Anne Bichon."
+   "note": "Il meurt à 73 ans à la Boisserpière, où il habitait déjà en 1834. Il ne sait pas signer. Cette branche n’est sans doute pas la bonne : elle ne tient que si la mère de Jeanne est Marie Modeste Leray. Voir Anne Bichon.",
+   "naissance": "vers 1775",
+   "lieu_naissance": "Saint-Père-en-Retz, Loire-Atlantique",
+   "lieu_deces": "Saint-Père-en-Retz, Loire-Atlantique"
   },
   {
    "sosa": 255,
@@ -4893,13 +4923,21 @@
    "nom": "Bouyer",
    "sources": [
     {
+     "nom": "Acte de décès, Saint-Père-en-Retz, 17 avril 1849, image 5, n°30 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
      "nom": "Acte de mariage, Saint-Père-en-Retz, 16 juin 1834, image 7, n°13 (archives de Loire-Atlantique)",
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "acte",
-   "deces": "après 1834",
-   "note": "Cette branche n’est sans doute pas la bonne : elle ne tient que si la mère de Jeanne est Marie Modeste Leray. Voir Anne Bichon."
+   "preuve": "recoupe",
+   "deces": "17 avril 1849",
+   "note": "Elle meurt à 75 ans à la Boisserpière, moins d’un an après son mari. Cette branche n’est sans doute pas la bonne : elle ne tient que si la mère de Jeanne est Marie Modeste Leray. Voir Anne Bichon.",
+   "naissance": "vers 1774",
+   "lieu_naissance": "Saint-Cyr-en-Retz, Loire-Atlantique",
+   "lieu_deces": "Saint-Père-en-Retz, Loire-Atlantique",
+   "metier": "cultivatrice"
   },
   {
    "sosa": 256,
@@ -6401,6 +6439,173 @@
    "preuve": "releve",
    "bref": "Mère d’Eustache Denouard",
    "note": "Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés."
+  },
+  {
+   "sosa": 500,
+   "prenoms": "Pierre",
+   "nom": "Bourreau",
+   "metier": "laboureur",
+   "note": "L’acte de décès de son fils Jean le nomme. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray.",
+   "sources": [
+    {
+     "nom": "Acte de décès, Arthon, 29 juillet 1817, image 7, n°24 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    }
+   ],
+   "preuve": "recoupe"
+  },
+  {
+   "sosa": 501,
+   "prenoms": "Jeanne",
+   "nom": "Bouteau",
+   "note": "L’acte de décès de son fils Jean la nomme. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray.",
+   "sources": [
+    {
+     "nom": "Acte de décès, Arthon, 29 juillet 1817, image 7, n°24 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    }
+   ],
+   "preuve": "recoupe"
+  },
+  {
+   "sosa": 502,
+   "prenoms": "Julien",
+   "nom": "Mellerin",
+   "deces": "avant 1828",
+   "metier": "laboureur",
+   "note": "L’acte de décès de sa fille Jeanne le nomme. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray.",
+   "sources": [
+    {
+     "nom": "Acte de décès, Arthon, 1er janvier 1828, image 2, n°1 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    }
+   ],
+   "preuve": "recoupe"
+  },
+  {
+   "sosa": 503,
+   "prenoms": "Marie",
+   "nom": "Letoux",
+   "deces": "avant 1828",
+   "note": "L’acte de décès de sa fille Jeanne la nomme. Son nom se lit mal : Letoux ou Leroux. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray.",
+   "sources": [
+    {
+     "nom": "Acte de décès, Arthon, 1er janvier 1828, image 2, n°1 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    }
+   ],
+   "preuve": "recoupe"
+  },
+  {
+   "sosa": 504,
+   "prenoms": "Mathurin",
+   "nom": "Bichon",
+   "deces": "avant 1812",
+   "note": "L’acte de décès de son fils Joseph le nomme. Cette branche n’est sans doute pas la bonne : elle ne tient que si la mère de Jeanne est Marie Modeste Leray. Voir Anne Bichon.",
+   "sources": [
+    {
+     "nom": "Acte de décès, Saint-Père-en-Retz, 25 janvier 1812, image 2, n°6 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    }
+   ],
+   "preuve": "recoupe"
+  },
+  {
+   "sosa": 505,
+   "prenoms": "Marie",
+   "nom": "Mellerin",
+   "deces": "avant 1812",
+   "note": "L’acte de décès de son fils Joseph la nomme. Cette branche n’est sans doute pas la bonne : elle ne tient que si la mère de Jeanne est Marie Modeste Leray. Voir Anne Bichon.",
+   "sources": [
+    {
+     "nom": "Acte de décès, Saint-Père-en-Retz, 25 janvier 1812, image 2, n°6 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    }
+   ],
+   "preuve": "recoupe"
+  },
+  {
+   "sosa": 506,
+   "prenoms": "Jean",
+   "nom": "Leclève",
+   "deces": "avant 1816",
+   "metier": "laboureur",
+   "note": "L’acte de décès de sa fille Magdeleine le nomme. Cette branche n’est sans doute pas la bonne : elle ne tient que si la mère de Jeanne est Marie Modeste Leray. Voir Anne Bichon.",
+   "sources": [
+    {
+     "nom": "Acte de décès, Saint-Père-en-Retz, 28 février 1816, image 6, n°19 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    }
+   ],
+   "preuve": "recoupe"
+  },
+  {
+   "sosa": 507,
+   "prenoms": "Catherine",
+   "nom": "Morice",
+   "note": "L’acte de décès de sa fille Magdeleine la nomme. Son nom se lit mal. Cette branche n’est sans doute pas la bonne : elle ne tient que si la mère de Jeanne est Marie Modeste Leray. Voir Anne Bichon.",
+   "sources": [
+    {
+     "nom": "Acte de décès, Saint-Père-en-Retz, 28 février 1816, image 6, n°19 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    }
+   ],
+   "preuve": "recoupe"
+  },
+  {
+   "sosa": 508,
+   "prenoms": "Joachim",
+   "nom": "Hamon",
+   "deces": "avant 1848",
+   "note": "L’acte de décès de son fils Pierre le nomme. Cette branche n’est sans doute pas la bonne : elle ne tient que si la mère de Jeanne est Marie Modeste Leray. Voir Anne Bichon.",
+   "sources": [
+    {
+     "nom": "Acte de décès, Saint-Père-en-Retz, 6 juin 1848, image 9, n°50 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    }
+   ],
+   "preuve": "recoupe"
+  },
+  {
+   "sosa": 509,
+   "prenoms": "Anne",
+   "nom": "Leclève",
+   "deces": "avant 1848",
+   "note": "L’acte de décès de son fils Pierre la nomme. Cette branche n’est sans doute pas la bonne : elle ne tient que si la mère de Jeanne est Marie Modeste Leray. Voir Anne Bichon.",
+   "sources": [
+    {
+     "nom": "Acte de décès, Saint-Père-en-Retz, 6 juin 1848, image 9, n°50 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    }
+   ],
+   "preuve": "recoupe"
+  },
+  {
+   "sosa": 510,
+   "prenoms": "Jean",
+   "nom": "Bouyer",
+   "deces": "avant 1849",
+   "note": "L’acte de décès de sa fille Jeanne le nomme. Cette branche n’est sans doute pas la bonne : elle ne tient que si la mère de Jeanne est Marie Modeste Leray. Voir Anne Bichon.",
+   "sources": [
+    {
+     "nom": "Acte de décès, Saint-Père-en-Retz, 17 avril 1849, image 5, n°30 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    }
+   ],
+   "preuve": "recoupe"
+  },
+  {
+   "sosa": 511,
+   "prenoms": "Jeanne",
+   "nom": "Ardois",
+   "note": "L’acte de décès de sa fille Jeanne la nomme. Cette branche n’est sans doute pas la bonne : elle ne tient que si la mère de Jeanne est Marie Modeste Leray. Voir Anne Bichon.",
+   "sources": [
+    {
+     "nom": "Acte de décès, Saint-Père-en-Retz, 17 avril 1849, image 5, n°30 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    }
+   ],
+   "preuve": "recoupe"
   },
   {
    "sosa": 768,
