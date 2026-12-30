@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-29",
+ "mis_a_jour": "2026-12-30",
  "personnes": [
   {
    "sosa": 1,
@@ -4855,13 +4855,17 @@
     {
      "nom": "Acte de baptême de Louise Le Goff, Malansac, 24 août 1758 (archives du Morbihan)",
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882252c093/daogrp/0/59"
+    },
+    {
+     "nom": "Acte de baptême de Françoise Gaudin, Malansac, 1er novembre 1755 (archives du Morbihan)",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488224ac42b/daogrp/0/309"
     }
    ],
    "preuve": "releve",
    "prenoms": "Louise",
    "nom": "Dugué",
    "bref": "Mère de Mathurin Le Goff",
-   "note": "À Malansac, elle a une fille, Louise, en août 1758, puis Mathurin en février 1760. En 1783, elle est à Plémet : elle y perd une fille et y a un fils, à quatre semaines d’écart."
+   "note": "Le 1er novembre 1755, une Louise Dugué est marraine de la fille de sabotiers du parc de Bodélio, à Malansac. C’est sans doute elle : c’est là qu’elle vit avec Pierre en 1760. À Malansac, elle a une fille, Louise, en août 1758, puis Mathurin en février 1760. En 1783, elle est à Plémet : elle y perd une fille et y a un fils, à quatre semaines d’écart."
   },
   {
    "sosa": 258,
@@ -8399,7 +8403,7 @@
   {
    "titre": "Les Le Goff à Malansac",
    "sosa": 256,
-   "texte": "Le baptême de Mathurin est retrouvé à Malansac, le 3 février 1760. Celui de son frère Joseph, vers 1763, reste à lire, comme le mariage de leurs parents : il n’est pas dans les pages lues de 1756 à 1759. La famille vient peut-être de Lanouée. En 1759, Claude Le Goff, fils de Charles Le Goff et de Jeanne Nicolle, de Lanouée, se marie à Malansac devant son frère Pierre. Si ce Pierre est le père de Mathurin, Charles et Jeanne sont ses grands-parents."
+   "texte": "Le baptême de Mathurin est retrouvé à Malansac, le 3 février 1760. Celui de son frère Joseph n’y est pas entre janvier 1762 et le début de juin 1763, alors qu’il a trente ans en mai 1793 : il est peut-être né un peu plus tôt, ou dans une autre paroisse. Le mariage de leurs parents n’est pas dans les pages lues de 1756 à 1759, ni entre le 17 octobre et le 18 décembre 1755. Le début de 1755 et les années d’avant restent à lire. La famille vient peut-être de Lanouée. En 1759, Claude Le Goff, fils de Charles Le Goff et de Jeanne Nicolle, de Lanouée, se marie à Malansac devant son frère Pierre. Si ce Pierre est le père de Mathurin, Charles et Jeanne sont ses grands-parents."
   },
   {
    "titre": "Lire les actes que le relevé résume",
