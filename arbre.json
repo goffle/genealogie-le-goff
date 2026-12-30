@@ -1668,8 +1668,16 @@
    "prenoms": "Marie Rose",
    "nom": "Hervé",
    "deces": "avant mars 1887",
-   "note": "Le relevé de son mariage lui donne vingt-neuf ans, la dit de Gaël et nomme ses parents. Elle a son fils Mathurin à Plumaugat en 1862. Elle meurt avant son mari.",
+   "note": "Elle naît à une heure du matin au Faux, à Gaël. Son père est fermier. C’est la seule Marie Rose Hervé née à Gaël de 1823 à 1832. Le relevé de son mariage lui donne vingt-neuf ans et la dit de Gaël. Elle a son fils Mathurin à Plumaugat en 1862. Elle meurt avant son mari.",
    "sources": [
+    {
+     "nom": "Acte de naissance, Gaël, 18 avril 1829, n°51, vue 13 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240163&idfic=282113&ref=240163&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Table des naissances, Gaël, 1823-1832, vue 8 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=486598&idfic=583118&ref=486598&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
     {
      "nom": "Fiche militaire, classe 1882, matricule 300 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=THOPDESC_573034&idfic=836148&ref=573034&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
@@ -1689,7 +1697,7 @@
    ],
    "preuve": "releve",
    "bref": "Mère de Mathurin Bouillet",
-   "naissance": "vers 1829",
+   "naissance": "18 avril 1829",
    "lieu_naissance": "Gaël, Ille-et-Vilaine"
   },
   {
@@ -2881,28 +2889,60 @@
    "sosa": 114,
    "sources": [
     {
-     "nom": "Mariage d’Aimé Bouillet et Marie Rose Hervé, Plumaugat, 26 octobre 1858 (relevé Généarmor)",
-     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/775151"
-    }
-   ],
-   "preuve": "releve",
-   "prenoms": "Louis",
-   "nom": "Hervé",
-   "bref": "Père de Marie Rose Hervé"
-  },
-  {
-   "sosa": 115,
-   "sources": [
+     "nom": "Acte de mariage, Gaël, 28 juin 1821, vue 23 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240155&idfic=282105&ref=240155&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de naissance, Gaël, 18 avril 1829, n°51, vue 13 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240163&idfic=282113&ref=240163&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de décès de Jean Hervé, Gaël, 15 janvier 1821, vue 3 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240155&idfic=282105&ref=240155&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
     {
      "nom": "Mariage d’Aimé Bouillet et Marie Rose Hervé, Plumaugat, 26 octobre 1858 (relevé Généarmor)",
      "url": "https://genearmor.cotesdarmor.fr/mariage/personne/775151"
     }
    ],
    "preuve": "releve",
-   "prenoms": "Marie Rose",
-   "nom": "Lévy",
-   "bref": "Mère de Marie Rose Hervé",
-   "note": "Le relevé écrit Lévy en 1858. En 1867, à Plumaugat, une Anne Marie Hervé se marie, fille de Jeanne Rose « Levit » : c’est peut-être la même femme."
+   "prenoms": "Louis François",
+   "nom": "Hervé",
+   "bref": "Fermier au Faux, à Gaël",
+   "naissance": "19 septembre 1795",
+   "lieu_naissance": "Loscouët-sur-Meu, Côtes-d’Armor",
+   "mariage": "28 juin 1821 à Gaël, Ille-et-Vilaine",
+   "metier": "laboureur, puis fermier",
+   "note": "Il naît le troisième jour complémentaire de l’an 3, d’après son acte de mariage. Il a onze ans quand sa mère meurt. En janvier 1821, il déclare la mort de son père. Il ne sait pas signer. Le lien passe par le relevé du mariage de Marie Rose, en 1858 : il la dit de Gaël et nomme son père."
+  },
+  {
+   "sosa": 115,
+   "sources": [
+    {
+     "nom": "Acte de naissance, Gaël, 10 messidor an 7 (28 juin 1799), vue 40 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240151&idfic=282101&ref=240151&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de mariage, Gaël, 28 juin 1821, vue 23 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240155&idfic=282105&ref=240155&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de naissance, Gaël, 18 avril 1829, n°51, vue 13 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240163&idfic=282113&ref=240163&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage d’Aimé Bouillet et Marie Rose Hervé, Plumaugat, 26 octobre 1858 (relevé Généarmor)",
+     "url": "https://genearmor.cotesdarmor.fr/mariage/personne/775151"
+    }
+   ],
+   "preuve": "releve",
+   "prenoms": "Rose Jeanne",
+   "nom": "Levit",
+   "bref": "Fille du meunier du Faux, à Gaël",
+   "note": "Elle se marie le jour de ses vingt-deux ans. Ses actes de naissance et de mariage écrivent Rose Jeanne Levit. L’acte de naissance de sa fille, en 1829, écrit Jeanne Rose Levite. Le relevé du mariage de sa fille, en 1858, écrit Marie Rose Lévy : les trois actes de Gaël disent autre chose. En 1867, à Plumaugat, une Anne Marie Hervé se marie, fille de Jeanne Rose « Levit » : c’est sans doute une autre de ses filles. Le lien passe par le relevé du mariage de Marie Rose, en 1858 : il la dit de Gaël et nomme son père.",
+   "naissance": "28 juin 1799",
+   "lieu_naissance": "Gaël, Ille-et-Vilaine",
+   "mariage": "28 juin 1821 à Gaël, Ille-et-Vilaine"
   },
   {
    "sosa": 116,
@@ -4489,6 +4529,87 @@
    "preuve": "releve",
    "bref": "Cultivatrice à la Ménais, à Saint-Méen",
    "mariage": "14 novembre 1775 à Saint-Méen-le-Grand, Ille-et-Vilaine"
+  },
+  {
+   "sosa": 228,
+   "prenoms": "Jean",
+   "nom": "Hervé",
+   "naissance": "3 octobre 1767",
+   "lieu_naissance": "Plumaugat, Côtes-d’Armor",
+   "deces": "14 janvier 1821",
+   "lieu_deces": "Gaël, Ille-et-Vilaine",
+   "metier": "laboureur",
+   "bref": "Marié trois fois",
+   "note": "Il vit d’abord à Loscouët-sur-Meu, puis au Faux, à Gaël. Sa première femme, Jeanne Guillois, meurt en 1806. La deuxième, Marie Deslandes, meurt à Gaël le 25 avril 1817. Il épouse Justine Le Lièvre le 29 janvier 1819 et meurt deux ans plus tard, à cinquante-trois ans. Le lien passe par le relevé du mariage de Marie Rose, en 1858 : il la dit de Gaël et nomme son père.",
+   "sources": [
+    {
+     "nom": "Acte de décès de Jean Hervé, Gaël, 15 janvier 1821, vue 3 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240155&idfic=282105&ref=240155&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de remariage de Jean Hervé, Gaël, 29 janvier 1819, vue 5 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=239817&idfic=281767&ref=239817&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de mariage, Gaël, 28 juin 1821, vue 23 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240155&idfic=282105&ref=240155&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "releve"
+  },
+  {
+   "sosa": 229,
+   "prenoms": "Jeanne",
+   "nom": "Guillois",
+   "deces": "27 septembre 1806",
+   "lieu_deces": "Loscouët-sur-Meu, Côtes-d’Armor",
+   "bref": "Première femme de Jean Hervé",
+   "note": "L’acte de mariage de son fils date sa mort. Le lien passe par le relevé du mariage de Marie Rose, en 1858 : il la dit de Gaël et nomme son père.",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Gaël, 28 juin 1821, vue 23 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240155&idfic=282105&ref=240155&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "releve"
+  },
+  {
+   "sosa": 230,
+   "prenoms": "Jean",
+   "nom": "Levit",
+   "naissance": "vers 1744",
+   "metier": "meunier",
+   "bref": "Meunier du moulin du Faux, à Gaël",
+   "note": "En 1821, il a soixante-dix-sept ans et assiste au mariage de sa fille. Un autre Jean Levite, meunier au Faux, quarante ans, est témoin en 1829. Le lien passe par le relevé du mariage de Marie Rose, en 1858 : il la dit de Gaël et nomme son père.",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Gaël, 28 juin 1821, vue 23 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240155&idfic=282105&ref=240155&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de naissance, Gaël, 10 messidor an 7 (28 juin 1799), vue 40 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240151&idfic=282101&ref=240151&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "releve"
+  },
+  {
+   "sosa": 231,
+   "prenoms": "Catherine",
+   "nom": "Levacher",
+   "bref": "Femme du meunier du Faux",
+   "note": "Elle a sa fille Rose Jeanne à Gaël en 1799. Le lien passe par le relevé du mariage de Marie Rose, en 1858 : il la dit de Gaël et nomme son père.",
+   "sources": [
+    {
+     "nom": "Acte de naissance, Gaël, 10 messidor an 7 (28 juin 1799), vue 40 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240151&idfic=282101&ref=240151&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de mariage, Gaël, 28 juin 1821, vue 23 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240155&idfic=282105&ref=240155&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "releve"
   },
   {
    "sosa": 232,
@@ -6133,6 +6254,46 @@
    "preuve": "releve",
    "bref": "Mère de Marie Christine Camus",
    "deces": "avant septembre 1775"
+  },
+  {
+   "sosa": 456,
+   "prenoms": "Georges",
+   "nom": "Hervé",
+   "deces": "22 mars 1807",
+   "lieu_deces": "Plumaugat, Côtes-d’Armor",
+   "metier": "laboureur",
+   "bref": "Laboureur à Plumaugat",
+   "note": "Un acte de mariage de son fils date sa mort. Le lien passe par le relevé du mariage de Marie Rose, en 1858 : il la dit de Gaël et nomme son père.",
+   "sources": [
+    {
+     "nom": "Acte de remariage de Jean Hervé, Gaël, 29 janvier 1819, vue 5 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=239817&idfic=281767&ref=239817&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de décès de Jean Hervé, Gaël, 15 janvier 1821, vue 3 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240155&idfic=282105&ref=240155&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "releve"
+  },
+  {
+   "sosa": 457,
+   "prenoms": "Jeanne",
+   "nom": "Duval",
+   "deces": "après janvier 1819",
+   "bref": "Elle vit à la Fontaine aux Porchais, à Plumaugat",
+   "note": "Elle y habite encore quand son fils se remarie, en 1819. Le lien passe par le relevé du mariage de Marie Rose, en 1858 : il la dit de Gaël et nomme son père.",
+   "sources": [
+    {
+     "nom": "Acte de remariage de Jean Hervé, Gaël, 29 janvier 1819, vue 5 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=239817&idfic=281767&ref=239817&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de décès de Jean Hervé, Gaël, 15 janvier 1821, vue 3 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240155&idfic=282105&ref=240155&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "releve"
   },
   {
    "sosa": 466,
@@ -13026,6 +13187,14 @@
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5639a1125916d566/daogrp/0/275"
   },
   {
+   "date": "28 juin 1799",
+   "titre": "Naissance de Rose Jeanne Levit",
+   "commune": "Gaël",
+   "dit": "Vue 40, page de gauche. L’acte est daté du 10 messidor an 7. Rose Jeanne naît le jour même, au moulin. Son père Jean Levit est meunier, sa mère est Catherine Levacher. Archives départementales d’Ille-et-Vilaine, 10 NUM 35117 377.",
+   "fichier": "actes/1799-naissance-rose-jeanne-levit-gael.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240151&idfic=282101&ref=240151&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
    "date": "23 février 1801",
    "titre": "Naissance de Jean Bouillet",
    "commune": "Le Crouais",
@@ -13138,6 +13307,14 @@
    "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265515&idfic=307600&ref=265515&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
   },
   {
+   "date": "28 juin 1821",
+   "titre": "Mariage de Louis Hervé et Rose Jeanne Levit",
+   "commune": "Gaël",
+   "dit": "Vue 23, page de gauche : le milieu de l’acte. Louis a vingt-cinq ans et a perdu ses parents, Jean Hervé et Jeanne Guillois. Rose Jeanne a vingt-deux ans. Elle est la fille de Jean Levit, meunier, et de Catherine Levacher. Archives départementales d’Ille-et-Vilaine, 10 NUM 35117 381.",
+   "fichier": "actes/1821-mariage-herve-levit-gael.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240155&idfic=282105&ref=240155&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
    "date": "3 novembre 1821",
    "titre": "Décès de François Brard",
    "commune": "Saint-Méen-le-Grand",
@@ -13192,6 +13369,14 @@
    "dit": "Sur la page de gauche, n°14. Joseph a vingt-deux ans et ses parents sont morts. Marie Françoise a vingt ans, ses parents sont là. Joseph et son beau-père signent, pas elle.",
    "fichier": "actes/1829-mariage-joseph-androuet-marie-francoise-gastard-brignac.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a40418d74f/daogrp/0/69"
+  },
+  {
+   "date": "18 avril 1829",
+   "titre": "Naissance de Marie Rose Hervé",
+   "commune": "Gaël",
+   "dit": "Vue 13, en bas de la page de gauche, n°51. Marie Rose naît à une heure du matin au Faux. Son père Louis François, fermier, a trente-quatre ans. Sa mère est Jeanne Rose Levite, vingt-neuf ans. La fin de l’acte est en haut de la page de droite. Archives départementales d’Ille-et-Vilaine, 10 NUM 35117 389.",
+   "fichier": "actes/1829-naissance-marie-rose-herve-gael.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240163&idfic=282113&ref=240163&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
   },
   {
    "date": "15 mars 1830",
