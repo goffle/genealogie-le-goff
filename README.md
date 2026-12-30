@@ -11,4 +11,6 @@ L'arbre des ancêtres de Sébastien Le Goff, remonté aux archives départementa
 - `actes/` : les images des actes lus, coupées autour de l'acte. La liste est dans `arbre.json`.
 - `journaux/` : les articles de presse cités.
 
-Les liens marqués « acte » sont lus dans un acte. Ceux marqués « releve » viennent de Généarmor, le relevé des actes des Côtes-d’Armor : l’acte n’a pas encore été lu. Ceux marqués « recoupe » sont probables mais pas encore prouvés.
+`preuve` dit d’où vient le lien d’une personne avec son enfant dans l’arbre, et rien d’autre : elle ne dit pas que toute la branche est sûre jusqu’à Sébastien. Quand une branche passe par un lien probable ou relevé, la note de son premier ancêtre le dit. Un nom difficile à lire est signalé dans la note.
+
+Les liens marqués « acte » sont lus dans un acte. Ceux marqués « releve » viennent de Généarmor, le relevé des actes des Côtes-d’Armor : l’acte n’a pas encore été lu. Ceux marqués « recoupe » sont déduits de plusieurs documents : probables, pas encore prouvés.

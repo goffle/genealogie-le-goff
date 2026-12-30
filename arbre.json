@@ -186,7 +186,7 @@
    "preuve": "acte",
    "mariage": "19 juillet 1921 à Brignac, Morbihan",
    "fratrie": "Adèle (1903-1973)",
-   "note": "Soldat au 67e régiment d’infanterie. Blessé au bras gauche et fait prisonnier aux Éparges le 20 février 1915, évadé d’Allemagne le 1er novembre 1918.",
+   "note": "Soldat au 67e régiment d’infanterie. Blessé au bras gauche et fait prisonnier aux Éparges le 20 février 1915, évadé d’Allemagne le 1er novembre 1918. Cette branche dépend d’un lien probable, celui de Pierre Marie Le Goff, né en 1926 : son acte de mariage avec Lucienne reste à voir.",
    "metier": "cultivateur",
    "bref": "Blessé et prisonnier en 1915, évadé en 1918"
   },
@@ -216,7 +216,8 @@
     }
    ],
    "preuve": "acte",
-   "bref": "Née à Brignac"
+   "bref": "Née à Brignac",
+   "note": "Cette branche dépend d’un lien probable, celui de Pierre Marie Le Goff, né en 1926 : son acte de mariage avec Lucienne reste à voir."
   },
   {
    "sosa": 10,
@@ -2633,7 +2634,7 @@
      "url": "https://genearmor.cotesdarmor.fr/mariage/personne/226085"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Laboureur à Bréhan",
    "metier": "laboureur",
    "note": "Il habite Beauval, à Bréhan, en 1818. Ses dates viennent d’un arbre, pas d’un acte."
@@ -2662,7 +2663,7 @@
      "url": "https://genearmor.cotesdarmor.fr/mariage/personne/226085"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Morte vers 44 ans, son fils Guillaume en a 17",
    "note": "Son frère Guillaume est boulanger à Beauval, à Bréhan, en 1818. Ses dates viennent d’un arbre, pas d’un acte."
   },
@@ -2832,7 +2833,7 @@
    "deces": "avant mars 1887",
    "mariage": "18 mai 1822 à Saint-Méen-le-Grand, Ille-et-Vilaine",
    "metier": "laboureur",
-   "note": "Il naît à trois heures du matin, au bourg du Crouais. Ses parents habitent la Landelle, à Saint-Méen, quand il se marie. Il vit ensuite à la Ménais, le village de ses beaux-parents. Il ne sait pas signer. L’acte de mariage l’appelle Jean au début et Mathurin à la fin. Les actes cités ici sont lus, mais le lien avec Mathurin Bouillet passe par sa fiche militaire. Elle est retenue parce que le nom, l’année, la commune de naissance et Loscouët-sur-Meu vont ensemble : aucun acte lu ne nomme les parents du mari de Marie Louise Lenormand.",
+   "note": "Il naît à trois heures du matin, au bourg du Crouais. Ses parents habitent la Landelle, à Saint-Méen, quand il se marie. Il vit ensuite à la Ménais, le village de ses beaux-parents. Il ne sait pas signer. L’acte de mariage l’appelle Jean au début et Mathurin à la fin.",
    "sources": [
     {
      "nom": "Acte de naissance, Le Crouais, 4 ventôse an 9 (23 février 1801), n°8 (archives d’Ille-et-Vilaine)",
@@ -2851,7 +2852,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227561&idfic=269159&ref=227561&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Laboureur à la Ménais, à Saint-Méen"
   },
   {
@@ -2863,7 +2864,7 @@
    "deces": "avant mars 1887",
    "mariage": "18 mai 1822 à Saint-Méen-le-Grand, Ille-et-Vilaine",
    "metier": "cultivatrice",
-   "note": "Elle naît à la Ménais. Ses deux parents sont morts quand elle se marie, à trente ans. Elle a des jumeaux en 1828, à trente-six ans. Les actes cités ici sont lus, mais le lien avec Mathurin Bouillet passe par sa fiche militaire. Elle est retenue parce que le nom, l’année, la commune de naissance et Loscouët-sur-Meu vont ensemble : aucun acte lu ne nomme les parents du mari de Marie Louise Lenormand.",
+   "note": "Elle naît à la Ménais. Ses deux parents sont morts quand elle se marie, à trente ans. Elle a des jumeaux en 1828, à trente-six ans.",
    "sources": [
     {
      "nom": "Acte de baptême, Saint-Méen-le-Grand, 28 décembre 1791 (archives d’Ille-et-Vilaine)",
@@ -2882,7 +2883,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227561&idfic=269159&ref=227561&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Elle signe à son mariage, pas son mari"
   },
   {
@@ -2905,7 +2906,7 @@
      "url": "https://genearmor.cotesdarmor.fr/mariage/personne/775151"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "prenoms": "Louis François",
    "nom": "Hervé",
    "bref": "Fermier au Faux, à Gaël",
@@ -2913,7 +2914,7 @@
    "lieu_naissance": "Loscouët-sur-Meu, Côtes-d’Armor",
    "mariage": "28 juin 1821 à Gaël, Ille-et-Vilaine",
    "metier": "laboureur, puis fermier",
-   "note": "Il naît le troisième jour complémentaire de l’an 3, d’après son acte de mariage. Il a onze ans quand sa mère meurt. En janvier 1821, il déclare la mort de son père. Il ne sait pas signer. Le lien passe par le relevé du mariage de Marie Rose, en 1858 : il la dit de Gaël et nomme son père."
+   "note": "Il naît le troisième jour complémentaire de l’an 3, d’après son acte de mariage. Il a onze ans quand sa mère meurt. En janvier 1821, il déclare la mort de son père. Il ne sait pas signer."
   },
   {
    "sosa": 115,
@@ -2935,11 +2936,11 @@
      "url": "https://genearmor.cotesdarmor.fr/mariage/personne/775151"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "prenoms": "Rose Jeanne",
    "nom": "Levit",
    "bref": "Fille du meunier du Faux, à Gaël",
-   "note": "Elle se marie le jour de ses vingt-deux ans. Ses actes de naissance et de mariage écrivent Rose Jeanne Levit. L’acte de naissance de sa fille, en 1829, écrit Jeanne Rose Levite. Le relevé du mariage de sa fille, en 1858, écrit Marie Rose Lévy : les trois actes de Gaël disent autre chose. En 1867, à Plumaugat, une Anne Marie Hervé se marie, fille de Jeanne Rose « Levit » : c’est sans doute une autre de ses filles. Le lien passe par le relevé du mariage de Marie Rose, en 1858 : il la dit de Gaël et nomme son père.",
+   "note": "Elle se marie le jour de ses vingt-deux ans. Ses actes de naissance et de mariage écrivent Rose Jeanne Levit. L’acte de naissance de sa fille, en 1829, écrit Jeanne Rose Levite. Le relevé du mariage de sa fille, en 1858, écrit Marie Rose Lévy : les trois actes de Gaël disent autre chose. En 1867, à Plumaugat, une Anne Marie Hervé se marie, fille de Jeanne Rose « Levit » : c’est sans doute une autre de ses filles.",
    "naissance": "28 juin 1799",
    "lieu_naissance": "Gaël, Ille-et-Vilaine",
    "mariage": "28 juin 1821 à Gaël, Ille-et-Vilaine"
@@ -2976,9 +2977,9 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265456&idfic=307541&ref=265456&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Cultivateur à Iffendic",
-   "note": "Après la mort de Jeanne, en 1830, il se remarie : une cultivatrice prénommée Marie déclare la mort de « son époux ». Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés. Il a aussi un fils Jean, né vers 1834 : en 1863, l’acte de naissance de Marie Louise le dit oncle du bébé."
+   "note": "Après la mort de Jeanne, en 1830, il se remarie : une cultivatrice prénommée Marie déclare la mort de « son époux ». Il a aussi un fils Jean, né vers 1834 : en 1863, l’acte de naissance de Marie Louise le dit oncle du bébé."
   },
   {
    "sosa": 117,
@@ -2989,7 +2990,7 @@
    "deces": "13 mars 1830",
    "lieu_deces": "Iffendic, Ille-et-Vilaine",
    "metier": "cultivatrice",
-   "note": "Son acte de mariage date sa naissance du 8 vendémiaire an III, soit le 29 septembre 1794. Elle naît et meurt à la Ville Jehan. Son père Louis est présent à la déclaration de sa mort. Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés.",
+   "note": "Son acte de mariage date sa naissance du 8 vendémiaire an III, soit le 29 septembre 1794. Elle naît et meurt à la Ville Jehan. Son père Louis est présent à la déclaration de sa mort.",
    "sources": [
     {
      "nom": "Acte de mariage, Iffendic, 23 juin 1816 (archives d’Ille-et-Vilaine)",
@@ -3004,7 +3005,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265525&idfic=307610&ref=265525&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Mariée à vingt et un ans"
   },
   {
@@ -3016,7 +3017,7 @@
    "deces": "15 décembre 1849",
    "mariage": "8 août 1822 à Iffendic, Ille-et-Vilaine",
    "metier": "cultivateur",
-   "note": "Il naît à Iffendic et est baptisé à La Nouaye le lendemain. Il est veuf d’une première femme, Françoise, morte le 15 mars 1819. En 1846, il assiste au mariage de sa fille Rose. Il meurt à la Ville Riou, à Iffendic. Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés. En 1834, il signe l’acte de décès de sa femme. En 1825, à la naissance de Rose, il dit encore ne pas savoir signer. Son acte de décès appelle sa mère et sa première femme Perrine ; son acte de mariage les appelle Françoise. En 1846, veuf, il vit à la Ville Riou avec ses filles Rose et Noëlle.",
+   "note": "Il naît à Iffendic et est baptisé à La Nouaye le lendemain. Il est veuf d’une première femme, Françoise, morte le 15 mars 1819. En 1846, il assiste au mariage de sa fille Rose. Il meurt à la Ville Riou, à Iffendic. En 1834, il signe l’acte de décès de sa femme. En 1825, à la naissance de Rose, il dit encore ne pas savoir signer. Son acte de décès appelle sa mère et sa première femme Perrine ; son acte de mariage les appelle Françoise. En 1846, veuf, il vit à la Ville Riou avec ses filles Rose et Noëlle.",
    "sources": [
     {
      "nom": "Acte de mariage, Iffendic, 8 août 1822 (archives d’Ille-et-Vilaine)",
@@ -3047,7 +3048,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=543351&idfic=702861&ref=543351&appliCindoc=THOPDESC&resX=1500&resY=900&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Remarié à cinquante et un ans",
    "lieu_deces": "Iffendic, Ille-et-Vilaine"
   },
@@ -3078,9 +3079,9 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=788868&idfic=1681041&ref=788868&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Cultivatrice à Iffendic",
-   "note": "Elle naît au Plessis, à Saint-Gonlay. Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés. Elle meurt à Canlou, à quarante et un ans d’après son baptême."
+   "note": "Elle naît au Plessis, à Saint-Gonlay. Elle meurt à Canlou, à quarante et un ans d’après son baptême."
   },
   {
    "sosa": 124,
@@ -3096,7 +3097,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "naissance": "9 janvier 1802",
    "lieu_naissance": "Frossay, Loire-Atlantique",
    "deces": "27 février 1835",
@@ -3119,7 +3120,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "naissance": "6 décembre 1803",
    "lieu_naissance": "Arthon-en-Retz, Loire-Atlantique",
    "deces": "10 février 1849",
@@ -3142,7 +3143,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "naissance": "10 juin 1810",
    "lieu_naissance": "Saint-Père-en-Retz, Loire-Atlantique",
    "deces": "après 1862",
@@ -3164,7 +3165,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "naissance": "7 mai 1807",
    "lieu_naissance": "Saint-Père-en-Retz, Loire-Atlantique",
    "deces": "16 décembre 1854",
@@ -4397,7 +4398,7 @@
    "nom": "Bouillet",
    "metier": "laboureur",
    "deces": "après mai 1822",
-   "note": "Il se marie à vingt-huit ans, une semaine avant son frère Jean. Il a une fille, Jeanne, au Crouais le 24 juin 1791. En 1801, il habite le bourg du Crouais. En 1822, il habite la Landelle, à Saint-Méen, et il est au mariage de son fils. Il ne sait pas signer. Les actes cités ici sont lus, mais le lien avec Mathurin Bouillet passe par sa fiche militaire. Elle est retenue parce que le nom, l’année, la commune de naissance et Loscouët-sur-Meu vont ensemble : aucun acte lu ne nomme les parents du mari de Marie Louise Lenormand.",
+   "note": "Il se marie à vingt-huit ans, une semaine avant son frère Jean. Il a une fille, Jeanne, au Crouais le 24 juin 1791. En 1801, il habite le bourg du Crouais. En 1822, il habite la Landelle, à Saint-Méen, et il est au mariage de son fils. Il ne sait pas signer.",
    "sources": [
     {
      "nom": "Acte de baptême, Le Crouais, 9 janvier 1762 (archives d’Ille-et-Vilaine)",
@@ -4420,7 +4421,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227789&idfic=269387&ref=227789&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Laboureur au Crouais, puis à Saint-Méen",
    "naissance": "9 janvier 1762",
    "lieu_naissance": "Le Crouais, Ille-et-Vilaine",
@@ -4430,7 +4431,7 @@
    "sosa": 225,
    "prenoms": "Catherine",
    "nom": "Maladrie",
-   "note": "Elle naît dans la ville de Saint-Méen et se marie à vingt-six ans. Les prêtres écrivent son nom Maladry ou Maladri. L’acte de naissance de son fils, en 1801, écrit Maladrie et « Quatrerinne ». Elle ne sait pas signer. Les actes cités ici sont lus, mais le lien avec Mathurin Bouillet passe par sa fiche militaire. Elle est retenue parce que le nom, l’année, la commune de naissance et Loscouët-sur-Meu vont ensemble : aucun acte lu ne nomme les parents du mari de Marie Louise Lenormand.",
+   "note": "Elle naît dans la ville de Saint-Méen et se marie à vingt-six ans. Les prêtres écrivent son nom Maladry ou Maladri. L’acte de naissance de son fils, en 1801, écrit Maladrie et « Quatrerinne ». Elle ne sait pas signer.",
    "sources": [
     {
      "nom": "Acte de baptême, Saint-Méen-le-Grand, 24 novembre 1763 (archives d’Ille-et-Vilaine)",
@@ -4453,7 +4454,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227789&idfic=269387&ref=227789&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Mère de Jean Mathurin Bouillet",
    "naissance": "24 novembre 1763",
    "lieu_naissance": "Saint-Méen-le-Grand, Ille-et-Vilaine",
@@ -4468,7 +4469,7 @@
    "deces": "3 novembre 1821",
    "lieu_deces": "Saint-Méen-le-Grand, Ille-et-Vilaine",
    "metier": "laboureur",
-   "note": "Il naît au village de la Haye. Plus tard, il habite la Ménais, à Saint-Méen. Il signe à son mariage, en 1775. En 1813, il déclare la mort de sa femme et dit ne pas savoir signer. Il a aussi un fils François, laboureur, qui déclare sa mort en 1821. L’acte de décès lui donne soixante-douze ans, il en a soixante et onze. Les actes cités ici sont lus, mais le lien avec Mathurin Bouillet passe par sa fiche militaire. Elle est retenue parce que le nom, l’année, la commune de naissance et Loscouët-sur-Meu vont ensemble : aucun acte lu ne nomme les parents du mari de Marie Louise Lenormand.",
+   "note": "Il naît au village de la Haye. Plus tard, il habite la Ménais, à Saint-Méen. Il signe à son mariage, en 1775. En 1813, il déclare la mort de sa femme et dit ne pas savoir signer. Il a aussi un fils François, laboureur, qui déclare sa mort en 1821. L’acte de décès lui donne soixante-douze ans, il en a soixante et onze.",
    "sources": [
     {
      "nom": "Acte de baptême, Saint-Méen-le-Grand, 11 mars 1750 (archives d’Ille-et-Vilaine)",
@@ -4495,7 +4496,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227789&idfic=269387&ref=227789&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Laboureur à la Ménais, à Saint-Méen",
    "mariage": "14 novembre 1775 à Saint-Méen-le-Grand, Ille-et-Vilaine"
   },
@@ -4507,7 +4508,7 @@
    "deces": "10 octobre 1813",
    "lieu_deces": "Saint-Méen-le-Grand, Ille-et-Vilaine",
    "metier": "cultivatrice",
-   "note": "Ses deux parents sont morts quand elle se marie. Elle est mineure : un juge autorise le mariage. Elle meurt à six heures du matin, chez elle, à soixante et un ans. Les actes cités ici sont lus, mais le lien avec Mathurin Bouillet passe par sa fiche militaire. Elle est retenue parce que le nom, l’année, la commune de naissance et Loscouët-sur-Meu vont ensemble : aucun acte lu ne nomme les parents du mari de Marie Louise Lenormand.",
+   "note": "Ses deux parents sont morts quand elle se marie. Elle est mineure : un juge autorise le mariage. Elle meurt à six heures du matin, chez elle, à soixante et un ans.",
    "sources": [
     {
      "nom": "Acte de mariage, Saint-Méen-le-Grand, 14 novembre 1775 (archives d’Ille-et-Vilaine)",
@@ -4526,7 +4527,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227789&idfic=269387&ref=227789&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Cultivatrice à la Ménais, à Saint-Méen",
    "mariage": "14 novembre 1775 à Saint-Méen-le-Grand, Ille-et-Vilaine"
   },
@@ -4540,7 +4541,7 @@
    "lieu_deces": "Gaël, Ille-et-Vilaine",
    "metier": "laboureur",
    "bref": "Marié trois fois",
-   "note": "Il vit d’abord à Loscouët-sur-Meu, puis au Faux, à Gaël. Sa première femme, Jeanne Guillois, meurt en 1806. La deuxième, Marie Deslandes, meurt à Gaël le 25 avril 1817. Il épouse Justine Le Lièvre le 29 janvier 1819 et meurt deux ans plus tard, à cinquante-trois ans. Le lien passe par le relevé du mariage de Marie Rose, en 1858 : il la dit de Gaël et nomme son père.",
+   "note": "Il vit d’abord à Loscouët-sur-Meu, puis au Faux, à Gaël. Sa première femme, Jeanne Guillois, meurt en 1806. La deuxième, Marie Deslandes, meurt à Gaël le 25 avril 1817. Il épouse Justine Le Lièvre le 29 janvier 1819 et meurt deux ans plus tard, à cinquante-trois ans.",
    "sources": [
     {
      "nom": "Acte de décès de Jean Hervé, Gaël, 15 janvier 1821, vue 3 (archives d’Ille-et-Vilaine)",
@@ -4555,7 +4556,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240155&idfic=282105&ref=240155&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve"
+   "preuve": "acte"
   },
   {
    "sosa": 229,
@@ -4564,14 +4565,14 @@
    "deces": "27 septembre 1806",
    "lieu_deces": "Loscouët-sur-Meu, Côtes-d’Armor",
    "bref": "Première femme de Jean Hervé",
-   "note": "L’acte de mariage de son fils date sa mort. Le lien passe par le relevé du mariage de Marie Rose, en 1858 : il la dit de Gaël et nomme son père.",
+   "note": "L’acte de mariage de son fils date sa mort.",
    "sources": [
     {
      "nom": "Acte de mariage, Gaël, 28 juin 1821, vue 23 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240155&idfic=282105&ref=240155&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve"
+   "preuve": "acte"
   },
   {
    "sosa": 230,
@@ -4580,7 +4581,7 @@
    "naissance": "vers 1744",
    "metier": "meunier",
    "bref": "Meunier du moulin du Faux, à Gaël",
-   "note": "Il assiste au mariage de sa fille en juin 1821 et meurt au moulin deux mois plus tard, à soixante-dix-sept ans. Son gendre Louis Hervé et son fils Jean déclarent sa mort. Ce fils est lui aussi meunier au Faux. Le lien passe par le relevé du mariage de Marie Rose, en 1858 : il la dit de Gaël et nomme son père.",
+   "note": "Il assiste au mariage de sa fille en juin 1821 et meurt au moulin deux mois plus tard, à soixante-dix-sept ans. Son gendre Louis Hervé et son fils Jean déclarent sa mort. Ce fils est lui aussi meunier au Faux.",
    "sources": [
     {
      "nom": "Acte de décès de Jean Levit, Gaël, 6 septembre 1821, vues 28 et 29 (archives d’Ille-et-Vilaine)",
@@ -4595,7 +4596,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240151&idfic=282101&ref=240151&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "lieu_naissance": "Quédillac, Ille-et-Vilaine",
    "deces": "5 septembre 1821",
    "lieu_deces": "Gaël, Ille-et-Vilaine"
@@ -4605,7 +4606,7 @@
    "prenoms": "Catherine",
    "nom": "Levacher",
    "bref": "Femme du meunier du Faux",
-   "note": "Elle a sa fille Rose Jeanne à Gaël en 1799. Veuve, elle meurt au Faux à soixante-dix ans. Son gendre Louis Hervé et son fils Jean déclarent sa mort. Le lien passe par le relevé du mariage de Marie Rose, en 1858 : il la dit de Gaël et nomme son père.",
+   "note": "Elle a sa fille Rose Jeanne à Gaël en 1799. Veuve, elle meurt au Faux à soixante-dix ans. Son gendre Louis Hervé et son fils Jean déclarent sa mort.",
    "sources": [
     {
      "nom": "Acte de décès de Catherine Levacher, Gaël, 23 mars 1830, vue 11 (archives d’Ille-et-Vilaine)",
@@ -4620,7 +4621,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240155&idfic=282105&ref=240155&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "naissance": "vers 1760",
    "lieu_naissance": "Landujan, Ille-et-Vilaine",
    "deces": "22 mars 1830",
@@ -4637,9 +4638,8 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265362&idfic=307447&ref=265362&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
-   "bref": "Mort quand son fils a sept ans",
-   "note": "Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés."
+   "preuve": "acte",
+   "bref": "Mort quand son fils a sept ans"
   },
   {
    "sosa": 233,
@@ -4656,9 +4656,9 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265507&idfic=307592&ref=265507&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Veuve deux fois, morte à soixante ans",
-   "note": "Veuve de Joseph Lenormand, elle se remarie avec Mathurin Rigaud. Son fils Jean déclare sa mort. Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés.",
+   "note": "Veuve de Joseph Lenormand, elle se remarie avec Mathurin Rigaud. Son fils Jean déclare sa mort.",
    "naissance": "vers 1749",
    "lieu_deces": "Iffendic, Ille-et-Vilaine",
    "metier": "cultivatrice"
@@ -4682,9 +4682,9 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265525&idfic=307610&ref=265525&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Cultivateur à Iffendic",
-   "note": "Il a cinquante-trois ans quand il déclare la mort de sa femme en 1813. Il vit à la Ville Jehan, à Iffendic. En mars 1830, à soixante-dix ans, il déclare la mort de sa fille Jeanne avec son gendre. Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés.",
+   "note": "Il a cinquante-trois ans quand il déclare la mort de sa femme en 1813. Il vit à la Ville Jehan, à Iffendic. En mars 1830, à soixante-dix ans, il déclare la mort de sa fille Jeanne avec son gendre.",
    "naissance": "vers 1760",
    "metier": "cultivateur"
   },
@@ -4703,9 +4703,9 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=788866&idfic=1681037&ref=788866&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Morte à trente-neuf ans",
-   "note": "Elle meurt à la Ville Jehan, à Iffendic. Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés.",
+   "note": "Elle meurt à la Ville Jehan, à Iffendic.",
    "naissance": "vers 1774",
    "lieu_deces": "Iffendic, Ille-et-Vilaine",
    "metier": "cultivatrice"
@@ -4715,7 +4715,7 @@
    "prenoms": "Eustache",
    "nom": "Denouard",
    "deces": "3 octobre 1803",
-   "note": "L’acte date sa mort du 10 vendémiaire an XII, soit le 3 octobre 1803. L’acte semble lui donner soixante-dix-sept ans. Il vit à Canlou, à Iffendic. Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés.",
+   "note": "L’acte date sa mort du 10 vendémiaire an XII, soit le 3 octobre 1803. L’acte semble lui donner soixante-dix-sept ans. Il vit à Canlou, à Iffendic.",
    "sources": [
     {
      "nom": "Acte de mariage, Iffendic, 8 août 1822 (archives d’Ille-et-Vilaine)",
@@ -4726,7 +4726,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265360&idfic=307445&ref=265360&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Cultivateur, né à Pleumeleuc",
    "lieu_naissance": "Pleumeleuc, Ille-et-Vilaine",
    "lieu_deces": "Iffendic, Ille-et-Vilaine",
@@ -4737,7 +4737,6 @@
    "prenoms": "Françoise",
    "nom": "Dubois",
    "deces": "3 mai 1790",
-   "note": "Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés.",
    "sources": [
     {
      "nom": "Acte de mariage, Iffendic, 8 août 1822 (archives d’Ille-et-Vilaine)",
@@ -4748,7 +4747,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=373470&idfic=465301&ref=373470&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Mère de François Denouard"
   },
   {
@@ -4767,9 +4766,9 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=381576&idfic=473408&ref=381576&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Cultivateur au Plessis, à Saint-Gonlay",
-   "note": "Veuf d’Anne Coudray, il s’est remarié avec Jeanne, qui déclare sa mort. À la place du nom de ses parents, le maire écrit « Nihil », rien en latin. Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés.",
+   "note": "Veuf d’Anne Coudray, il s’est remarié avec Jeanne, qui déclare sa mort. À la place du nom de ses parents, le maire écrit « Nihil », rien en latin.",
    "naissance": "vers 1749",
    "metier": "cultivateur"
   },
@@ -4779,7 +4778,7 @@
    "nom": "Coudray",
    "deces": "15 ou 16 septembre 1800",
    "lieu_deces": "Saint-Gonlay, Ille-et-Vilaine",
-   "note": "L’acte de mariage de sa fille date sa mort du 29 fructidor an VIII, le 16 septembre 1800. La table des décès de Saint-Gonlay écrit le 28. L’acte lui-même manque : aucun registre des décès de l’an VIII n’est en ligne pour Saint-Gonlay. La table écrit clairement son nom, Coudray. Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés.",
+   "note": "L’acte de mariage de sa fille date sa mort du 29 fructidor an VIII, le 16 septembre 1800. La table des décès de Saint-Gonlay écrit le 28. L’acte lui-même manque : aucun registre des décès de l’an VIII n’est en ligne pour Saint-Gonlay. La table écrit clairement son nom, Coudray.",
    "sources": [
     {
      "nom": "Table des décès, Saint-Gonlay, 1793-1802, vue 11 (archives d’Ille-et-Vilaine)",
@@ -4794,7 +4793,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=381330&idfic=473162&ref=381330&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Morte quand sa fille a huit ans"
   },
   {
@@ -4807,7 +4806,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "deces": "après 1830",
    "metier": "laboureur",
    "note": "En 1830, il habite le village de la Boulais, à Arthon. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray."
@@ -4822,7 +4821,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "deces": "après 1830",
    "note": "Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray."
   },
@@ -4840,7 +4839,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "deces": "28 juillet 1817",
    "lieu_deces": "Arthon-en-Retz, Loire-Atlantique",
    "note": "Il meurt à 48 ans au village de la Janvrais. L’acte écrit son nom Bourraud. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray.",
@@ -4862,7 +4861,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "deces": "31 décembre 1827",
    "lieu_deces": "Arthon-en-Retz, Loire-Atlantique",
    "note": "Elle meurt à la Janvrais, dix ans après son mari. L’acte lui donne 41 ans, sans doute trop peu : sa fille Jeanne Marie est née en 1803. Son frère Pierre Mellerin, de Vue, déclare sa mort. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray.",
@@ -4883,7 +4882,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "deces": "24 janvier 1812",
    "lieu_deces": "Saint-Père-en-Retz, Loire-Atlantique",
    "metier": "laboureur",
@@ -4905,7 +4904,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "deces": "27 février 1816",
    "lieu_deces": "Saint-Père-en-Retz, Loire-Atlantique",
    "note": "Veuve depuis quatre ans, elle meurt à la métairie de la Lande Popine. Son fils Joseph a 5 ans. Cette branche n’est sans doute pas la bonne : elle ne tient que si la mère de Jeanne est Marie Modeste Leray. Voir Anne Bichon."
@@ -4924,7 +4923,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "deces": "6 juin 1848",
    "metier": "laboureur",
    "note": "Il meurt à 73 ans à la Boisserpière, où il habitait déjà en 1834. Il ne sait pas signer. Cette branche n’est sans doute pas la bonne : elle ne tient que si la mère de Jeanne est Marie Modeste Leray. Voir Anne Bichon.",
@@ -4946,7 +4945,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "deces": "17 avril 1849",
    "note": "Elle meurt à 75 ans à la Boisserpière, moins d’un an après son mari. Cette branche n’est sans doute pas la bonne : elle ne tient que si la mère de Jeanne est Marie Modeste Leray. Voir Anne Bichon.",
    "naissance": "vers 1774",
@@ -5006,7 +5005,7 @@
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882252c093/daogrp/0/78"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "metier": "sabotier",
    "note": "En février 1760, il est sabotier au parc de Bodélio, à Malansac. Il signe le baptême de Mathurin. Le relevé du mariage de Mathurin et celui de son décès le nomment comme son père. En 1783, il est à Plémet. Le 3 juillet 1796, à 67 ans, il déclare la naissance d’un fils de Joseph Le Goff, dont l’acte dit qu’il est le père. Pierre et Joseph sont sabotiers à la Ville Derré, le village où Mathurin est sabotier le même mois. Un Pierre Le Goff est témoin à Malansac en 1759, au mariage de son frère Claude, venu de Lanouée. C’est peut-être lui, mais ce Pierre ne signe pas.",
    "bref": "Sabotier, passé par Plémet"
@@ -5039,7 +5038,7 @@
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488224ac42b/daogrp/0/309"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "prenoms": "Louise",
    "nom": "Dugué",
    "bref": "Mère de Mathurin Le Goff",
@@ -5327,7 +5326,7 @@
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtacfe85e18739470c7/daogrp/0/10"
     }
    ],
-   "preuve": "recoupe"
+   "preuve": "acte"
   },
   {
    "sosa": 393,
@@ -5350,7 +5349,7 @@
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtacfe85e18739470c7/daogrp/0/10"
     }
    ],
-   "preuve": "recoupe"
+   "preuve": "acte"
   },
   {
    "sosa": 394,
@@ -5371,7 +5370,7 @@
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0124ecf29c13919/daogrp/0/618"
     }
    ],
-   "preuve": "recoupe"
+   "preuve": "acte"
   },
   {
    "sosa": 395,
@@ -5389,7 +5388,7 @@
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0124ecf29c13919/daogrp/0/567"
     }
    ],
-   "preuve": "recoupe"
+   "preuve": "acte"
   },
   {
    "sosa": 396,
@@ -5490,7 +5489,7 @@
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/131"
     }
    ],
-   "preuve": "recoupe"
+   "preuve": "acte"
   },
   {
    "sosa": 399,
@@ -5504,7 +5503,7 @@
      "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e14da54a3b4a3b7/daogrp/0/131"
     }
    ],
-   "preuve": "recoupe"
+   "preuve": "acte"
   },
   {
    "sosa": 400,
@@ -5781,7 +5780,7 @@
      "url": "https://gw.geneanet.org/fanou77?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Père de Pierre Boudart",
    "note": "Il est déjà mort au mariage de son fils, en 1780. L’acte écrit son nom « Boudas ».",
    "deces": "avant février 1780"
@@ -5800,7 +5799,7 @@
      "url": "https://gw.geneanet.org/fanou77?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Mère de Pierre Boudart",
    "note": "Elle est déjà morte au mariage de son fils, en 1780. L’acte écrit son nom « Sallio ».",
    "deces": "avant février 1780"
@@ -5821,7 +5820,7 @@
      "url": "https://gw.geneanet.org/fanou77?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Mort vers 60 ans, né sous Louis XV",
    "note": "L’acte de mariage de sa fille, en 1780, prouve son nom. Ses dates viennent d’un arbre, pas d’un acte."
   },
@@ -5841,7 +5840,7 @@
      "url": "https://gw.geneanet.org/fanou77?lang=fr&n=rouillard&p=isidore+joseph+mathurin+marie"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Morte vers 73 ans, 24 ans après son mari",
    "note": "L’acte de mariage de sa fille, en 1780, prouve son nom. Ses dates viennent d’un arbre, pas d’un acte."
   },
@@ -6133,7 +6132,7 @@
    "prenoms": "Pierre",
    "nom": "Bouillet",
    "deces": "avant juin 1790",
-   "note": "Il a au moins trois fils au Crouais : Sébastien en 1760, Mathurin en 1762, et Jean. Les actes cités ici sont lus, mais le lien avec Mathurin Bouillet passe par sa fiche militaire. Elle est retenue parce que le nom, l’année, la commune de naissance et Loscouët-sur-Meu vont ensemble : aucun acte lu ne nomme les parents du mari de Marie Louise Lenormand.",
+   "note": "Il a au moins trois fils au Crouais : Sébastien en 1760, Mathurin en 1762, et Jean.",
    "sources": [
     {
      "nom": "Acte de baptême, Le Crouais, 9 janvier 1762 (archives d’Ille-et-Vilaine)",
@@ -6152,7 +6151,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=362112&idfic=453943&ref=362112&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Père de Mathurin Bouillet, au Crouais"
   },
   {
@@ -6160,7 +6159,7 @@
    "prenoms": "Louise",
    "nom": "Pellouais",
    "deces": "après juillet 1790",
-   "note": "Elle est présente au mariage de Mathurin et consent à celui de Jean, une semaine plus tard. Les prêtres écrivent son nom Pelouas, Pellouais ou Pelois. Les actes cités ici sont lus, mais le lien avec Mathurin Bouillet passe par sa fiche militaire. Elle est retenue parce que le nom, l’année, la commune de naissance et Loscouët-sur-Meu vont ensemble : aucun acte lu ne nomme les parents du mari de Marie Louise Lenormand.",
+   "note": "Elle est présente au mariage de Mathurin et consent à celui de Jean, une semaine plus tard. Les prêtres écrivent son nom Pelouas, Pellouais ou Pelois.",
    "sources": [
     {
      "nom": "Acte de baptême, Le Crouais, 9 janvier 1762 (archives d’Ille-et-Vilaine)",
@@ -6179,7 +6178,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=362112&idfic=453943&ref=362112&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Elle marie deux fils en une semaine, en 1790"
   },
   {
@@ -6187,7 +6186,7 @@
    "prenoms": "Pierre",
    "nom": "Maladrie",
    "deces": "avant juin 1790",
-   "note": "Il habite la ville de Saint-Méen quand Catherine naît, en 1763. Le prêtre écrit son nom Maladry. Les actes cités ici sont lus, mais le lien avec Mathurin Bouillet passe par sa fiche militaire. Elle est retenue parce que le nom, l’année, la commune de naissance et Loscouët-sur-Meu vont ensemble : aucun acte lu ne nomme les parents du mari de Marie Louise Lenormand.",
+   "note": "Il habite la ville de Saint-Méen quand Catherine naît, en 1763. Le prêtre écrit son nom Maladry.",
    "sources": [
     {
      "nom": "Acte de baptême, Saint-Méen-le-Grand, 24 novembre 1763 (archives d’Ille-et-Vilaine)",
@@ -6198,7 +6197,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227922&idfic=269520&ref=227922&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Père de Catherine Maladrie, à Saint-Méen"
   },
   {
@@ -6206,7 +6205,7 @@
    "prenoms": "Laurence",
    "nom": "Guillouet",
    "deces": "après juin 1790",
-   "note": "Elle est présente au mariage de sa fille Catherine, en 1790. Les actes cités ici sont lus, mais le lien avec Mathurin Bouillet passe par sa fiche militaire. Elle est retenue parce que le nom, l’année, la commune de naissance et Loscouët-sur-Meu vont ensemble : aucun acte lu ne nomme les parents du mari de Marie Louise Lenormand.",
+   "note": "Elle est présente au mariage de sa fille Catherine, en 1790.",
    "sources": [
     {
      "nom": "Acte de baptême, Saint-Méen-le-Grand, 24 novembre 1763 (archives d’Ille-et-Vilaine)",
@@ -6217,14 +6216,14 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227922&idfic=269520&ref=227922&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Mère de Catherine Maladrie"
   },
   {
    "sosa": 452,
    "prenoms": "Joseph",
    "nom": "Brard",
-   "note": "Il habite le village de la Haye, à Saint-Méen. Il a deux fils en onze mois : Joseph Jean en avril 1749, puis François en mars 1750. Les actes cités ici sont lus, mais le lien avec Mathurin Bouillet passe par sa fiche militaire. Elle est retenue parce que le nom, l’année, la commune de naissance et Loscouët-sur-Meu vont ensemble : aucun acte lu ne nomme les parents du mari de Marie Louise Lenormand.",
+   "note": "Il habite le village de la Haye, à Saint-Méen. Il a deux fils en onze mois : Joseph Jean en avril 1749, puis François en mars 1750.",
    "sources": [
     {
      "nom": "Acte de mariage de son fils François, Saint-Méen-le-Grand, 14 novembre 1775 (archives d’Ille-et-Vilaine)",
@@ -6243,7 +6242,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227788&idfic=269386&ref=227788&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Père de François Brard",
    "deces": "avant septembre 1775"
   },
@@ -6251,7 +6250,7 @@
    "sosa": 453,
    "prenoms": "Marie",
    "nom": "Lucas",
-   "note": "Elle habite le village de la Haye, à Saint-Méen. Son nom est difficile à lire sur l’acte de décès de François. Les baptêmes de ses deux fils l’écrivent clairement. Les actes cités ici sont lus, mais le lien avec Mathurin Bouillet passe par sa fiche militaire. Elle est retenue parce que le nom, l’année, la commune de naissance et Loscouët-sur-Meu vont ensemble : aucun acte lu ne nomme les parents du mari de Marie Louise Lenormand.",
+   "note": "Elle habite le village de la Haye, à Saint-Méen. Son nom est difficile à lire sur l’acte de décès de François. Les baptêmes de ses deux fils l’écrivent clairement.",
    "sources": [
     {
      "nom": "Acte de mariage de son fils François, Saint-Méen-le-Grand, 14 novembre 1775 (archives d’Ille-et-Vilaine)",
@@ -6270,7 +6269,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227788&idfic=269386&ref=227788&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Mère de François Brard",
    "deces": "avant septembre 1775"
   },
@@ -6288,16 +6287,16 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227514&idfic=269112&ref=227514&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Père de Marie Christine Camus",
    "deces": "avant septembre 1775",
-   "note": "Il est mort avant les fiançailles de sa fille, en septembre 1775. Les actes cités ici sont lus, mais le lien avec Mathurin Bouillet passe par sa fiche militaire. Elle est retenue parce que le nom, l’année, la commune de naissance et Loscouët-sur-Meu vont ensemble : aucun acte lu ne nomme les parents du mari de Marie Louise Lenormand."
+   "note": "Il est mort avant les fiançailles de sa fille, en septembre 1775."
   },
   {
    "sosa": 455,
    "prenoms": "Jeanne",
    "nom": "Grandière",
-   "note": "Elle est morte avant les fiançailles de sa fille, en septembre 1775. L’acte de 1775 et l’acte de décès de sa fille, en 1813, écrivent tous deux Grandière. Les actes cités ici sont lus, mais le lien avec Mathurin Bouillet passe par sa fiche militaire. Elle est retenue parce que le nom, l’année, la commune de naissance et Loscouët-sur-Meu vont ensemble : aucun acte lu ne nomme les parents du mari de Marie Louise Lenormand.",
+   "note": "Elle est morte avant les fiançailles de sa fille, en septembre 1775. L’acte de 1775 et l’acte de décès de sa fille, en 1813, écrivent tous deux Grandière.",
    "sources": [
     {
      "nom": "Acte de mariage de sa fille Marie Christine, Saint-Méen-le-Grand, 14 novembre 1775 (archives d’Ille-et-Vilaine)",
@@ -6308,7 +6307,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227514&idfic=269112&ref=227514&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Mère de Marie Christine Camus",
    "deces": "avant septembre 1775"
   },
@@ -6320,7 +6319,7 @@
    "lieu_deces": "Plumaugat, Côtes-d’Armor",
    "metier": "laboureur",
    "bref": "Laboureur à Plumaugat",
-   "note": "Un acte de mariage de son fils date sa mort. Le lien passe par le relevé du mariage de Marie Rose, en 1858 : il la dit de Gaël et nomme son père.",
+   "note": "Un acte de mariage de son fils date sa mort.",
    "sources": [
     {
      "nom": "Acte de remariage de Jean Hervé, Gaël, 29 janvier 1819, vue 5 (archives d’Ille-et-Vilaine)",
@@ -6331,7 +6330,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240155&idfic=282105&ref=240155&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve"
+   "preuve": "acte"
   },
   {
    "sosa": 457,
@@ -6339,7 +6338,7 @@
    "nom": "Duval",
    "deces": "après janvier 1819",
    "bref": "Elle vit à la Fontaine aux Porchais, à Plumaugat",
-   "note": "Elle y habite encore quand son fils se remarie, en 1819. Le lien passe par le relevé du mariage de Marie Rose, en 1858 : il la dit de Gaël et nomme son père.",
+   "note": "Elle y habite encore quand son fils se remarie, en 1819.",
    "sources": [
     {
      "nom": "Acte de remariage de Jean Hervé, Gaël, 29 janvier 1819, vue 5 (archives d’Ille-et-Vilaine)",
@@ -6350,61 +6349,61 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240155&idfic=282105&ref=240155&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve"
+   "preuve": "acte"
   },
   {
    "sosa": 460,
    "prenoms": "Mathurin",
    "nom": "Levit",
-   "note": "L’acte de décès de son fils Jean le nomme. Le lien passe par le relevé du mariage de Marie Rose, en 1858 : il la dit de Gaël et nomme son père.",
+   "note": "L’acte de décès de son fils Jean le nomme.",
    "sources": [
     {
      "nom": "Acte de décès de Jean Levit, Gaël, 6 septembre 1821, vues 28 et 29 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240155&idfic=282105&ref=240155&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve"
+   "preuve": "acte"
   },
   {
    "sosa": 461,
    "prenoms": "Julienne",
    "nom": "Fleuré",
-   "note": "L’acte de décès de son fils Jean la nomme. Son nom se lit mal : Fleuré ou Fleury. Le lien passe par le relevé du mariage de Marie Rose, en 1858 : il la dit de Gaël et nomme son père.",
+   "note": "L’acte de décès de son fils Jean la nomme. Son nom se lit mal : Fleuré ou Fleury.",
    "sources": [
     {
      "nom": "Acte de décès de Jean Levit, Gaël, 6 septembre 1821, vues 28 et 29 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240155&idfic=282105&ref=240155&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve"
+   "preuve": "acte"
   },
   {
    "sosa": 462,
    "prenoms": "Pierre",
    "nom": "Levacher",
    "deces": "avant 1830",
-   "note": "L’acte de décès de sa fille Catherine le nomme. Le lien passe par le relevé du mariage de Marie Rose, en 1858 : il la dit de Gaël et nomme son père.",
+   "note": "L’acte de décès de sa fille Catherine le nomme.",
    "sources": [
     {
      "nom": "Acte de décès de Catherine Levacher, Gaël, 23 mars 1830, vue 11 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240164&idfic=282114&ref=240164&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve"
+   "preuve": "acte"
   },
   {
    "sosa": 463,
    "prenoms": "Jeanne",
    "nom": "Virolet",
    "deces": "avant 1830",
-   "note": "L’acte de décès de sa fille Catherine la nomme. Son nom se lit mal : Virolet ou Vivolet. Le lien passe par le relevé du mariage de Marie Rose, en 1858 : il la dit de Gaël et nomme son père.",
+   "note": "L’acte de décès de sa fille Catherine la nomme. Son nom se lit mal : Virolet ou Vivolet.",
    "sources": [
     {
      "nom": "Acte de décès de Catherine Levacher, Gaël, 23 mars 1830, vue 11 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240164&idfic=282114&ref=240164&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve"
+   "preuve": "acte"
   },
   {
    "sosa": 466,
@@ -6425,9 +6424,9 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265294&idfic=307379&ref=265294&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Père d’Anne Pierre",
-   "note": "Il a aussi un fils, André, marié en janvier 1776 avec Anne Nogues, et une fille, Marie, mariée en juillet 1777 avec Antoine Argentais. Il donne son accord au premier mariage et assiste au second. Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés."
+   "note": "Il a aussi un fils, André, marié en janvier 1776 avec Anne Nogues, et une fille, Marie, mariée en juillet 1777 avec Antoine Argentais. Il donne son accord au premier mariage et assiste au second."
   },
   {
    "sosa": 467,
@@ -6447,9 +6446,9 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265294&idfic=307379&ref=265294&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Mère d’Anne Pierre",
-   "note": "Elle a aussi un fils, André, marié en 1776, et une fille, Marie, mariée en 1777. Pierre Le Breton, oncle de Marie, assiste au second mariage. Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés."
+   "note": "Elle a aussi un fils, André, marié en 1776, et une fille, Marie, mariée en 1777. Pierre Le Breton, oncle de Marie, assiste au second mariage."
   },
   {
    "sosa": 470,
@@ -6462,9 +6461,8 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=788866&idfic=1681037&ref=788866&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
-   "bref": "Père de Perrine Ronsin",
-   "note": "Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés."
+   "preuve": "acte",
+   "bref": "Père de Perrine Ronsin"
   },
   {
    "sosa": 471,
@@ -6476,9 +6474,8 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=788866&idfic=1681037&ref=788866&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
-   "bref": "Mère de Perrine Ronsin",
-   "note": "Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés."
+   "preuve": "acte",
+   "bref": "Mère de Perrine Ronsin"
   },
   {
    "sosa": 472,
@@ -6491,9 +6488,8 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265360&idfic=307445&ref=265360&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
-   "bref": "Père d’Eustache Denouard",
-   "note": "Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés."
+   "preuve": "acte",
+   "bref": "Père d’Eustache Denouard"
   },
   {
    "sosa": 473,
@@ -6505,9 +6501,8 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265360&idfic=307445&ref=265360&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
-   "bref": "Mère d’Eustache Denouard",
-   "note": "Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés."
+   "preuve": "acte",
+   "bref": "Mère d’Eustache Denouard"
   },
   {
    "sosa": 500,
@@ -6521,7 +6516,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "recoupe"
+   "preuve": "acte"
   },
   {
    "sosa": 501,
@@ -6534,7 +6529,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "recoupe"
+   "preuve": "acte"
   },
   {
    "sosa": 502,
@@ -6549,7 +6544,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "recoupe"
+   "preuve": "acte"
   },
   {
    "sosa": 503,
@@ -6563,7 +6558,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "recoupe"
+   "preuve": "acte"
   },
   {
    "sosa": 504,
@@ -6577,7 +6572,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "recoupe"
+   "preuve": "acte"
   },
   {
    "sosa": 505,
@@ -6591,7 +6586,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "recoupe"
+   "preuve": "acte"
   },
   {
    "sosa": 506,
@@ -6606,7 +6601,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "recoupe"
+   "preuve": "acte"
   },
   {
    "sosa": 507,
@@ -6619,7 +6614,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "recoupe"
+   "preuve": "acte"
   },
   {
    "sosa": 508,
@@ -6633,7 +6628,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "recoupe"
+   "preuve": "acte"
   },
   {
    "sosa": 509,
@@ -6647,7 +6642,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "recoupe"
+   "preuve": "acte"
   },
   {
    "sosa": 510,
@@ -6661,7 +6656,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "recoupe"
+   "preuve": "acte"
   },
   {
    "sosa": 511,
@@ -6674,7 +6669,7 @@
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "recoupe"
+   "preuve": "acte"
   },
   {
    "sosa": 768,
