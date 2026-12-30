@@ -4640,13 +4640,21 @@
     {
      "nom": "Acte de sépulture, Iffendic, 17 juin 1785, vue 8 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265210&idfic=307295&ref=265210&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage de Joseph Lenormand et Anne Pierre, Iffendic, 8 février 1774, vue 6 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265291&idfic=307376&ref=265291&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Sépulture d’Anne Aubrée, sa première femme, Iffendic, automne 1773, vue 28 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265290&idfic=307375&ref=265290&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
-   "bref": "Mort quand son fils a sept ans",
+   "bref": "Marié deux fois, mort quand son fils a sept ans",
    "naissance": "vers 1737",
    "lieu_deces": "Iffendic, Ille-et-Vilaine",
-   "note": "Il meurt à la Gautrais, à Iffendic, et il est enterré le lendemain devant sa veuve. L’acte lui donne environ quarante-huit ans, mais le mot « quarante » est surchargé. Il ne nomme pas ses parents."
+   "note": "Il se marie deux fois. Sa première femme, Anne Aubrée, meurt à la Gautrais, à Iffendic, à l’automne 1773, à environ trente-quatre ans. Il épouse Anne Pierre le 8 février 1774. Il meurt au même village et il est enterré le lendemain devant sa veuve. L’acte de 1785 lui donne environ quarante-huit ans, mais le mot « quarante » est surchargé."
   },
   {
    "sosa": 233,
@@ -4661,11 +4669,15 @@
     {
      "nom": "Acte de décès, Iffendic, 4 juin 1809 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265507&idfic=307592&ref=265507&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage de Joseph Lenormand et Anne Pierre, Iffendic, 8 février 1774, vue 6 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265291&idfic=307376&ref=265291&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
    "bref": "Veuve deux fois, morte à soixante ans",
-   "note": "Veuve de Joseph Lenormand, elle se remarie avec Mathurin Rigaud. Son fils Jean déclare sa mort.",
+   "note": "Veuve de Joseph Lenormand, elle se remarie avec Mathurin Rigaud. Son fils Jean déclare sa mort. Elle avait épousé Joseph Lenormand à Iffendic le 8 février 1774, devant son père et son frère André.",
    "naissance": "vers 1749",
    "lieu_deces": "Iffendic, Ille-et-Vilaine",
    "metier": "cultivatrice"
@@ -4691,11 +4703,15 @@
     {
      "nom": "Acte de décès de Louis Odye, Iffendic, 2 septembre 1835, n°190, vue 33 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265530&idfic=307615&ref=265530&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage de Louis Odye et Perrine Ronsin, Iffendic, 28 novembre 1793, vue 18 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265185&idfic=307270&ref=265185&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
    "bref": "Cultivateur à Iffendic",
-   "note": "Il vit à la Ville Jehan, à Iffendic, quand il déclare la mort de sa femme en 1813. En mars 1830, il déclare la mort de sa fille Jeanne avec son gendre. Il meurt au Bois-Marquer, à soixante-seize ans. Son fils Pierre et son gendre Jean Lenormand déclarent sa mort.",
+   "note": "Il vit à la Ville Jehan, à Iffendic, quand il déclare la mort de sa femme en 1813. En mars 1830, il déclare la mort de sa fille Jeanne avec son gendre. Il meurt au Bois-Marquer, à soixante-seize ans. Son fils Pierre et son gendre Jean Lenormand déclarent sa mort. Il avait épousé Perrine Ronsin à Iffendic le 28 novembre 1793. L’acte lui donne trente-trois ans et dit que ses parents sont morts.",
    "naissance": "vers 1759",
    "metier": "cultivateur",
    "lieu_naissance": "Iffendic, Ille-et-Vilaine",
@@ -4714,21 +4730,30 @@
     {
      "nom": "Acte de décès de Perrine Ronsin, Iffendic, 22 juin 1813 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=788866&idfic=1681037&ref=788866&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Baptême de Perrine Ronsin, Iffendic, 11 janvier 1774, vue 1 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265291&idfic=307376&ref=265291&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage de Louis Odye et Perrine Ronsin, Iffendic, 28 novembre 1793, vue 18 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265185&idfic=307270&ref=265185&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
    "bref": "Morte à trente-neuf ans",
-   "note": "Elle meurt à la Ville Jehan, à Iffendic.",
-   "naissance": "vers 1774",
+   "note": "Elle est baptisée le jour de sa naissance. Mineure, elle se marie à dix-neuf ans, le 28 novembre 1793, avec l’accord de sa mère. Elle meurt à la Ville Jehan, à Iffendic.",
+   "naissance": "11 janvier 1774",
    "lieu_deces": "Iffendic, Ille-et-Vilaine",
-   "metier": "cultivatrice"
+   "metier": "cultivatrice",
+   "lieu_naissance": "Iffendic, Ille-et-Vilaine"
   },
   {
    "sosa": 236,
    "prenoms": "Eustache",
    "nom": "Denouard",
    "deces": "3 octobre 1803",
-   "note": "L’acte date sa mort du 10 vendémiaire an XII, soit le 3 octobre 1803. L’acte semble lui donner soixante-dix-sept ans. Il vit à Canlou, à Iffendic.",
+   "note": "L’acte date sa mort du 10 vendémiaire an XII, soit le 3 octobre 1803. L’acte semble lui donner soixante-dix-sept ans. Il vit à Canlou, à Iffendic. En 1761 et en 1763, il vit avec sa femme à la Harangais, à Iffendic. Leur fille Marie y meurt à vingt et un mois.",
    "sources": [
     {
      "nom": "Acte de mariage, Iffendic, 8 août 1822 (archives d’Ille-et-Vilaine)",
@@ -4737,6 +4762,14 @@
     {
      "nom": "Acte de décès, Iffendic, 5 octobre 1803 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265360&idfic=307445&ref=265360&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Baptême de Marie Françoise Denouard, sa fille, La Nouaye, 28 mai 1761, vue 2 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=373461&idfic=465292&ref=373461&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Sépulture de Marie Denouard, sa fille, Iffendic, 7 mars 1763, vue 9 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265280&idfic=307365&ref=265280&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
@@ -4762,13 +4795,21 @@
     {
      "nom": "Acte de sépulture, Iffendic, 4 mai 1790, vue 6 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265215&idfic=307300&ref=265215&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Baptême de Marie Françoise Denouard, sa fille, La Nouaye, 28 mai 1761, vue 2 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=373461&idfic=465292&ref=373461&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Sépulture de Marie Denouard, sa fille, Iffendic, 7 mars 1763, vue 9 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265280&idfic=307365&ref=265280&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
    "bref": "Mère de François Denouard",
    "naissance": "vers 1735",
    "lieu_deces": "Iffendic, Ille-et-Vilaine",
-   "note": "Elle meurt à Canlou, à Iffendic, à environ cinquante-cinq ans. Son mari et ses fils Jean, François et Pierre sont à son enterrement. L’acte ne nomme pas ses parents."
+   "note": "Elle meurt à Canlou, à Iffendic, à environ cinquante-cinq ans. Son mari et ses fils Jean, François et Pierre sont à son enterrement. L’acte ne nomme pas ses parents. Sa fille Marie Françoise naît en mai 1761 à la Harangais et y meurt en mars 1763."
   },
   {
    "sosa": 238,
@@ -6434,6 +6475,36 @@
    "preuve": "acte"
   },
   {
+   "sosa": 464,
+   "prenoms": "Michel",
+   "nom": "Lenormand",
+   "deces": "avant janvier 1774",
+   "note": "L’acte de mariage de son fils Joseph le nomme. Il est déjà mort aux fiançailles, le 18 janvier 1774.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Lenormand et Anne Pierre, Iffendic, 8 février 1774, vue 6 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265291&idfic=307376&ref=265291&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "acte",
+   "bref": "Père de Joseph Lenormand"
+  },
+  {
+   "sosa": 465,
+   "prenoms": "Marie",
+   "nom": "Lelu",
+   "deces": "avant janvier 1774",
+   "note": "L’acte de mariage de son fils Joseph la nomme. Elle est déjà morte aux fiançailles, le 18 janvier 1774.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Lenormand et Anne Pierre, Iffendic, 8 février 1774, vue 6 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265291&idfic=307376&ref=265291&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "acte",
+   "bref": "Mère de Joseph Lenormand"
+  },
+  {
    "sosa": 466,
    "prenoms": "Jacques",
    "nom": "Pierre",
@@ -6450,11 +6521,15 @@
     {
      "nom": "Mariage de sa fille Marie, Iffendic, juillet 1777, vue 19 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265294&idfic=307379&ref=265294&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage de Joseph Lenormand et Anne Pierre, Iffendic, 8 février 1774, vue 6 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265291&idfic=307376&ref=265291&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
    "bref": "Père d’Anne Pierre",
-   "note": "Il a aussi un fils, André, marié en janvier 1776 avec Anne Nogues, et une fille, Marie, mariée en juillet 1777 avec Antoine Argentais. Il donne son accord au premier mariage et assiste au second."
+   "note": "Il donne son accord au mariage d’Anne en février 1774. Il a aussi un fils, André, marié en janvier 1776 avec Anne Nogues, et une fille, Marie, mariée en juillet 1777 avec Antoine Argentais. Il donne son accord au premier mariage et assiste au second."
   },
   {
    "sosa": 467,
@@ -6472,6 +6547,10 @@
     {
      "nom": "Mariage de sa fille Marie, Iffendic, juillet 1777, vue 19 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265294&idfic=307379&ref=265294&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage de Joseph Lenormand et Anne Pierre, Iffendic, 8 février 1774, vue 6 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265291&idfic=307376&ref=265291&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
@@ -6482,22 +6561,27 @@
    "sosa": 468,
    "prenoms": "Pierre",
    "nom": "Odye",
-   "deces": "avant septembre 1835",
-   "note": "L’acte de décès de son fils Louis le nomme.",
+   "deces": "avant novembre 1793",
+   "note": "L’acte de mariage de son fils Louis, en 1793, le nomme et dit qu’il est mort. L’acte de décès de Louis le nomme aussi.",
    "sources": [
     {
      "nom": "Acte de décès de Louis Odye, Iffendic, 2 septembre 1835, n°190, vue 33 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265530&idfic=307615&ref=265530&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage de Louis Odye et Perrine Ronsin, Iffendic, 28 novembre 1793, vue 18 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265185&idfic=307270&ref=265185&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "acte"
+   "preuve": "acte",
+   "bref": "Père de Louis Odye"
   },
   {
    "sosa": 469,
    "prenoms": "Jeanne",
    "nom": "Deniaux",
-   "deces": "avant septembre 1835",
-   "note": "L’acte de décès de son fils Louis la nomme, et son nom y semble écrit Deniaux. En décembre 1768, un Pierre Odye et sa femme font baptiser un fils à Iffendic : le nom Deniaux y est clair, mais le prénom est Anne. C’est peut-être le même couple.",
+   "deces": "avant novembre 1793",
+   "note": "L’acte de mariage de son fils Louis, en 1793, la nomme Jeanne et dit qu’elle est morte. L’acte de décès de Louis donne le même prénom. En décembre 1768, le baptême d’un autre fils de Pierre Odye l’appelle Anne : c’est sans doute une erreur du registre.",
    "sources": [
     {
      "nom": "Acte de décès de Louis Odye, Iffendic, 2 septembre 1835, n°190, vue 33 (archives d’Ille-et-Vilaine)",
@@ -6506,23 +6590,41 @@
     {
      "nom": "Baptême de Joseph François Odye, Iffendic, 24 décembre 1768, vue 29 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265285&idfic=307370&ref=265285&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage de Louis Odye et Perrine Ronsin, Iffendic, 28 novembre 1793, vue 18 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265185&idfic=307270&ref=265185&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "acte"
+   "preuve": "acte",
+   "bref": "Mère de Louis Odye"
   },
   {
    "sosa": 470,
    "prenoms": "Joseph",
    "nom": "Ronsin",
-   "deces": "avant juin 1813",
+   "deces": "sans doute avant novembre 1793",
    "sources": [
     {
      "nom": "Acte de décès de Perrine Ronsin, Iffendic, 22 juin 1813 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=788866&idfic=1681037&ref=788866&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage de Joseph Ronsin et Jeanne Mouazan, Iffendic, 18 février 1772, vue 6 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265289&idfic=307374&ref=265289&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Baptême de Perrine Ronsin, Iffendic, 11 janvier 1774, vue 1 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265291&idfic=307376&ref=265291&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage de Louis Odye et Perrine Ronsin, Iffendic, 28 novembre 1793, vue 18 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265185&idfic=307270&ref=265185&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
-   "bref": "Père de Perrine Ronsin"
+   "bref": "Père de Perrine Ronsin",
+   "note": "Il est originaire de Saint-Uniac. Il épouse Jeanne Mouazan à Iffendic le 18 février 1772. En novembre 1793, au mariage de sa fille Perrine, seule la mère est dite vivante."
   },
   {
    "sosa": 471,
@@ -6532,10 +6634,25 @@
     {
      "nom": "Acte de décès de Perrine Ronsin, Iffendic, 22 juin 1813 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=788866&idfic=1681037&ref=788866&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage de Joseph Ronsin et Jeanne Mouazan, Iffendic, 18 février 1772, vue 6 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265289&idfic=307374&ref=265289&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Baptême de Perrine Ronsin, Iffendic, 11 janvier 1774, vue 1 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265291&idfic=307376&ref=265291&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage de Louis Odye et Perrine Ronsin, Iffendic, 28 novembre 1793, vue 18 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265185&idfic=307270&ref=265185&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
-   "bref": "Mère de Perrine Ronsin"
+   "bref": "Mère de Perrine Ronsin",
+   "deces": "après novembre 1793",
+   "metier": "cultivatrice",
+   "note": "Elle est originaire de Boisgervilly. Elle est mineure et son père est mort quand elle se marie, le 18 février 1772. En novembre 1793, elle assiste au mariage de sa fille Perrine."
   },
   {
    "sosa": 472,
@@ -7662,6 +7779,75 @@
    ],
    "preuve": "arbre",
    "bref": "Mère de Gillette Guillemot"
+  },
+  {
+   "sosa": 940,
+   "prenoms": "Jean",
+   "nom": "Ronsin",
+   "deces": "après février 1772",
+   "note": "Il assiste au mariage de son fils Joseph, le 18 février 1772, et donne son accord. Son fils est originaire de Saint-Uniac.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Ronsin et Jeanne Mouazan, Iffendic, 18 février 1772, vue 6 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265289&idfic=307374&ref=265289&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "acte",
+   "bref": "Père de Joseph Ronsin"
+  },
+  {
+   "sosa": 941,
+   "prenoms": "Marie",
+   "nom": "Bossuet",
+   "note": "L’acte de mariage de son fils Joseph, en 1772, la nomme.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Ronsin et Jeanne Mouazan, Iffendic, 18 février 1772, vue 6 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265289&idfic=307374&ref=265289&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "acte",
+   "bref": "Mère de Joseph Ronsin"
+  },
+  {
+   "sosa": 942,
+   "prenoms": "Joseph",
+   "nom": "Mouazan",
+   "deces": "avant janvier 1772",
+   "note": "L’acte de mariage de sa fille Jeanne le nomme et dit qu’il est mort.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Ronsin et Jeanne Mouazan, Iffendic, 18 février 1772, vue 6 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265289&idfic=307374&ref=265289&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Sépulture de Marguerite Jolive, Iffendic, 13 mai 1772, vue 14 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265289&idfic=307374&ref=265289&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "acte",
+   "bref": "Père de Jeanne Mouazan"
+  },
+  {
+   "sosa": 943,
+   "prenoms": "Marguerite",
+   "nom": "Jolive",
+   "naissance": "vers 1717",
+   "deces": "12 mai 1772",
+   "lieu_deces": "Iffendic, Ille-et-Vilaine",
+   "note": "Veuve de Joseph Mouazan, elle meurt à la Basse Métairie à environ cinquante-cinq ans, trois mois après le mariage de sa fille Jeanne. Six de ses enfants sont à son enterrement.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Ronsin et Jeanne Mouazan, Iffendic, 18 février 1772, vue 6 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265289&idfic=307374&ref=265289&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Sépulture de Marguerite Jolive, Iffendic, 13 mai 1772, vue 14 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265289&idfic=307374&ref=265289&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "acte",
+   "bref": "Mère de Jeanne Mouazan"
   },
   {
    "sosa": 1584,
@@ -8890,19 +9076,14 @@
    "texte": "Jean Garaud et Françoise Robin, de la Potinaye, ont une fille Françoise en novembre 1697. Il faut un acte qui relie cette famille à Gilles Glais : un parrain, une marraine ou un enterrement."
   },
   {
-   "titre": "Le mariage de Joseph Lenormand et Anne Pierre",
-   "sosa": 232,
-   "texte": "Cet acte nommerait les parents de Joseph Lenormand. Leur fils Jean naît à Iffendic en juin 1778. Les registres d’Iffendic de 1759, 1768 et 1769 ont été lus en entier, sauf les bas de page et quelques pages tachées : le mariage n’y est pas. Ceux de 1770 à 1777 n’ont eu qu’une lecture rapide. Un Joseph Lenormand marié à Anne Aubrée fait baptiser une fille en mars 1768 et un fils en 1770, à la Gautrais, le village où notre Joseph meurt en 1785. C’est peut-être lui, avec une première femme : le mariage avec Anne Pierre serait alors après 1770. Aucun acte ne le dit encore."
-  },
-  {
    "titre": "Le mariage d’Eustache Denouard et Françoise Dubois",
    "sosa": 236,
-   "texte": "Cet acte nommerait les parents de Françoise Dubois. Leur fils François est baptisé à La Nouaye en octobre 1770, et ils ont aussi un fils Jean et un fils Pierre. Le mariage n’est pas dans les registres lus en entier, sauf quelques bas de page : Iffendic en 1759, 1768 et 1769, Pleumeleuc et La Nouaye en 1768 et 1769. Les années 1760 à 1767 restent à lire dans les trois paroisses."
+   "texte": "Cet acte nommerait les parents de Françoise Dubois. Leur fille Marie Françoise naît le 28 mai 1761 à la Harangais, à Iffendic, et elle est baptisée à La Nouaye : ils sont donc très probablement mariés avant l’automne 1760. Les registres de 1759 et 1760 d’Iffendic, de Pleumeleuc et de La Nouaye ont été lus en entier, sauf quelques bas de page, et le mariage n’y est pas. Il est peut-être plus ancien, ou dans la paroisse de Françoise, qu’aucun acte ne nomme."
   },
   {
    "titre": "Le mariage d’Alexandre Minier et Anne Coudray",
    "sosa": 238,
-   "texte": "Cet acte nommerait leurs parents à tous les deux. Le couple est marié avant octobre 1781 : une fille, Françoise Michelle, est baptisée ce mois-là à Saint-Gonlay. Les registres de Saint-Gonlay de 1778 à 1783 ont été lus en entier, sauf quelques bas de page, et le mariage n’y est pas. Ceux de 1776 et 1777 ont été lus en partie. Le mariage est peut-être plus ancien, ou dans la paroisse d’Anne."
+   "texte": "Cet acte nommerait leurs parents à tous les deux. Le couple est marié avant octobre 1781 : une fille, Françoise Michelle, est baptisée ce mois-là à Saint-Gonlay. Les registres de Saint-Gonlay de 1774 à 1783 ont été lus en entier, sauf quelques bas de page, et le mariage n’y est pas. Il est peut-être plus ancien, ou dans la paroisse d’Anne."
   },
   {
    "titre": "Les Le Goff à Malansac",
