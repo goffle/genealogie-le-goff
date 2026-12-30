@@ -4636,10 +4636,17 @@
     {
      "nom": "Acte de mariage, Iffendic, 23 juin 1816 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265362&idfic=307447&ref=265362&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de sépulture, Iffendic, 17 juin 1785, vue 8 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265210&idfic=307295&ref=265210&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
-   "bref": "Mort quand son fils a sept ans"
+   "bref": "Mort quand son fils a sept ans",
+   "naissance": "vers 1737",
+   "lieu_deces": "Iffendic, Ille-et-Vilaine",
+   "note": "Il meurt à la Gautrais, à Iffendic, et il est enterré le lendemain devant sa veuve. L’acte lui donne environ quarante-huit ans, mais le mot « quarante » est surchargé. Il ne nomme pas ses parents."
   },
   {
    "sosa": 233,
@@ -4667,7 +4674,7 @@
    "sosa": 234,
    "prenoms": "Louis",
    "nom": "Odye",
-   "deces": "après mars 1830",
+   "deces": "1er septembre 1835",
    "sources": [
     {
      "nom": "Acte de mariage, Iffendic, 23 juin 1816 (archives d’Ille-et-Vilaine)",
@@ -4680,13 +4687,19 @@
     {
      "nom": "Acte de décès de Jeanne Odye, sa fille, Iffendic, 15 mars 1830, n°100 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265525&idfic=307610&ref=265525&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de décès de Louis Odye, Iffendic, 2 septembre 1835, n°190, vue 33 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265530&idfic=307615&ref=265530&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
    "bref": "Cultivateur à Iffendic",
-   "note": "Il a cinquante-trois ans quand il déclare la mort de sa femme en 1813. Il vit à la Ville Jehan, à Iffendic. En mars 1830, à soixante-dix ans, il déclare la mort de sa fille Jeanne avec son gendre.",
-   "naissance": "vers 1760",
-   "metier": "cultivateur"
+   "note": "Il vit à la Ville Jehan, à Iffendic, quand il déclare la mort de sa femme en 1813. En mars 1830, il déclare la mort de sa fille Jeanne avec son gendre. Il meurt au Bois-Marquer, à soixante-seize ans. Son fils Pierre et son gendre Jean Lenormand déclarent sa mort.",
+   "naissance": "vers 1759",
+   "metier": "cultivateur",
+   "lieu_naissance": "Iffendic, Ille-et-Vilaine",
+   "lieu_deces": "Iffendic, Ille-et-Vilaine"
   },
   {
    "sosa": 235,
@@ -4745,10 +4758,17 @@
     {
      "nom": "Baptême, La Nouaye, 23 octobre 1770 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=373470&idfic=465301&ref=373470&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Acte de sépulture, Iffendic, 4 mai 1790, vue 6 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265215&idfic=307300&ref=265215&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
-   "bref": "Mère de François Denouard"
+   "bref": "Mère de François Denouard",
+   "naissance": "vers 1735",
+   "lieu_deces": "Iffendic, Ille-et-Vilaine",
+   "note": "Elle meurt à Canlou, à Iffendic, à environ cinquante-cinq ans. Son mari et ses fils Jean, François et Pierre sont à son enterrement. L’acte ne nomme pas ses parents."
   },
   {
    "sosa": 238,
@@ -6449,6 +6469,34 @@
    "preuve": "acte",
    "bref": "Mère d’Anne Pierre",
    "note": "Elle a aussi un fils, André, marié en 1776, et une fille, Marie, mariée en 1777. Pierre Le Breton, oncle de Marie, assiste au second mariage."
+  },
+  {
+   "sosa": 468,
+   "prenoms": "Pierre",
+   "nom": "Odye",
+   "deces": "avant septembre 1835",
+   "note": "L’acte de décès de son fils Louis le nomme.",
+   "sources": [
+    {
+     "nom": "Acte de décès de Louis Odye, Iffendic, 2 septembre 1835, n°190, vue 33 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265530&idfic=307615&ref=265530&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "acte"
+  },
+  {
+   "sosa": 469,
+   "prenoms": "Jeanne",
+   "nom": "Deniaux",
+   "deces": "avant septembre 1835",
+   "note": "L’acte de décès de son fils Louis la nomme. Son nom semble écrit Deniaux.",
+   "sources": [
+    {
+     "nom": "Acte de décès de Louis Odye, Iffendic, 2 septembre 1835, n°190, vue 33 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265530&idfic=307615&ref=265530&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "acte"
   },
   {
    "sosa": 470,
@@ -8832,7 +8880,12 @@
   {
    "titre": "Le mariage de Joseph Lenormand et Anne Pierre",
    "sosa": 232,
-   "texte": "Cet acte nommerait les parents de Joseph Lenormand. Leur fils Jean naît à Iffendic en juin 1778. Une lecture rapide des registres d’Iffendic de 1770 à 1777 ne montre pas ce mariage : les listes de bans pour 1772 à 1775, les pages d’actes pour les autres années. Quelques bas de page n’étaient pas lisibles. Le mariage est peut-être dans une paroisse voisine, ou avant 1770."
+   "texte": "Cet acte nommerait les parents de Joseph Lenormand. Leur fils Jean naît à Iffendic en juin 1778. Une lecture rapide des registres d’Iffendic de 1770 à 1777 ne montre pas ce mariage : les listes de bans pour 1772 à 1775, les pages d’actes pour les autres années. Quelques bas de page n’étaient pas lisibles. Le mariage est peut-être dans une paroisse voisine, ou avant 1770. Son acte de sépulture de 1785 ne nomme pas ses parents."
+  },
+  {
+   "titre": "Le mariage d’Alexandre Minier et Anne Coudray",
+   "sosa": 238,
+   "texte": "Cet acte nommerait leurs parents à tous les deux. Une lecture rapide des registres de Saint-Gonlay de 1780 à 1790 ne le montre pas : les premières pages de chaque année ont été lues, pas toutes les suivantes. Aucun baptême d’un de leurs enfants n’y apparaît non plus. Le couple vivait peut-être dans une paroisse voisine avant 1792."
   },
   {
    "titre": "Les Le Goff à Malansac",
