@@ -4580,8 +4580,12 @@
    "naissance": "vers 1744",
    "metier": "meunier",
    "bref": "Meunier du moulin du Faux, à Gaël",
-   "note": "En 1821, il a soixante-dix-sept ans et assiste au mariage de sa fille. Un autre Jean Levite, meunier au Faux, quarante ans, est témoin en 1829. Le lien passe par le relevé du mariage de Marie Rose, en 1858 : il la dit de Gaël et nomme son père.",
+   "note": "Il assiste au mariage de sa fille en juin 1821 et meurt au moulin deux mois plus tard, à soixante-dix-sept ans. Son gendre Louis Hervé et son fils Jean déclarent sa mort. Ce fils est lui aussi meunier au Faux. Le lien passe par le relevé du mariage de Marie Rose, en 1858 : il la dit de Gaël et nomme son père.",
    "sources": [
+    {
+     "nom": "Acte de décès de Jean Levit, Gaël, 6 septembre 1821, vues 28 et 29 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240155&idfic=282105&ref=240155&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
     {
      "nom": "Acte de mariage, Gaël, 28 juin 1821, vue 23 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240155&idfic=282105&ref=240155&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
@@ -4591,15 +4595,22 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240151&idfic=282101&ref=240151&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve"
+   "preuve": "releve",
+   "lieu_naissance": "Quédillac, Ille-et-Vilaine",
+   "deces": "5 septembre 1821",
+   "lieu_deces": "Gaël, Ille-et-Vilaine"
   },
   {
    "sosa": 231,
    "prenoms": "Catherine",
    "nom": "Levacher",
    "bref": "Femme du meunier du Faux",
-   "note": "Elle a sa fille Rose Jeanne à Gaël en 1799. Le lien passe par le relevé du mariage de Marie Rose, en 1858 : il la dit de Gaël et nomme son père.",
+   "note": "Elle a sa fille Rose Jeanne à Gaël en 1799. Veuve, elle meurt au Faux à soixante-dix ans. Son gendre Louis Hervé et son fils Jean déclarent sa mort. Le lien passe par le relevé du mariage de Marie Rose, en 1858 : il la dit de Gaël et nomme son père.",
    "sources": [
+    {
+     "nom": "Acte de décès de Catherine Levacher, Gaël, 23 mars 1830, vue 11 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240164&idfic=282114&ref=240164&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
     {
      "nom": "Acte de naissance, Gaël, 10 messidor an 7 (28 juin 1799), vue 40 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240151&idfic=282101&ref=240151&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
@@ -4609,7 +4620,11 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240155&idfic=282105&ref=240155&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve"
+   "preuve": "releve",
+   "naissance": "vers 1760",
+   "lieu_naissance": "Landujan, Ille-et-Vilaine",
+   "deces": "22 mars 1830",
+   "lieu_deces": "Gaël, Ille-et-Vilaine"
   },
   {
    "sosa": 232,
@@ -6333,6 +6348,60 @@
     {
      "nom": "Acte de décès de Jean Hervé, Gaël, 15 janvier 1821, vue 3 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240155&idfic=282105&ref=240155&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "releve"
+  },
+  {
+   "sosa": 460,
+   "prenoms": "Mathurin",
+   "nom": "Levit",
+   "note": "L’acte de décès de son fils Jean le nomme. Le lien passe par le relevé du mariage de Marie Rose, en 1858 : il la dit de Gaël et nomme son père.",
+   "sources": [
+    {
+     "nom": "Acte de décès de Jean Levit, Gaël, 6 septembre 1821, vues 28 et 29 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240155&idfic=282105&ref=240155&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "releve"
+  },
+  {
+   "sosa": 461,
+   "prenoms": "Julienne",
+   "nom": "Fleuré",
+   "note": "L’acte de décès de son fils Jean la nomme. Son nom se lit mal : Fleuré ou Fleury. Le lien passe par le relevé du mariage de Marie Rose, en 1858 : il la dit de Gaël et nomme son père.",
+   "sources": [
+    {
+     "nom": "Acte de décès de Jean Levit, Gaël, 6 septembre 1821, vues 28 et 29 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240155&idfic=282105&ref=240155&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "releve"
+  },
+  {
+   "sosa": 462,
+   "prenoms": "Pierre",
+   "nom": "Levacher",
+   "deces": "avant 1830",
+   "note": "L’acte de décès de sa fille Catherine le nomme. Le lien passe par le relevé du mariage de Marie Rose, en 1858 : il la dit de Gaël et nomme son père.",
+   "sources": [
+    {
+     "nom": "Acte de décès de Catherine Levacher, Gaël, 23 mars 1830, vue 11 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240164&idfic=282114&ref=240164&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "releve"
+  },
+  {
+   "sosa": 463,
+   "prenoms": "Jeanne",
+   "nom": "Virolet",
+   "deces": "avant 1830",
+   "note": "L’acte de décès de sa fille Catherine la nomme. Son nom se lit mal : Virolet ou Vivolet. Le lien passe par le relevé du mariage de Marie Rose, en 1858 : il la dit de Gaël et nomme son père.",
+   "sources": [
+    {
+     "nom": "Acte de décès de Catherine Levacher, Gaël, 23 mars 1830, vue 11 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=240164&idfic=282114&ref=240164&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "releve"
