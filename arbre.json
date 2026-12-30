@@ -4650,7 +4650,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265291&idfic=307376&ref=265291&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     },
     {
-     "nom": "Sépulture d’Anne Aubrée, sa première femme, Iffendic, 30 octobre 1773, vue 28 (archives d’Ille-et-Vilaine)",
+     "nom": "Sépulture d’Anne Aubrée, sa première femme, Iffendic, automne 1773, vue 28 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265290&idfic=307375&ref=265290&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
@@ -4658,7 +4658,7 @@
    "bref": "Marié deux fois, mort quand son fils a sept ans",
    "naissance": "vers 1737",
    "lieu_deces": "Iffendic, Ille-et-Vilaine",
-   "note": "Il se marie deux fois. Sa première femme, Anne Aubrée, meurt à la Gautrais, à Iffendic, le 29 octobre 1773, à environ trente-quatre ans. Il épouse Anne Pierre le 8 février 1774. Il meurt au même village et il est enterré le lendemain devant sa veuve. L’acte de 1785 lui donne environ quarante-huit ans, mais le mot « quarante » est surchargé."
+   "note": "Il se marie deux fois. Sa première femme, Anne Aubrée, meurt à la Gautrais, à Iffendic, à l’automne 1773, à environ trente-quatre ans. Il épouse Anne Pierre le 8 février 1774. Il meurt au même village et il est enterré le lendemain devant sa veuve. L’acte de 1785 lui donne environ quarante-huit ans, mais le mot « quarante » est surchargé."
   },
   {
    "sosa": 233,
@@ -11578,19 +11578,19 @@
     },
     {
      "sosa": 232,
-     "titre": "Joseph Lenormand se remarie cent un jours après l’enterrement de sa femme, en 1774",
-     "texte": "Anne Aubrée est enterrée le 30 octobre 1773, à environ trente-quatre ans. Joseph épouse Anne Pierre le 8 février 1774. Un Jacques Pierre était à l’enterrement : c’est le nom du père de la mariée, sans doute le même homme.",
-     "cle": "joseph-lenormand-se-remarie-cent-un-jours-apres-l-enterrement-de-sa-femme-en-1774",
+     "titre": "Joseph Lenormand se remarie quelques mois après l’enterrement de sa femme, en 1774",
+     "texte": "Anne Aubrée est enterrée à l’automne 1773, à environ trente-quatre ans. Joseph épouse Anne Pierre le 8 février 1774. Un Jacques Pierre était à l’enterrement : c’est le nom du père de la mariée, sans doute le même homme.",
+     "cle": "joseph-lenormand-se-remarie-quelques-mois-apres-l-enterrement-de-sa-femme-en-1774",
      "image": "actes/1773-sepulture-anne-aubree-iffendic.jpg",
-     "legende": "Sépulture d’Anne Aubrée, 30 octobre 1773",
+     "legende": "Sépulture d’Anne Aubrée, automne 1773",
      "credit": "Archives départementales d’Ille-et-Vilaine",
      "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265290&idfic=307375&ref=265290&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
-     "confiance": 92,
-     "pourquoi": "Les deux dates sont écrites en clair, et le mariage dit Joseph veuf d’Anne Aubrée. Que Jacques Pierre soit le même homme est déduit de son nom.",
+     "confiance": 85,
+     "pourquoi": "L’acte d’Anne Aubrée dit « trentième octobre », mais il est écrit entre un acte du 29 septembre et un acte du 1er octobre. Le curé s’est peut-être trompé de mois : le délai est de 101 ou de 131 jours. Que Jacques Pierre soit le même homme est déduit de son nom.",
      "sources": [
       {
        "document": "Sépulture d’Anne Aubrée, Iffendic",
-       "date": "1773-10-30",
+       "date": "1773",
        "archives": "Archives départementales d’Ille-et-Vilaine, vue 28",
        "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265290&idfic=307375&ref=265290&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
        "passage": "anne aubri decedée hier a la gautrais agée d’environ trente quatre ans a eté inhumée dans le cimetiere de notre eglise en presence de joseph le normand son veuf jacques pierre […] Le trentieme octobre 1773"
@@ -14794,10 +14794,10 @@
    "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265289&idfic=307374&ref=265289&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
   },
   {
-   "date": "30 octobre 1773",
+   "date": "automne 1773",
    "titre": "Sépulture d’Anne Aubrée, première femme de Joseph Lenormand",
    "commune": "Iffendic",
-   "dit": "Vue 28. Anne meurt la veille à la Gautrais, à environ trente-quatre ans. Son mari Joseph Lenormand est là, avec un Jacques Pierre. Archives départementales d’Ille-et-Vilaine.",
+   "dit": "Vue 28. L’acte dit « trentième octobre », mais il est écrit entre un acte du 29 septembre et un acte du 1er octobre. Anne meurt la veille à la Gautrais, à environ trente-quatre ans. Son mari Joseph Lenormand est là, avec un Jacques Pierre. Archives départementales d’Ille-et-Vilaine.",
    "fichier": "actes/1773-sepulture-anne-aubree-iffendic.jpg",
    "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265290&idfic=307375&ref=265290&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
   },
