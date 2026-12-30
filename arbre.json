@@ -3095,16 +3095,20 @@
     {
      "nom": "Acte de mariage, Arthon, 19 juin 1862, image 3, n°4 (archives de Loire-Atlantique)",
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
+     "nom": "Acte de naissance de François Leray, Frossay, 29 nivôse an X (19 janvier 1802), image 9, n°32 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
    "preuve": "acte",
-   "naissance": "9 janvier 1802",
+   "naissance": "19 janvier 1802",
    "lieu_naissance": "Frossay, Loire-Atlantique",
    "deces": "27 février 1835",
    "lieu_deces": "Arthon-en-Retz, Loire-Atlantique",
    "mariage": "21 septembre 1830 à Arthon-en-Retz",
    "metier": "laboureur",
-   "note": "Il meurt à 33 ans. Son fils Pierre a 3 ans. La table des mariages date son mariage du 27 septembre ; l’acte dit le 21. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray."
+   "note": "Il meurt à 33 ans. Son fils Pierre a 3 ans. La table des mariages date son mariage du 27 septembre ; l’acte dit le 21. Il naît à midi à la Bournière, à Frossay. L’acte de naissance dit le 29 nivôse an X, le 19 janvier ; son acte de mariage écrit le 9. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray."
   },
   {
    "sosa": 125,
@@ -4873,12 +4877,28 @@
     {
      "nom": "Acte de mariage, Arthon, 21 septembre 1830, images 7 et 8, n°12 (archives de Loire-Atlantique)",
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
+     "nom": "Acte de mariage de Jean Leray et Jeanne Gautier, Frossay, 30 floréal an VII (19 mai 1799), images 40 et 41, n°69 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
+     "nom": "Baptême de Jean Leray, Vue, 19 juillet 1774, image 7, n°47 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
+     "nom": "Acte de naissance de François Leray, Frossay, 29 nivôse an X (19 janvier 1802), image 9, n°32 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
    "preuve": "acte",
    "deces": "après 1830",
    "metier": "laboureur",
-   "note": "En 1830, il habite le village de la Boulais, à Arthon. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray."
+   "note": "En 1830, il habite le village de la Boulais, à Arthon. Il naît à la Pinellerie, à Vue, et il est baptisé le jour même. Quand il se marie, il est laboureur à Frossay et son père est là. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray.",
+   "naissance": "19 juillet 1774",
+   "lieu_naissance": "Vue, Loire-Atlantique",
+   "mariage": "19 mai 1799 à Frossay",
+   "bref": "Laboureur, né à Vue"
   },
   {
    "sosa": 249,
@@ -4888,11 +4908,23 @@
     {
      "nom": "Acte de mariage, Arthon, 21 septembre 1830, images 7 et 8, n°12 (archives de Loire-Atlantique)",
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
+     "nom": "Acte de mariage de Jean Leray et Jeanne Gautier, Frossay, 30 floréal an VII (19 mai 1799), images 40 et 41, n°69 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
+     "nom": "Acte de naissance de François Leray, Frossay, 29 nivôse an X (19 janvier 1802), image 9, n°32 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
    "preuve": "acte",
    "deces": "après 1830",
-   "note": "Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray."
+   "note": "Son père assiste à son mariage. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray.",
+   "naissance": "11 janvier 1779",
+   "lieu_naissance": "Saint-Viaud, Loire-Atlantique",
+   "mariage": "19 mai 1799 à Frossay",
+   "bref": "Mariée à vingt ans"
   },
   {
    "sosa": 250,
@@ -4906,13 +4938,17 @@
     {
      "nom": "Acte de mariage, Arthon, 21 septembre 1830, images 7 et 8, n°12 (archives de Loire-Atlantique)",
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
+     "nom": "Baptême de Jean Bourreau, Vue, 28 octobre 1769, image 12 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
    "preuve": "acte",
    "deces": "28 juillet 1817",
    "lieu_deces": "Arthon-en-Retz, Loire-Atlantique",
-   "note": "Il meurt à 48 ans au village de la Janvrais. L’acte écrit son nom Bourraud. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray.",
-   "naissance": "vers 1769",
+   "note": "Il meurt à 48 ans au village de la Janvrais. L’acte écrit son nom Bourraud. Il naît à la Sauvageais, à Vue, et il est baptisé le jour même. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray.",
+   "naissance": "28 octobre 1769",
    "lieu_naissance": "Vue, Loire-Atlantique",
    "metier": "laboureur"
   },
@@ -6682,31 +6718,140 @@
    "bref": "Mère d’Eustache Denouard"
   },
   {
+   "sosa": 496,
+   "prenoms": "Jean",
+   "nom": "Leray",
+   "naissance": "vers 1748",
+   "deces": "après mai 1799",
+   "mariage": "sans doute le 7 janvier 1766 à Frossay",
+   "metier": "laboureur",
+   "note": "Son fils Jean naît à la Pinellerie, à Vue. En 1799, il assiste à son mariage à Frossay. Il a cinquante et un ans. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray.",
+   "sources": [
+    {
+     "nom": "Acte de mariage de Jean Leray et Jeanne Gautier, Frossay, 30 floréal an VII (19 mai 1799), images 40 et 41, n°69 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
+     "nom": "Baptême de Jean Leray, Vue, 19 juillet 1774, image 7, n°47 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
+     "nom": "Mariage de Jean Leray et Jeanne Girard, Frossay, 7 janvier 1766, image 1 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    }
+   ],
+   "preuve": "acte",
+   "bref": "Laboureur à Vue en 1774"
+  },
+  {
+   "sosa": 497,
+   "prenoms": "Jeanne",
+   "nom": "Girard",
+   "mariage": "sans doute le 7 janvier 1766 à Frossay",
+   "note": "Le baptême et l’acte de mariage de son fils Jean la nomment. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray.",
+   "sources": [
+    {
+     "nom": "Acte de mariage de Jean Leray et Jeanne Gautier, Frossay, 30 floréal an VII (19 mai 1799), images 40 et 41, n°69 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
+     "nom": "Baptême de Jean Leray, Vue, 19 juillet 1774, image 7, n°47 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
+     "nom": "Mariage de Jean Leray et Jeanne Girard, Frossay, 7 janvier 1766, image 1 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    }
+   ],
+   "preuve": "acte",
+   "bref": "Mère de Jean Leray"
+  },
+  {
+   "sosa": 498,
+   "prenoms": "Jean",
+   "nom": "Gautier",
+   "naissance": "vers 1736",
+   "deces": "après mai 1799",
+   "note": "Il assiste au mariage de sa fille Jeanne en 1799. Il a soixante-trois ans. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray.",
+   "sources": [
+    {
+     "nom": "Acte de mariage de Jean Leray et Jeanne Gautier, Frossay, 30 floréal an VII (19 mai 1799), images 40 et 41, n°69 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    }
+   ],
+   "preuve": "acte",
+   "bref": "Père de Jeanne Gautier"
+  },
+  {
+   "sosa": 499,
+   "prenoms": "Marie",
+   "nom": "Normand",
+   "note": "L’acte de mariage de sa fille Jeanne, en 1799, la nomme. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray.",
+   "sources": [
+    {
+     "nom": "Acte de mariage de Jean Leray et Jeanne Gautier, Frossay, 30 floréal an VII (19 mai 1799), images 40 et 41, n°69 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    }
+   ],
+   "preuve": "acte",
+   "bref": "Mère de Jeanne Gautier"
+  },
+  {
    "sosa": 500,
    "prenoms": "Pierre",
    "nom": "Bourreau",
-   "metier": "laboureur",
-   "note": "L’acte de décès de son fils Jean le nomme. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray.",
+   "metier": "laboureur à bœufs",
+   "note": "L’acte de décès de son fils Jean le nomme. Il se marie à environ vingt-six ans, devant son père. Le couple vit à la Vaillanterie, puis à la Sauvageais. Un autre Pierre Bourreau et une autre Jeanne Bouteau se marient à Vue en 1766 et vivent à la Nogalais : ce ne sont pas eux. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray.",
    "sources": [
     {
      "nom": "Acte de décès, Arthon, 29 juillet 1817, image 7, n°24 (archives de Loire-Atlantique)",
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
+     "nom": "Mariage de Pierre Bourreau et Jeanne Bouteau, Vue, 3 février 1756, image 4 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
+     "nom": "Baptême de Jean Bourreau, Vue, 28 octobre 1769, image 12 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
+     "nom": "Sépulture d’Anne Bourreau, Vue, 29 septembre 1763, image 10 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "acte"
+   "preuve": "acte",
+   "naissance": "vers 1730",
+   "lieu_naissance": "Vue, Loire-Atlantique",
+   "mariage": "3 février 1756 à Vue"
   },
   {
    "sosa": 501,
    "prenoms": "Jeanne",
    "nom": "Bouteau",
-   "note": "L’acte de décès de son fils Jean la nomme. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray.",
+   "note": "L’acte de décès de son fils Jean la nomme. Elle se marie à environ vingt-trois ans. Ses parents sont morts. Ses frères Jacques et Julien, de Frossay, sont témoins. Jacques est le parrain d’un de ses fils en 1767. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray.",
    "sources": [
     {
      "nom": "Acte de décès, Arthon, 29 juillet 1817, image 7, n°24 (archives de Loire-Atlantique)",
      "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
+     "nom": "Mariage de Pierre Bourreau et Jeanne Bouteau, Vue, 3 février 1756, image 4 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
+     "nom": "Baptême de Jean Bourreau, Vue, 28 octobre 1769, image 12 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
+     "nom": "Baptême de Pierre Bourreau, son fils, Vue, 19 janvier 1767, image 2 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
     }
    ],
-   "preuve": "acte"
+   "preuve": "acte",
+   "naissance": "vers 1733",
+   "lieu_naissance": "Rouans, Loire-Atlantique",
+   "mariage": "3 février 1756 à Vue"
   },
   {
    "sosa": 502,
@@ -7848,6 +7993,129 @@
    ],
    "preuve": "acte",
    "bref": "Mère de Jeanne Mouazan"
+  },
+  {
+   "sosa": 992,
+   "prenoms": "Jean",
+   "nom": "Leray",
+   "deces": "avant janvier 1766",
+   "note": "Il est mort quand son fils Jean se marie à Frossay, le 7 janvier 1766. Le lien est déduit : le couple marié en 1766 porte les mêmes noms que les parents du Jean Leray né en 1774, et le marié est mineur, comme le veut l’âge donné en 1799. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Leray et Jeanne Girard, Frossay, 7 janvier 1766, image 1 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    }
+   ],
+   "preuve": "recoupe",
+   "bref": "Sans doute le père de Jean Leray"
+  },
+  {
+   "sosa": 993,
+   "prenoms": "Marie",
+   "nom": "Bouchereau",
+   "deces": "avant janvier 1766",
+   "note": "Elle est morte quand son fils Jean se marie à Frossay, le 7 janvier 1766. Son nom se lit Bouchereau. Le lien est déduit : le couple marié en 1766 porte les mêmes noms que les parents du Jean Leray né en 1774, et le marié est mineur, comme le veut l’âge donné en 1799. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Leray et Jeanne Girard, Frossay, 7 janvier 1766, image 1 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    }
+   ],
+   "preuve": "recoupe",
+   "bref": "Sans doute la mère de Jean Leray"
+  },
+  {
+   "sosa": 994,
+   "prenoms": "Joachim",
+   "nom": "Girard",
+   "deces": "après janvier 1766",
+   "note": "Il assiste au mariage de sa fille Jeanne à Frossay, le 7 janvier 1766, et donne son accord. Le lien est déduit : le couple marié en 1766 porte les mêmes noms que les parents du Jean Leray né en 1774, et le marié est mineur, comme le veut l’âge donné en 1799. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Leray et Jeanne Girard, Frossay, 7 janvier 1766, image 1 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    }
+   ],
+   "preuve": "recoupe",
+   "bref": "Sans doute le père de Jeanne Girard"
+  },
+  {
+   "sosa": 995,
+   "prenoms": "Renée",
+   "nom": "Reliquet",
+   "note": "L’acte de mariage de sa fille Jeanne, en 1766, la nomme. Le lien est déduit : le couple marié en 1766 porte les mêmes noms que les parents du Jean Leray né en 1774, et le marié est mineur, comme le veut l’âge donné en 1799. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Leray et Jeanne Girard, Frossay, 7 janvier 1766, image 1 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    }
+   ],
+   "preuve": "recoupe",
+   "bref": "Sans doute la mère de Jeanne Girard"
+  },
+  {
+   "sosa": 1000,
+   "prenoms": "Pierre",
+   "nom": "Bourreau",
+   "deces": "après septembre 1763",
+   "note": "Il assiste au mariage de son fils Pierre en 1756. En septembre 1763, il est à l’enterrement de sa petite-fille Anne, à Vue. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Bourreau et Jeanne Bouteau, Vue, 3 février 1756, image 4 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    },
+    {
+     "nom": "Sépulture d’Anne Bourreau, Vue, 29 septembre 1763, image 10 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    }
+   ],
+   "preuve": "acte",
+   "bref": "Père de Pierre Bourreau"
+  },
+  {
+   "sosa": 1001,
+   "prenoms": "Marie",
+   "nom": "Le Teurtre",
+   "deces": "avant février 1756",
+   "note": "L’acte de mariage de son fils Pierre la nomme et dit qu’elle est morte. Son nom se lit mal : l’encre est très pâle. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Bourreau et Jeanne Bouteau, Vue, 3 février 1756, image 4 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    }
+   ],
+   "preuve": "acte",
+   "bref": "Mère de Pierre Bourreau"
+  },
+  {
+   "sosa": 1002,
+   "prenoms": "Jacques",
+   "nom": "Bouteau",
+   "deces": "avant février 1756",
+   "note": "L’acte de mariage de sa fille Jeanne le nomme et dit qu’il est mort. Sa fille est née à Rouans. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Bourreau et Jeanne Bouteau, Vue, 3 février 1756, image 4 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    }
+   ],
+   "preuve": "acte",
+   "bref": "Père de Jeanne Bouteau"
+  },
+  {
+   "sosa": 1003,
+   "prenoms": "Marie",
+   "nom": "Leray",
+   "deces": "avant février 1756",
+   "note": "L’acte de mariage de sa fille Jeanne la nomme et dit qu’elle est morte. Il écrit son nom Le Ray. Cette branche n’est pas prouvée. Elle tient si la mère de Jeanne est la fille ou la nièce de Pierre Leray : voir Pierre Leray.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Bourreau et Jeanne Bouteau, Vue, 3 février 1756, image 4 (archives de Loire-Atlantique)",
+     "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux"
+    }
+   ],
+   "preuve": "acte",
+   "bref": "Mère de Jeanne Bouteau"
   },
   {
    "sosa": 1584,
