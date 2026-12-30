@@ -4784,11 +4784,15 @@
     {
      "nom": "Acte de décès, Saint-Gonlay, mai 1807 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=381576&idfic=473408&ref=381576&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Baptême de Françoise Michelle, leur fille, Saint-Gonlay, 25 octobre 1781, vue 9 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=381307&idfic=473139&ref=381307&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
    "bref": "Cultivateur au Plessis, à Saint-Gonlay",
-   "note": "Veuf d’Anne Coudray, il s’est remarié avec Jeanne, qui déclare sa mort. À la place du nom de ses parents, le maire écrit « Nihil », rien en latin.",
+   "note": "Veuf d’Anne Coudray, il s’est remarié avec Jeanne, qui déclare sa mort. À la place du nom de ses parents, le maire écrit « Nihil », rien en latin. Une première fille, Françoise Michelle, naît au Quémartin, à Saint-Gonlay, en octobre 1781.",
    "naissance": "vers 1749",
    "metier": "cultivateur"
   },
@@ -4798,7 +4802,7 @@
    "nom": "Coudray",
    "deces": "15 ou 16 septembre 1800",
    "lieu_deces": "Saint-Gonlay, Ille-et-Vilaine",
-   "note": "L’acte de mariage de sa fille date sa mort du 29 fructidor an VIII, le 16 septembre 1800. La table des décès de Saint-Gonlay écrit le 28. L’acte lui-même manque : aucun registre des décès de l’an VIII n’est en ligne pour Saint-Gonlay. La table écrit clairement son nom, Coudray.",
+   "note": "L’acte de mariage de sa fille date sa mort du 29 fructidor an VIII, le 16 septembre 1800. La table des décès de Saint-Gonlay écrit le 28. L’acte lui-même manque : aucun registre des décès de l’an VIII n’est en ligne pour Saint-Gonlay. La table écrit clairement son nom, Coudray. Le baptême de sa fille Françoise Michelle, en 1781, l’écrit plutôt « Cœurdray ».",
    "sources": [
     {
      "nom": "Table des décès, Saint-Gonlay, 1793-1802, vue 11 (archives d’Ille-et-Vilaine)",
@@ -4811,6 +4815,10 @@
     {
      "nom": "Baptême, Saint-Gonlay, 19 juin 1792 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=381330&idfic=473162&ref=381330&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Baptême de Françoise Michelle, leur fille, Saint-Gonlay, 25 octobre 1781, vue 9 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=381307&idfic=473139&ref=381307&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
@@ -6489,11 +6497,15 @@
    "prenoms": "Jeanne",
    "nom": "Deniaux",
    "deces": "avant septembre 1835",
-   "note": "L’acte de décès de son fils Louis la nomme. Son nom semble écrit Deniaux.",
+   "note": "L’acte de décès de son fils Louis la nomme, et son nom y semble écrit Deniaux. En décembre 1768, un Pierre Odye et sa femme font baptiser un fils à Iffendic : le nom Deniaux y est clair, mais le prénom est Anne. C’est peut-être le même couple.",
    "sources": [
     {
      "nom": "Acte de décès de Louis Odye, Iffendic, 2 septembre 1835, n°190, vue 33 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265530&idfic=307615&ref=265530&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Baptême de Joseph François Odye, Iffendic, 24 décembre 1768, vue 29 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265285&idfic=307370&ref=265285&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte"
@@ -8880,12 +8892,17 @@
   {
    "titre": "Le mariage de Joseph Lenormand et Anne Pierre",
    "sosa": 232,
-   "texte": "Cet acte nommerait les parents de Joseph Lenormand. Leur fils Jean naît à Iffendic en juin 1778. Une lecture rapide des registres d’Iffendic de 1770 à 1777 ne montre pas ce mariage : les listes de bans pour 1772 à 1775, les pages d’actes pour les autres années. Quelques bas de page n’étaient pas lisibles. Le mariage est peut-être dans une paroisse voisine, ou avant 1770. Son acte de sépulture de 1785 ne nomme pas ses parents."
+   "texte": "Cet acte nommerait les parents de Joseph Lenormand. Leur fils Jean naît à Iffendic en juin 1778. Les registres d’Iffendic de 1759, 1768 et 1769 ont été lus en entier, sauf les bas de page et quelques pages tachées : le mariage n’y est pas. Ceux de 1770 à 1777 n’ont eu qu’une lecture rapide. Un Joseph Lenormand marié à Anne Aubrée fait baptiser une fille en mars 1768 et un fils en 1770, à la Gautrais, le village où notre Joseph meurt en 1785. C’est peut-être lui, avec une première femme : le mariage avec Anne Pierre serait alors après 1770. Aucun acte ne le dit encore."
+  },
+  {
+   "titre": "Le mariage d’Eustache Denouard et Françoise Dubois",
+   "sosa": 236,
+   "texte": "Cet acte nommerait les parents de Françoise Dubois. Leur fils François est baptisé à La Nouaye en octobre 1770, et ils ont aussi un fils Jean et un fils Pierre. Le mariage n’est pas dans les registres lus en entier, sauf quelques bas de page : Iffendic en 1759, 1768 et 1769, Pleumeleuc et La Nouaye en 1768 et 1769. Les années 1760 à 1767 restent à lire dans les trois paroisses."
   },
   {
    "titre": "Le mariage d’Alexandre Minier et Anne Coudray",
    "sosa": 238,
-   "texte": "Cet acte nommerait leurs parents à tous les deux. Une lecture rapide des registres de Saint-Gonlay de 1780 à 1790 ne le montre pas : les premières pages de chaque année ont été lues, pas toutes les suivantes. Aucun baptême d’un de leurs enfants n’y apparaît non plus. Le couple vivait peut-être dans une paroisse voisine avant 1792."
+   "texte": "Cet acte nommerait leurs parents à tous les deux. Le couple est marié avant octobre 1781 : une fille, Françoise Michelle, est baptisée ce mois-là à Saint-Gonlay. Les registres de Saint-Gonlay de 1778 à 1783 ont été lus en entier, sauf quelques bas de page, et le mariage n’y est pas. Ceux de 1776 et 1777 ont été lus en partie. Le mariage est peut-être plus ancien, ou dans la paroisse d’Anne."
   },
   {
    "titre": "Les Le Goff à Malansac",
