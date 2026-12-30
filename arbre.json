@@ -6515,7 +6515,7 @@
    "prenoms": "Michel",
    "nom": "Lenormand",
    "deces": "avant janvier 1774",
-   "note": "L’acte de mariage de son fils Joseph le nomme. Il est déjà mort aux fiançailles, le 18 janvier 1774. En février 1735, il vit avec sa femme au village de la Cordonnais, à Iffendic. Leur fille Guillemette y est baptisée le 10. La marraine est sa grand-mère, Guillemette Mercerays. L’acte ne dit pas de quel côté.",
+   "note": "L’acte de mariage de son fils Joseph le nomme. Il est déjà mort aux fiançailles, le 18 janvier 1774. En février 1735, il vit avec sa femme au village de la Cordonnais, à Iffendic. Leur fille Guillemette y est baptisée le 10. La marraine est sa grand-mère, Guillemette Mercerays. L’acte ne dit pas de quel côté. Il se fiance avec Marie Lelu début février 1734, devant leurs deux pères. Ils se marient à Iffendic vers le 1er mars : le jour est difficile à lire. Son père meurt quelques jours plus tard.",
    "sources": [
     {
      "nom": "Mariage de Joseph Lenormand et Anne Pierre, Iffendic, 8 février 1774, vue 6 (archives d’Ille-et-Vilaine)",
@@ -6528,17 +6528,30 @@
     {
      "nom": "Même baptême, double du greffe, vue 10 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265257&idfic=307342&ref=265257&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Fiançailles de Michel Lenormand et Marie Lelu, Iffendic, février 1734, vue 224 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265159&idfic=307244&ref=265159&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage de Michel Lenormand et Marie Lelu, Iffendic, vers le 1er mars 1734, vue 227 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265159&idfic=307244&ref=265159&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Sépulture de Gilles Lenormand, Iffendic, début mars 1734, vue 229 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265159&idfic=307244&ref=265159&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
-   "bref": "Père de Joseph Lenormand"
+   "bref": "Père de Joseph Lenormand",
+   "mariage": "vers le 1er mars 1734 à Iffendic, Ille-et-Vilaine"
   },
   {
    "sosa": 465,
    "prenoms": "Marie",
    "nom": "Lelu",
    "deces": "avant janvier 1774",
-   "note": "L’acte de mariage de son fils Joseph la nomme. Elle est déjà morte aux fiançailles, le 18 janvier 1774. En février 1735, elle vit avec son mari au village de la Cordonnais, à Iffendic. Le parrain de leur fille Guillemette est le grand-père de l’enfant, Gilles Lelu.",
+   "note": "L’acte de mariage de son fils Joseph la nomme. Elle est déjà morte aux fiançailles, le 18 janvier 1774. En février 1735, elle vit avec son mari au village de la Cordonnais, à Iffendic. Le parrain de leur fille Guillemette est le grand-père de l’enfant, Gilles Lelu. Elle se fiance avec Michel Lenormand début février 1734, devant leurs deux pères. Ils se marient à Iffendic vers le 1er mars : le jour est difficile à lire.",
    "sources": [
     {
      "nom": "Mariage de Joseph Lenormand et Anne Pierre, Iffendic, 8 février 1774, vue 6 (archives d’Ille-et-Vilaine)",
@@ -6551,10 +6564,19 @@
     {
      "nom": "Même baptême, double du greffe, vue 10 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265257&idfic=307342&ref=265257&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Fiançailles de Michel Lenormand et Marie Lelu, Iffendic, février 1734, vue 224 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265159&idfic=307244&ref=265159&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage de Michel Lenormand et Marie Lelu, Iffendic, vers le 1er mars 1734, vue 227 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265159&idfic=307244&ref=265159&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
-   "bref": "Mère de Joseph Lenormand"
+   "bref": "Mère de Joseph Lenormand",
+   "mariage": "vers le 1er mars 1734 à Iffendic, Ille-et-Vilaine"
   },
   {
    "sosa": 466,
@@ -8027,11 +8049,50 @@
    "bref": "Mère de Gillette Guillemot"
   },
   {
+   "sosa": 928,
+   "prenoms": "Gilles",
+   "nom": "Lenormand",
+   "deces": "début mars 1734",
+   "lieu_deces": "Iffendic, Ille-et-Vilaine",
+   "note": "Il est présent aux fiançailles de son fils Michel, à Iffendic, début février 1734. Il meurt au village de la Cordonnais, quelques jours après le mariage. Il est enterré dans l’église début mars. Olivier et Michel, ses enfants, sont là.",
+   "sources": [
+    {
+     "nom": "Fiançailles de Michel Lenormand et Marie Lelu, Iffendic, février 1734, vue 224 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265159&idfic=307244&ref=265159&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Sépulture de Gilles Lenormand, Iffendic, début mars 1734, vue 229 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265159&idfic=307244&ref=265159&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "acte",
+   "bref": "Père de Michel Lenormand"
+  },
+  {
+   "sosa": 929,
+   "prenoms": "Guillemette",
+   "nom": "Mercerays",
+   "deces": "après février 1735",
+   "note": "Elle est nommée la première, avant Olivier et Michel Lenormand, à l’enterrement de Gilles Lenormand en mars 1734. Le 10 février 1735, elle est la marraine de Guillemette, fille de Michel, et l’acte l’appelle sa grand-mère. Aucun de ces actes n’écrit qu’elle est la mère de Michel.",
+   "sources": [
+    {
+     "nom": "Sépulture de Gilles Lenormand, Iffendic, début mars 1734, vue 229 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265159&idfic=307244&ref=265159&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Baptême de Guillemette Lenormand, Iffendic, 10 février 1735, vue 10 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265160&idfic=307245&ref=265160&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    }
+   ],
+   "preuve": "recoupe",
+   "bref": "Sans doute la mère de Michel Lenormand"
+  },
+  {
    "sosa": 930,
    "prenoms": "Gilles",
    "nom": "Lelu",
    "deces": "après février 1735",
-   "note": "Il est le parrain de Guillemette Lenormand, fille de Marie Lelu, à Iffendic, le 10 février 1735. L’acte l’appelle son grand-père. Il porte le nom de la mère : c’est donc le père de Marie.",
+   "note": "Il est le parrain de Guillemette Lenormand, fille de Marie Lelu, à Iffendic, le 10 février 1735. L’acte l’appelle son grand-père. Il porte le nom de la mère : c’est donc le père de Marie. L’acte de fiançailles de février 1734 le dit bien père de la fille.",
    "sources": [
     {
      "nom": "Baptême de Guillemette Lenormand, Iffendic, 10 février 1735, vue 10 (archives d’Ille-et-Vilaine)",
@@ -8040,9 +8101,13 @@
     {
      "nom": "Même baptême, double du greffe, vue 10 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265257&idfic=307342&ref=265257&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Fiançailles de Michel Lenormand et Marie Lelu, Iffendic, février 1734, vue 224 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265159&idfic=307244&ref=265159&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Père de Marie Lelu"
   },
   {
