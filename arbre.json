@@ -8296,7 +8296,7 @@
    "prenoms": "Jean",
    "nom": "Deniaux",
    "deces": "avant février 1746",
-   "note": "L’acte de mariage de sa fille Jeanne, en 1746, dit qu’il est mort. Il écrit son nom Deniault. Un fils, Eustache, est baptisé à Iffendic le 10 août 1723, puis Jeanne le 11 mars 1725. Leur mariage n’a pas été trouvé.",
+   "note": "L’acte de mariage de sa fille Jeanne, en 1746, dit qu’il est mort. Il écrit son nom Deniault. Un fils, Eustache, est baptisé à Iffendic le 10 août 1723, puis Jeanne le 11 mars 1725. Il épouse Nicole Laisné à Iffendic le 3 septembre 1720. L’acte ne nomme pas leurs parents. Un Pierre Deniaux et un Jean Laisné sont là.",
    "sources": [
     {
      "nom": "Fiançailles de Pierre Odye et Jeanne Deniaux, Iffendic, 4 février 1746, vue 6 (archives d’Ille-et-Vilaine)",
@@ -8313,17 +8313,22 @@
     {
      "nom": "Baptême de Jeanne Deniaux, Iffendic, 11 mars 1725, vue 14 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265159&idfic=307244&ref=265159&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage de Jean Deniaux et Nicole Laisné, Iffendic, 3 septembre 1720, vue 26 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265157&idfic=307242&ref=265157&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
-   "bref": "Père de Jeanne Deniaux"
+   "bref": "Père de Jeanne Deniaux",
+   "mariage": "3 septembre 1720 à Iffendic, Ille-et-Vilaine"
   },
   {
    "sosa": 939,
    "prenoms": "Nicole",
    "nom": "Laisné",
    "deces": "avant février 1746",
-   "note": "L’acte de mariage de sa fille Jeanne, en 1746, dit qu’elle est morte. Un fils, Eustache, est baptisé à Iffendic le 10 août 1723, puis Jeanne le 11 mars 1725. Leur mariage n’a pas été trouvé.",
+   "note": "L’acte de mariage de sa fille Jeanne, en 1746, dit qu’elle est morte. Un fils, Eustache, est baptisé à Iffendic le 10 août 1723, puis Jeanne le 11 mars 1725. Elle épouse Jean Deniaux à Iffendic le 3 septembre 1720. L’acte ne nomme pas leurs parents. Un Pierre Deniaux et un Jean Laisné sont là.",
    "sources": [
     {
      "nom": "Fiançailles de Pierre Odye et Jeanne Deniaux, Iffendic, 4 février 1746, vue 6 (archives d’Ille-et-Vilaine)",
@@ -8340,10 +8345,19 @@
     {
      "nom": "Baptême de Jeanne Deniaux, Iffendic, 11 mars 1725, vue 14 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265159&idfic=307244&ref=265159&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage de Jean Deniaux et Nicole Laisné, Iffendic, 3 septembre 1720, vue 26 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265157&idfic=307242&ref=265157&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Baptême d’une fille de Joseph Le Breton, Iffendic, 2 février 1721, vue 41 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265157&idfic=307242&ref=265157&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
-   "bref": "Mère de Jeanne Deniaux"
+   "bref": "Mère de Jeanne Deniaux",
+   "mariage": "3 septembre 1720 à Iffendic, Ille-et-Vilaine"
   },
   {
    "sosa": 940,
@@ -11693,6 +11707,34 @@
        "passage": "vûs les extraits mortuaires du pere et de la mere de l’epoux […] jean Le ray mineur d’ument decreté de justice […] jeanne girard fille de joachim girard present et consentant […] François Leray son cousin et son tuteur"
       }
      ]
+    },
+    {
+     "sosa": 938,
+     "titre": "Joseph Le Breton est témoin au mariage de Jean Deniaux, dont la femme devient marraine chez lui, en 1720",
+     "texte": "Jean Deniaux épouse Nicole Laisné à Iffendic le 3 septembre 1720. Cinq mois plus tard, Nicole Laisné est la marraine d’une fille de Joseph Le Breton. Près d’un siècle après, en 1816, un descendant des Le Breton épouse une descendante des Deniaux.",
+     "cle": "joseph-le-breton-est-temoin-au-mariage-de-jean-deniaux-dont-la-femme-devient-marraine-chez-lui-en-1720",
+     "image": "actes/1720-mariage-deniaux-laisne-iffendic.jpg",
+     "legende": "Mariage de Jean Deniaux et Nicole Laisné, 3 septembre 1720",
+     "credit": "Archives départementales d’Ille-et-Vilaine",
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265157&idfic=307242&ref=265157&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+     "confiance": 75,
+     "pourquoi": "Les deux actes se lisent bien et sont du même registre. Aucun ne dit que ce sont les mêmes personnes : c’est déduit des noms et des dates.",
+     "sources": [
+      {
+       "document": "Mariage de Jean Deniaux et Nicole Laisné, Iffendic",
+       "date": "1720-09-03",
+       "archives": "Archives départementales d’Ille-et-Vilaine, vue 26",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265157&idfic=307242&ref=265157&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+       "passage": "futur mariage entre jan deniaux et nicolle laisné tous deux de cette paroisse […] le 3e 7bre 1720 presens pierre deniaux, julien even joseph le breton jan laisné"
+      },
+      {
+       "document": "Baptême d’une fille de Joseph Le Breton, Iffendic",
+       "date": "1721-02-02",
+       "archives": "Archives départementales d’Ille-et-Vilaine, vue 41",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265157&idfic=307242&ref=265157&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+       "passage": "Le breton fille de Joseph Le breton et de Guillemette Minard (?) née d’hier au soir […] par Pierre de la lande et Nicolle Laisné ce 2e fevrier 1721"
+      }
+     ]
     }
    ]
   },
@@ -14454,6 +14496,22 @@
    "dit": "Sur la page de gauche. L’acte écrit « perrinne chereu ». Il ne nomme pas les parents.",
    "fichier": "actes/1720-mariage-rouillard-cherel-brehan.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6df843f6b8a224b5/daogrp/0/160"
+  },
+  {
+   "date": "3 septembre 1720",
+   "titre": "Mariage de Jean Deniaux et Nicole Laisné",
+   "commune": "Iffendic",
+   "dit": "Vue 26, page de gauche. Pierre Deniaux, Julien Even, Joseph Le Breton et Jean Laisné sont là. L’acte ne nomme pas les parents. Archives départementales d’Ille-et-Vilaine.",
+   "fichier": "actes/1720-mariage-deniaux-laisne-iffendic.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265157&idfic=307242&ref=265157&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
+   "date": "2 février 1721",
+   "titre": "Baptême d’une fille de Joseph Le Breton et Guillemette Misnard",
+   "commune": "Iffendic",
+   "dit": "Vue 41, page de gauche. La marraine est Nicole Laisné. Archives départementales d’Ille-et-Vilaine.",
+   "fichier": "actes/1721-bapteme-le-breton-iffendic.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265157&idfic=307242&ref=265157&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
   },
   {
    "date": "2 septembre 1721",
