@@ -6656,11 +6656,17 @@
     {
      "nom": "Mariage de Louis Odye et Perrine Ronsin, Iffendic, 28 novembre 1793, vue 18 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265185&idfic=307270&ref=265185&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Baptême de Joseph Ronsin, Saint-Uniac, octobre 1745, vue 3 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=334967&idfic=378091&ref=334967&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
    "bref": "Père de Perrine Ronsin",
-   "note": "Il est originaire de Saint-Uniac. Il épouse Jeanne Mouazan à Iffendic le 18 février 1772. En novembre 1793, au mariage de sa fille Perrine, seule la mère est dite vivante."
+   "note": "Il naît à Saint-Uniac et il est baptisé le lendemain. Il épouse Jeanne Mouazan à Iffendic le 18 février 1772. En novembre 1793, au mariage de sa fille Perrine, seule la mère est dite vivante.",
+   "naissance": "14 octobre 1745",
+   "lieu_naissance": "Saint-Uniac, Ille-et-Vilaine"
   },
   {
    "sosa": 471,
@@ -7930,11 +7936,15 @@
    "prenoms": "Jean",
    "nom": "Ronsin",
    "deces": "après février 1772",
-   "note": "Il assiste au mariage de son fils Joseph, le 18 février 1772, et donne son accord. Son fils est originaire de Saint-Uniac.",
+   "note": "Il assiste au mariage de son fils Joseph, le 18 février 1772, et donne son accord. Joseph est né à Saint-Uniac en octobre 1745.",
    "sources": [
     {
      "nom": "Mariage de Joseph Ronsin et Jeanne Mouazan, Iffendic, 18 février 1772, vue 6 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265289&idfic=307374&ref=265289&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Baptême de Joseph Ronsin, Saint-Uniac, octobre 1745, vue 3 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=334967&idfic=378091&ref=334967&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
@@ -7944,11 +7954,15 @@
    "sosa": 941,
    "prenoms": "Marie",
    "nom": "Bossuet",
-   "note": "L’acte de mariage de son fils Joseph, en 1772, la nomme.",
+   "note": "L’acte de baptême de son fils Joseph, en 1745, et son acte de mariage, en 1772, la nomment.",
    "sources": [
     {
      "nom": "Mariage de Joseph Ronsin et Jeanne Mouazan, Iffendic, 18 février 1772, vue 6 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265289&idfic=307374&ref=265289&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Baptême de Joseph Ronsin, Saint-Uniac, octobre 1745, vue 3 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=334967&idfic=378091&ref=334967&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
