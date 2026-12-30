@@ -6585,13 +6585,21 @@
     {
      "nom": "Mariage de Jacques Pierre et Guillemette Le Breton, Iffendic, 7 février 1747, vue 5 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265218&idfic=307303&ref=265218&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage de Bertrand Pierre et Marie Danion, Iffendic, 15 février 1724, vue 8 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265252&idfic=307337&ref=265252&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Baptême de Gilette Pierre, Iffendic, 13 décembre 1724, vue 6 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265159&idfic=307244&ref=265159&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
    "bref": "Père d’Anne Pierre",
-   "note": "Il donne son accord au mariage d’Anne en février 1774. Il a aussi un fils, André, marié en janvier 1776 avec Anne Nogues, et une fille, Marie, mariée en juillet 1777 avec Antoine Argentais. Il donne son accord au premier mariage et assiste au second. Il épouse Guillemette Le Breton à Iffendic le 7 février 1747, à vingt-deux ans. Il est du village de la Croix-Tardaie.",
+   "note": "Il donne son accord au mariage d’Anne en février 1774. Il a aussi un fils, André, marié en janvier 1776 avec Anne Nogues, et une fille, Marie, mariée en juillet 1777 avec Antoine Argentais. Il donne son accord au premier mariage et assiste au second. Il épouse Guillemette Le Breton à Iffendic le 7 février 1747, à vingt-deux ans. Il est du village de la Croix-Tardaie. Ses parents se marient le 15 février 1724 et sa sœur Gilette est baptisée le 13 décembre suivant. Il est donc sans doute né un peu plus tard que ne le dit l’acte. Son baptême n’a pas été trouvé.",
    "mariage": "7 février 1747 à Iffendic, Ille-et-Vilaine",
-   "naissance": "vers 1724"
+   "naissance": "vers 1725"
   },
   {
    "sosa": 467,
@@ -6621,20 +6629,25 @@
     {
      "nom": "Mariage de Jacques Pierre et Guillemette Le Breton, Iffendic, 7 février 1747, vue 5 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265218&idfic=307303&ref=265218&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Baptême de Guillemette Le Breton, Iffendic, 20 juin 1726, vue 40 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265159&idfic=307244&ref=265159&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
    "bref": "Mère d’Anne Pierre",
-   "note": "Elle a aussi un fils, André, marié en 1776, et une fille, Marie, mariée en 1777. Pierre Le Breton, oncle de Marie, assiste au second mariage. Elle se marie à Iffendic le 7 février 1747, à vingt ans et huit mois. Sa mère et ses oncles Pierre et Thomas Misnard sont là.",
+   "note": "Elle a aussi un fils, André, marié en 1776, et une fille, Marie, mariée en 1777. Pierre Le Breton, oncle de Marie, assiste au second mariage. Elle se marie à Iffendic le 7 février 1747, à vingt ans et huit mois. Sa mère et ses oncles Pierre et Thomas Misnard sont là. Elle est baptisée le 20 juin 1726, le lendemain de sa naissance.",
    "mariage": "7 février 1747 à Iffendic, Ille-et-Vilaine",
-   "naissance": "vers 1726"
+   "naissance": "19 juin 1726",
+   "lieu_naissance": "Iffendic, Ille-et-Vilaine"
   },
   {
    "sosa": 468,
    "prenoms": "Pierre",
    "nom": "Odye",
    "deces": "avant novembre 1793",
-   "note": "L’acte de mariage de son fils Louis, en 1793, le nomme et dit qu’il est mort. L’acte de décès de Louis le nomme aussi. Il épouse Jeanne Deniaux à Iffendic le 21 février 1746. Il est de la Ville Briand. Son père est mort, il lui faut une autorisation de justice pour se marier.",
+   "note": "L’acte de mariage de son fils Louis, en 1793, le nomme et dit qu’il est mort. L’acte de décès de Louis le nomme aussi. Il épouse Jeanne Deniaux à Iffendic le 21 février 1746. Il est de la Ville Briand. Son père est mort, il lui faut une autorisation de justice pour se marier. Il est baptisé le jour de sa naissance. L’acte appelle sa mère Jeanne Baril, alors que celui de 1746 l’appelle Anne Barry.",
    "sources": [
     {
      "nom": "Acte de décès de Louis Odye, Iffendic, 2 septembre 1835, n°190, vue 33 (archives d’Ille-et-Vilaine)",
@@ -6651,19 +6664,28 @@
     {
      "nom": "Mariage de Pierre Odye et Jeanne Deniaux, Iffendic, 21 février 1746, vues 9 et 10 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265268&idfic=307353&ref=265268&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Baptême de Pierre Odye, Iffendic, 17 avril 1723, double du greffe, vue 20 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265251&idfic=307336&ref=265251&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Même baptême, registre de la commune, vue 52 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265158&idfic=307243&ref=265158&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
    "bref": "Père de Louis Odye",
    "mariage": "21 février 1746 à Iffendic, Ille-et-Vilaine",
-   "naissance": "17 avril 1723"
+   "naissance": "17 avril 1723",
+   "lieu_naissance": "Iffendic, Ille-et-Vilaine"
   },
   {
    "sosa": 469,
    "prenoms": "Jeanne",
    "nom": "Deniaux",
    "deces": "avant novembre 1793",
-   "note": "L’acte de mariage de son fils Louis, en 1793, la nomme Jeanne et dit qu’elle est morte. L’acte de décès de Louis donne le même prénom. En décembre 1768, le baptême d’un autre fils de Pierre Odye l’appelle Anne : c’est sans doute une erreur du registre. Elle est des Morgants, à Iffendic. L’acte de 1746 l’écrit Deniault. Ses parents sont morts, il lui faut une autorisation de justice pour se marier. Son oncle Jean Laisné est à ses fiançailles.",
+   "note": "L’acte de mariage de son fils Louis, en 1793, la nomme Jeanne et dit qu’elle est morte. L’acte de décès de Louis donne le même prénom. En décembre 1768, le baptême d’un autre fils de Pierre Odye l’appelle Anne : c’est sans doute une erreur du registre. Elle est des Morgants, à Iffendic. L’acte de 1746 l’écrit Deniault. Ses parents sont morts, il lui faut une autorisation de justice pour se marier. Son oncle Jean Laisné est à ses fiançailles. Elle est baptisée le jour de sa naissance.",
    "sources": [
     {
      "nom": "Acte de décès de Louis Odye, Iffendic, 2 septembre 1835, n°190, vue 33 (archives d’Ille-et-Vilaine)",
@@ -6684,12 +6706,17 @@
     {
      "nom": "Mariage de Pierre Odye et Jeanne Deniaux, Iffendic, 21 février 1746, vues 9 et 10 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265268&idfic=307353&ref=265268&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Baptême de Jeanne Deniaux, Iffendic, 11 mars 1725, vue 14 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265159&idfic=307244&ref=265159&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
    "bref": "Mère de Louis Odye",
    "mariage": "21 février 1746 à Iffendic, Ille-et-Vilaine",
-   "naissance": "11 mars 1725"
+   "naissance": "11 mars 1725",
+   "lieu_naissance": "Iffendic, Ille-et-Vilaine"
   },
   {
    "sosa": 470,
@@ -8015,7 +8042,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265257&idfic=307342&ref=265257&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "acte",
+   "preuve": "recoupe",
    "bref": "Père de Marie Lelu"
   },
   {
@@ -8023,7 +8050,7 @@
    "prenoms": "Bertrand",
    "nom": "Pierre",
    "deces": "après janvier 1747",
-   "note": "Il est présent aux fiançailles de son fils Jacques, à Iffendic, le 19 janvier 1747.",
+   "note": "Il est présent aux fiançailles de son fils Jacques, à Iffendic, le 19 janvier 1747. Il épouse Marie Danion à Iffendic le 15 février 1724. Leur fille Gilette est baptisée le 13 décembre, au village de la Croix-Tardaie.",
    "sources": [
     {
      "nom": "Fiançailles de Jacques Pierre et Guillemette Le Breton, Iffendic, 19 janvier 1747, vue 2 (archives d’Ille-et-Vilaine)",
@@ -8032,16 +8059,25 @@
     {
      "nom": "Mariage de Jacques Pierre et Guillemette Le Breton, Iffendic, 7 février 1747, vue 5 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265218&idfic=307303&ref=265218&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage de Bertrand Pierre et Marie Danion, Iffendic, 15 février 1724, vue 8 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265252&idfic=307337&ref=265252&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Baptême de Gilette Pierre, Iffendic, 13 décembre 1724, vue 6 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265159&idfic=307244&ref=265159&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
-   "bref": "Père de Jacques Pierre"
+   "bref": "Père de Jacques Pierre",
+   "mariage": "15 février 1724 à Iffendic, Ille-et-Vilaine"
   },
   {
    "sosa": 933,
    "prenoms": "Marie",
    "nom": "Danion",
-   "note": "L’acte de mariage de son fils Jacques, en 1747, la nomme.",
+   "note": "L’acte de mariage de son fils Jacques, en 1747, la nomme. Elle épouse Bertrand Pierre à Iffendic le 15 février 1724. L’acte ne nomme pas ses parents.",
    "sources": [
     {
      "nom": "Fiançailles de Jacques Pierre et Guillemette Le Breton, Iffendic, 19 janvier 1747, vue 2 (archives d’Ille-et-Vilaine)",
@@ -8050,17 +8086,26 @@
     {
      "nom": "Mariage de Jacques Pierre et Guillemette Le Breton, Iffendic, 7 février 1747, vue 5 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265218&idfic=307303&ref=265218&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage de Bertrand Pierre et Marie Danion, Iffendic, 15 février 1724, vue 8 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265252&idfic=307337&ref=265252&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Baptême de Gilette Pierre, Iffendic, 13 décembre 1724, vue 6 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265159&idfic=307244&ref=265159&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
-   "bref": "Mère de Jacques Pierre"
+   "bref": "Mère de Jacques Pierre",
+   "mariage": "15 février 1724 à Iffendic, Ille-et-Vilaine"
   },
   {
    "sosa": 934,
    "prenoms": "Joseph",
    "nom": "Le Breton",
    "deces": "après janvier 1748",
-   "note": "Il est présent aux fiançailles de sa fille Guillemette, en janvier 1747, puis au mariage de sa fille Mathurine, en janvier 1748, à Iffendic.",
+   "note": "Il est présent aux fiançailles de sa fille Guillemette, en janvier 1747, puis au mariage de sa fille Mathurine, en janvier 1748, à Iffendic. Il épouse Guillemette Misnard à Iffendic le 27 novembre 1719. L’acte ne nomme pas ses parents.",
    "sources": [
     {
      "nom": "Fiançailles de Jacques Pierre et Guillemette Le Breton, Iffendic, 19 janvier 1747, vue 2 (archives d’Ille-et-Vilaine)",
@@ -8073,17 +8118,30 @@
     {
      "nom": "Mariage de Mathurine Le Breton et Pierre Pavé, Iffendic, 16 janvier 1748, vue 2 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265219&idfic=307304&ref=265219&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage de Joseph Le Breton et Guillemette Misnart, Iffendic, 27 novembre 1719, double du greffe, vue 70 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265247&idfic=307332&ref=265247&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Même mariage, registre de la commune, vue 3 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265157&idfic=307242&ref=265157&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Baptême de Guillemette Le Breton, Iffendic, 20 juin 1726, vue 40 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265159&idfic=307244&ref=265159&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
-   "bref": "Père de Guillemette Le Breton"
+   "bref": "Père de Guillemette Le Breton",
+   "mariage": "27 novembre 1719 à Iffendic, Ille-et-Vilaine"
   },
   {
    "sosa": 935,
    "prenoms": "Guillemette",
    "nom": "Misnard",
    "deces": "après février 1747",
-   "note": "Elle est présente au mariage de sa fille Guillemette, à Iffendic, le 7 février 1747. Pierre et Thomas Misnard, oncles de la mariée, sont là aussi.",
+   "note": "Elle est présente au mariage de sa fille Guillemette, à Iffendic, le 7 février 1747. Pierre et Thomas Misnard, oncles de la mariée, sont là aussi. Elle épouse Joseph Le Breton à Iffendic le 27 novembre 1719. Elle vient de Boisgervilly. L’acte ne nomme pas ses parents.",
    "sources": [
     {
      "nom": "Fiançailles de Jacques Pierre et Guillemette Le Breton, Iffendic, 19 janvier 1747, vue 2 (archives d’Ille-et-Vilaine)",
@@ -8096,17 +8154,30 @@
     {
      "nom": "Mariage de Mathurine Le Breton et Pierre Pavé, Iffendic, 16 janvier 1748, vue 2 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265219&idfic=307304&ref=265219&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage de Joseph Le Breton et Guillemette Misnart, Iffendic, 27 novembre 1719, double du greffe, vue 70 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265247&idfic=307332&ref=265247&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Même mariage, registre de la commune, vue 3 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265157&idfic=307242&ref=265157&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Baptême de Guillemette Le Breton, Iffendic, 20 juin 1726, vue 40 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265159&idfic=307244&ref=265159&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
-   "bref": "Mère de Guillemette Le Breton"
+   "bref": "Mère de Guillemette Le Breton",
+   "mariage": "27 novembre 1719 à Iffendic, Ille-et-Vilaine"
   },
   {
    "sosa": 936,
    "prenoms": "Jean",
    "nom": "Odye",
    "deces": "avant février 1746",
-   "note": "L’acte de mariage de son fils Pierre, en 1746, dit qu’il est mort.",
+   "note": "L’acte de mariage de son fils Pierre, en 1746, dit qu’il est mort. Le baptême de Pierre, le 17 avril 1723, appelle sa mère Jeanne Baril. Un Jean Odye a épousé une Jeanne Claudine Baril à Iffendic le 2 juillet 1722. C’est sans doute le même couple, mais l’acte de 1746 dit Anne Barry.",
    "sources": [
     {
      "nom": "Fiançailles de Pierre Odye et Jeanne Deniaux, Iffendic, 4 février 1746, vue 6 (archives d’Ille-et-Vilaine)",
@@ -8115,6 +8186,14 @@
     {
      "nom": "Mariage de Pierre Odye et Jeanne Deniaux, Iffendic, 21 février 1746, vues 9 et 10 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265268&idfic=307353&ref=265268&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Baptême de Pierre Odye, Iffendic, 17 avril 1723, double du greffe, vue 20 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265251&idfic=307336&ref=265251&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage de Jean Odye et Jeanne Claudine Baril, Iffendic, 2 juillet 1722, vue 31 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265158&idfic=307243&ref=265158&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
@@ -8125,7 +8204,7 @@
    "prenoms": "Anne",
    "nom": "Barry",
    "deces": "après février 1746",
-   "note": "Elle est présente aux fiançailles de son fils Pierre, à Iffendic, le 4 février 1746. Un autre fils, Jacques, est là aussi.",
+   "note": "Elle est présente aux fiançailles de son fils Pierre, à Iffendic, le 4 février 1746. Un autre fils, Jacques, est là aussi. Le baptême de Pierre, le 17 avril 1723, appelle sa mère Jeanne Baril. Un Jean Odye a épousé une Jeanne Claudine Baril à Iffendic le 2 juillet 1722. C’est sans doute le même couple, mais l’acte de 1746 dit Anne Barry.",
    "sources": [
     {
      "nom": "Fiançailles de Pierre Odye et Jeanne Deniaux, Iffendic, 4 février 1746, vue 6 (archives d’Ille-et-Vilaine)",
@@ -8134,6 +8213,14 @@
     {
      "nom": "Mariage de Pierre Odye et Jeanne Deniaux, Iffendic, 21 février 1746, vues 9 et 10 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265268&idfic=307353&ref=265268&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Baptême de Pierre Odye, Iffendic, 17 avril 1723, double du greffe, vue 20 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265251&idfic=307336&ref=265251&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Mariage de Jean Odye et Jeanne Claudine Baril, Iffendic, 2 juillet 1722, vue 31 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265158&idfic=307243&ref=265158&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
@@ -8144,7 +8231,7 @@
    "prenoms": "Jean",
    "nom": "Deniaux",
    "deces": "avant février 1746",
-   "note": "L’acte de mariage de sa fille Jeanne, en 1746, dit qu’il est mort. Il écrit son nom Deniault.",
+   "note": "L’acte de mariage de sa fille Jeanne, en 1746, dit qu’il est mort. Il écrit son nom Deniault. Un fils, Eustache, est baptisé à Iffendic le 10 août 1723, puis Jeanne le 11 mars 1725. Leur mariage n’a pas été trouvé.",
    "sources": [
     {
      "nom": "Fiançailles de Pierre Odye et Jeanne Deniaux, Iffendic, 4 février 1746, vue 6 (archives d’Ille-et-Vilaine)",
@@ -8153,6 +8240,14 @@
     {
      "nom": "Mariage de Pierre Odye et Jeanne Deniaux, Iffendic, 21 février 1746, vues 9 et 10 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265268&idfic=307353&ref=265268&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Baptême d’Eustache Deniaux, Iffendic, 10 août 1723, vue 62 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265158&idfic=307243&ref=265158&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Baptême de Jeanne Deniaux, Iffendic, 11 mars 1725, vue 14 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265159&idfic=307244&ref=265159&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
@@ -8163,7 +8258,7 @@
    "prenoms": "Nicole",
    "nom": "Laisné",
    "deces": "avant février 1746",
-   "note": "L’acte de mariage de sa fille Jeanne, en 1746, dit qu’elle est morte.",
+   "note": "L’acte de mariage de sa fille Jeanne, en 1746, dit qu’elle est morte. Un fils, Eustache, est baptisé à Iffendic le 10 août 1723, puis Jeanne le 11 mars 1725. Leur mariage n’a pas été trouvé.",
    "sources": [
     {
      "nom": "Fiançailles de Pierre Odye et Jeanne Deniaux, Iffendic, 4 février 1746, vue 6 (archives d’Ille-et-Vilaine)",
@@ -8172,6 +8267,14 @@
     {
      "nom": "Mariage de Pierre Odye et Jeanne Deniaux, Iffendic, 21 février 1746, vues 9 et 10 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265268&idfic=307353&ref=265268&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Baptême d’Eustache Deniaux, Iffendic, 10 août 1723, vue 62 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265158&idfic=307243&ref=265158&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
+    {
+     "nom": "Baptême de Jeanne Deniaux, Iffendic, 11 mars 1725, vue 14 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265159&idfic=307244&ref=265159&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
    "preuve": "acte",
