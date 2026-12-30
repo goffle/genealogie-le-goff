@@ -4650,7 +4650,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265291&idfic=307376&ref=265291&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     },
     {
-     "nom": "Sépulture d’Anne Aubrée, sa première femme, Iffendic, automne 1773, vue 28 (archives d’Ille-et-Vilaine)",
+     "nom": "Sépulture d’Anne Aubrée, sa première femme, Iffendic, 30 octobre 1773, vue 28 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265290&idfic=307375&ref=265290&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
@@ -4658,7 +4658,7 @@
    "bref": "Marié deux fois, mort quand son fils a sept ans",
    "naissance": "vers 1737",
    "lieu_deces": "Iffendic, Ille-et-Vilaine",
-   "note": "Il se marie deux fois. Sa première femme, Anne Aubrée, meurt à la Gautrais, à Iffendic, à l’automne 1773, à environ trente-quatre ans. Il épouse Anne Pierre le 8 février 1774. Il meurt au même village et il est enterré le lendemain devant sa veuve. L’acte de 1785 lui donne environ quarante-huit ans, mais le mot « quarante » est surchargé."
+   "note": "Il se marie deux fois. Sa première femme, Anne Aubrée, meurt à la Gautrais, à Iffendic, le 29 octobre 1773, à environ trente-quatre ans. Il épouse Anne Pierre le 8 février 1774. Il meurt au même village et il est enterré le lendemain devant sa veuve. L’acte de 1785 lui donne environ quarante-huit ans, mais le mot « quarante » est surchargé."
   },
   {
    "sosa": 233,
@@ -11561,6 +11561,138 @@
        "passage": "michelle Rouvray fille legitime de Jullien Rouvray et d’anne Bochet son epouse née d’hier"
       }
      ]
+    },
+    {
+     "sosa": 232,
+     "titre": "Joseph Lenormand se remarie cent un jours après l’enterrement de sa femme, en 1774",
+     "texte": "Anne Aubrée est enterrée le 30 octobre 1773, à environ trente-quatre ans. Joseph épouse Anne Pierre le 8 février 1774. Un Jacques Pierre était à l’enterrement : c’est le nom du père de la mariée, sans doute le même homme.",
+     "cle": "joseph-lenormand-se-remarie-cent-un-jours-apres-l-enterrement-de-sa-femme-en-1774",
+     "image": "actes/1773-sepulture-anne-aubree-iffendic.jpg",
+     "legende": "Sépulture d’Anne Aubrée, 30 octobre 1773",
+     "credit": "Archives départementales d’Ille-et-Vilaine",
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265290&idfic=307375&ref=265290&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+     "confiance": 92,
+     "pourquoi": "Les deux dates sont écrites en clair, et le mariage dit Joseph veuf d’Anne Aubrée. Que Jacques Pierre soit le même homme est déduit de son nom.",
+     "sources": [
+      {
+       "document": "Sépulture d’Anne Aubrée, Iffendic",
+       "date": "1773-10-30",
+       "archives": "Archives départementales d’Ille-et-Vilaine, vue 28",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265290&idfic=307375&ref=265290&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+       "passage": "anne aubri decedée hier a la gautrais agée d’environ trente quatre ans a eté inhumée dans le cimetiere de notre eglise en presence de joseph le normand son veuf jacques pierre […] Le trentieme octobre 1773"
+      },
+      {
+       "document": "Mariage de Joseph Lenormand et Anne Pierre, Iffendic",
+       "date": "1774-02-08",
+       "archives": "Archives départementales d’Ille-et-Vilaine, vue 6",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265291&idfic=307376&ref=265291&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+       "passage": "joseph le normand fils michel et de marie lelu et veuf d’anne aubry et anne pierre fille de jacques pierre et de guillemette lebreton […] en presence et du consentement dudit jacques pierre […] le huitieme fevrier 1774"
+      }
+     ]
+    },
+    {
+     "sosa": 468,
+     "titre": "Pierre Odye et Jeanne Deniaux ont chacun l’accord d’un juge, donné le même jour, en 1746",
+     "texte": "Pierre a vingt-deux ans et a perdu son père. Jeanne a vingt ans et a perdu ses deux parents. Deux tribunaux différents les autorisent à se marier, tous les deux le 31 janvier. Ils se fiancent quatre jours plus tard.",
+     "cle": "pierre-odye-et-jeanne-deniaux-ont-chacun-l-accord-d-un-juge-donne-le-meme-jour-en-1746",
+     "image": "actes/1746-fiancailles-odye-deniaux-iffendic.jpg",
+     "legende": "Fiançailles de Pierre Odye et Jeanne Deniaux, 4 février 1746",
+     "credit": "Archives départementales d’Ille-et-Vilaine",
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265268&idfic=307353&ref=265268&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+     "confiance": 93,
+     "pourquoi": "L’acte de fiançailles donne les deux dates, les deux tribunaux et les parents morts.",
+     "sources": [
+      {
+       "document": "Fiançailles de Pierre Odye et Jeanne Deniaux, Iffendic",
+       "date": "1746-02-04",
+       "archives": "Archives départementales d’Ille-et-Vilaine, vue 6",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265268&idfic=307353&ref=265268&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+       "passage": "pierre odie fils feu jean et d’anne barry […] agé de 22 ans 9 mois etant né le 17 avril 1723 authorisé de justice par un decret de mariage en la jurisdiction de la chasse portant date du 31 janvier dernier […] et jeanne deniault fille feu jean et de feuë nicolle laisné […] authorisée de justice par un decret de mariage en la jurisdiction de la morandaie portant date du 31 janvier dernier"
+      }
+     ]
+    },
+    {
+     "sosa": 235,
+     "titre": "Perrine Ronsin se marie à la maison commune, pas devant le curé, en 1793",
+     "texte": "C’est la Révolution. Perrine a dix-neuf ans, Louis Odye en a trente-trois. Un officier public les marie « au nom de la loi ». Deux des témoins sont domestiques, un autre est journalier. L’officier signe seul, les autres disent ne pas savoir.",
+     "cle": "perrine-ronsin-se-marie-a-la-maison-commune-pas-devant-le-cure-en-1793",
+     "image": "actes/1793-mariage-odye-ronsin-iffendic.jpg",
+     "legende": "Mariage de Louis Odye et Perrine Ronsin, 28 novembre 1793",
+     "credit": "Archives départementales d’Ille-et-Vilaine",
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265185&idfic=307270&ref=265185&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+     "confiance": 95,
+     "pourquoi": "L’acte dit tout cela en clair. L’âge de Perrine se calcule avec son baptême, le 11 janvier 1774.",
+     "sources": [
+      {
+       "document": "Mariage de Louis Odye et Perrine Ronsin, Iffendic",
+       "date": "1793-11-28",
+       "archives": "Archives départementales d’Ille-et-Vilaine, vue 18",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265185&idfic=307270&ref=265185&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+       "passage": "sont comparus en la maison commune pour contracter mariage Loüis odye agé de trente trois ans […] et perinne Ronsin mineure […] joseph argentais domestique […] jan menay journallier […] et anne Resmons (?) domestique […] j’ay prononcé au nom de la loi que Loüis odye et perinne Ronsin sont unis en mariage […] les autres ayant declaré ne savoir signer"
+      },
+      {
+       "document": "Baptême de Perrine Ronsin, Iffendic",
+       "date": "1774-01-11",
+       "archives": "Archives départementales d’Ille-et-Vilaine, vue 1",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265291&idfic=307376&ref=265291&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+       "passage": "Perinne Ronsin fille legitime de joseph et de janne Mouazan née ce matin […] ce onze janvier 1774"
+      }
+     ]
+    },
+    {
+     "sosa": 472,
+     "titre": "Les deux mères sont au mariage de Pierre Denouard et Marie Jouanin, en 1725",
+     "texte": "À Pleumeleuc, Anne Tillart et Jeanne Quinheuc accompagnent leurs enfants. Aucune ne sait signer. L’acte ne parle pas des pères. Un Pierre Tillart signe : il porte le nom de la mère du marié.",
+     "cle": "les-deux-meres-sont-au-mariage-de-pierre-denouard-et-marie-jouanin-en-1725",
+     "image": "actes/1725-mariage-denouard-jouanin-pleumeleuc.jpg",
+     "legende": "Mariage de Pierre Denouard et Marie Jouanin, 27 janvier 1725",
+     "credit": "Archives départementales d’Ille-et-Vilaine",
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=302526&idfic=344682&ref=302526&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+     "confiance": 88,
+     "pourquoi": "La présence des deux mères est écrite en clair. Le nom Quinheuc est difficile à lire, et la parenté de Pierre Tillart n’est pas dite.",
+     "sources": [
+      {
+       "document": "Mariage de Pierre Denouard et Marie Jouanin, Pleumeleuc",
+       "date": "1725-01-27",
+       "archives": "Archives départementales d’Ille-et-Vilaine, vue 3",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=302526&idfic=344682&ref=302526&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+       "passage": "presents […] pierre Tillart, michel pichou soussignants […] anne tillart mere dudit pierre denouart, et janne quinheuc (?) mere de ladite jouanin qui ont declarés ne sçavoir signer"
+      }
+     ]
+    },
+    {
+     "sosa": 248,
+     "titre": "Les deux pères sont au mariage de Jean Leray et Jeanne Gautier, en 1799",
+     "texte": "À Frossay, à huit heures et demie du matin, Jean Leray, cinquante et un ans, accompagne son fils. Jean Gautier, soixante-trois ans, donne son accord pour sa fille. L’acte donne dix-neuf ans à Jeanne : d’après la date de naissance qu’il cite, elle en a vingt. Cette branche n’est pas prouvée : elle dépend de la mère de Jeanne Leray.",
+     "cle": "les-deux-peres-sont-au-mariage-de-jean-leray-et-jeanne-gautier-en-1799",
+     "confiance": 90,
+     "pourquoi": "Tout est écrit en clair dans l’acte. Cette branche n’est pas prouvée : elle dépend de la mère de Jeanne Leray.",
+     "sources": [
+      {
+       "document": "Mariage de Jean Leray et Jeanne Gautier, Frossay",
+       "date": "1799-05-19",
+       "archives": "Archives départementales de Loire-Atlantique, mariages an VII, images 40 et 41, n°69",
+       "lien": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux",
+       "passage": "Jeanne Gautier âgée de dix neuf ans quatre mois et huit jours […] née […] le onze janvier mil sept cent soixante dix neuf […] accompagnés de Jean Gautier père de la future consentant audit mariage âgé de soixante trois ans […] de Jean Leray père du futur de cinquante un an"
+      }
+     ]
+    },
+    {
+     "sosa": 496,
+     "titre": "Jean Leray, orphelin et mineur, se marie avec son cousin pour tuteur, en 1766",
+     "texte": "À Frossay, on lit d’abord les actes de décès de ses deux parents. La justice l’autorise à se marier. François Leray, son cousin et tuteur, est à ses côtés. Le père de Jeanne Girard est là et donne son accord. Cette branche n’est pas prouvée : elle dépend de la mère de Jeanne Leray.",
+     "cle": "jean-leray-orphelin-et-mineur-se-marie-avec-son-cousin-pour-tuteur-en-1766",
+     "confiance": 65,
+     "pourquoi": "L’acte est clair. Mais que ce marié soit le père du Jean Leray né en 1774 est déduit des noms et de l’âge. Cette branche n’est pas prouvée : elle dépend de la mère de Jeanne Leray.",
+     "sources": [
+      {
+       "document": "Mariage de Jean Leray et Jeanne Girard, Frossay",
+       "date": "1766-01-07",
+       "archives": "Archives départementales de Loire-Atlantique, image 1",
+       "lien": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux",
+       "passage": "vûs les extraits mortuaires du pere et de la mere de l’epoux […] jean Le ray mineur d’ument decreté de justice […] jeanne girard fille de joachim girard present et consentant […] François Leray son cousin et son tuteur"
+      }
+     ]
     }
    ]
   },
@@ -12051,6 +12183,27 @@
        "lien": "https://genearmor.cotesdarmor.fr/naissance/personne/2995189"
       }
      ]
+    },
+    {
+     "sosa": 464,
+     "titre": "Guillemette Lenormand a un grand-père pour parrain et une grand-mère pour marraine, en 1735",
+     "texte": "C’est la fille de Michel Lenormand et de Marie Lelu, au village de la Cordonnais. Gilles Lelu est le père de sa mère. Guillemette Mercerays lui donne son prénom : c’est sans doute la mère de son père.",
+     "cle": "guillemette-lenormand-a-un-grand-pere-pour-parrain-et-une-grand-mere-pour-marraine-en-1735",
+     "image": "actes/1735-bapteme-guillemette-lenormand-iffendic.jpg",
+     "legende": "Baptême de Guillemette Lenormand, 10 février 1735",
+     "credit": "Archives départementales d’Ille-et-Vilaine",
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265160&idfic=307245&ref=265160&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+     "confiance": 84,
+     "pourquoi": "L’acte dit « son grand père » et « sa grand mère ». Il ne dit pas de quel côté est la grand-mère, et son nom est difficile à lire.",
+     "sources": [
+      {
+       "document": "Baptême de Guillemette Lenormand, Iffendic",
+       "date": "1735-02-10",
+       "archives": "Archives départementales d’Ille-et-Vilaine, vue 10",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265160&idfic=307245&ref=265160&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+       "passage": "Guillemette Le Normand fille de michel le normant et de marie Le Lu […] demeurants au village de la Cordonnaye […] par Gilles Le Lu son Grand pere et Guillemette merceraÿs (?) sa Grand mere"
+      }
+     ]
     }
    ]
   },
@@ -12405,6 +12558,72 @@
        "archives": "Archives départementales d’Ille-et-Vilaine, 10 NUM 35297 197",
        "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227514&idfic=269112&ref=227514&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
        "passage": "Marie christine Camus […] epouse du dit françois Brard est decedée ce jour a Six heures du matin chez le dit Brard Son mari qui a declaré ne Savoir Signer"
+      }
+     ]
+    },
+    {
+     "sosa": 942,
+     "titre": "Chez les Mouazan, on signe de père en fils, en 1739 puis en 1772",
+     "texte": "Joseph Mouazan signe au baptême de son fils Jean, en 1739. En 1772, Jean et Mathurin Mouazan signent au mariage de Jeanne, la fille de Joseph. Le père du marié, lui, ne sait pas signer.",
+     "cle": "chez-les-mouazan-on-signe-de-pere-en-fils-en-1739-puis-en-1772",
+     "image": "actes/1772-mariage-ronsin-mouazan-iffendic.jpg",
+     "legende": "Mariage de Joseph Ronsin et Jeanne Mouazan, 18 février 1772",
+     "credit": "Archives départementales d’Ille-et-Vilaine",
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=253853&idfic=295884&ref=253853&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+     "confiance": 85,
+     "pourquoi": "Les signatures se lisent bien. L’acte de 1772 ne dit pas que Jean et Mathurin sont les frères de Jeanne : l’enterrement de leur mère, trois mois après, nomme un Jean et un Mathurin parmi ses enfants.",
+     "sources": [
+      {
+       "document": "Baptême de Jean Mouazan, Boisgervilly",
+       "date": "1739-12-30",
+       "archives": "Archives départementales d’Ille-et-Vilaine, vue 13",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=253853&idfic=295884&ref=253853&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+       "passage": "Jan Mouazan fils legitime de Joseph et de margueritte Jolive […] joseph mouazan son pere demeurant a la motte houby"
+      },
+      {
+       "document": "Mariage de Joseph Ronsin et Jeanne Mouazan, Iffendic",
+       "date": "1772-02-18",
+       "archives": "Archives départementales d’Ille-et-Vilaine, vue 6",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265289&idfic=307374&ref=265289&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+       "passage": "en presence et du consentement dudit jan Ronsin qui ne signe […] jan Mouazan Mathurin Mouazan qui signent"
+      },
+      {
+       "document": "Sépulture de Marguerite Jolive, Iffendic",
+       "date": "1772-05-13",
+       "archives": "Archives départementales d’Ille-et-Vilaine, vue 14",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265289&idfic=307374&ref=265289&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+       "passage": "en presence de jan, Mathurin, margueritte, Renée (?), janne et jacquemine Mouazan ses enfants"
+      }
+     ]
+    },
+    {
+     "sosa": 500,
+     "titre": "Deux Pierre Bourreau épousent deux Jeanne Bouteau à Vue, à dix ans d’écart",
+     "texte": "Le premier mariage est du 3 février 1756, le second du 4 février 1766. Les parents ne sont pas les mêmes. Le couple de l’arbre est le premier : l’épouse y est fille de Jacques Bouteau, et un Jacques Bouteau, oncle maternel, est parrain d’un de leurs fils en 1767. Cette branche n’est pas prouvée : elle dépend de la mère de Jeanne Leray.",
+     "cle": "deux-pierre-bourreau-epousent-deux-jeanne-bouteau-a-vue-a-dix-ans-d-ecart",
+     "confiance": 80,
+     "pourquoi": "Les deux mariages sont lus, mais l’encre de 1756 est très pâle. Le choix du bon couple est déduit du parrain de 1767. Cette branche n’est pas prouvée : elle dépend de la mère de Jeanne Leray.",
+     "sources": [
+      {
+       "document": "Mariage de Pierre Bourreau et Jeanne Bouteau, Vue",
+       "date": "1756-02-03",
+       "archives": "Archives départementales de Loire-Atlantique, image 4",
+       "lien": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux",
+       "passage": "Le Troisieme fevrier 1756 […] Bourreau fils de pierre present et consentant […] jeanne bouteau […] fille de deffunts jacques et Marie le Ray (?)"
+      },
+      {
+       "document": "Mariage d’un autre Pierre Bourreau et d’une autre Jeanne Bouteau, Vue",
+       "date": "1766-02-04",
+       "archives": "Archives départementales de Loire-Atlantique, registre de 1766",
+       "lien": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux",
+       "passage": "pierre Boureau fils de pierre boureau Laboureur à bœufs et d’anne bouyer (?) […] et Jeanne bouteau fille mineure et decretée de Justice de deffunt Jean Bouteau et d’anne Rouleau (?)"
+      },
+      {
+       "document": "Baptême de Pierre Bourreau, Vue",
+       "date": "1767-01-19",
+       "archives": "Archives départementales de Loire-Atlantique, image 2",
+       "lien": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux",
+       "passage": "pierre né de ce jour au village de la sauvageais du légitime mariage de pierre Bourreau laboureur et de jeanne Bouteau, a été parrain jacques Bouteau oncle maternel de l’enfant"
       }
      ]
     }
@@ -13361,6 +13580,97 @@
        "passage": "fille majeure de Jeanne Leray, cultivatrice, demeurant à la Ville Trémal, commune de Guilliers, ici présente et consentante"
       }
      ]
+    },
+    {
+     "sosa": 943,
+     "titre": "Six enfants enterrent Marguerite Jolive, moins de trois mois après le mariage de Jeanne, en 1772",
+     "texte": "Jeanne se marie à Iffendic le 18 février. Sa mère, veuve de Joseph Mouazan, meurt le 12 mai à la Basse Métairie, à environ cinquante-cinq ans. Jeanne et cinq autres enfants sont à l’enterrement.",
+     "cle": "six-enfants-enterrent-marguerite-jolive-moins-de-trois-mois-apres-le-mariage-de-jeanne-en-1772",
+     "image": "actes/1772-sepulture-marguerite-jolive-iffendic.jpg",
+     "legende": "Sépulture de Marguerite Jolive, 13 mai 1772",
+     "credit": "Archives départementales d’Ille-et-Vilaine",
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265289&idfic=307374&ref=265289&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+     "confiance": 93,
+     "pourquoi": "Les deux actes sont clairs et du même registre. Un seul prénom, Renée, est difficile à lire.",
+     "sources": [
+      {
+       "document": "Sépulture de Marguerite Jolive, Iffendic",
+       "date": "1772-05-13",
+       "archives": "Archives départementales d’Ille-et-Vilaine, vue 14",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265289&idfic=307374&ref=265289&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+       "passage": "Margueritte jolive veuve de feu joseph Mouazan decedée hier a la basse metayrie agée d’environ 55 ans a eté inhumée dans le cimetiere en presence de jan, Mathurin, margueritte, Renée (?), janne et jacquemine Mouazan ses enfants et plusieurs autres ce 13e may 1772"
+      },
+      {
+       "document": "Mariage de Joseph Ronsin et Jeanne Mouazan, Iffendic",
+       "date": "1772-02-18",
+       "archives": "Archives départementales d’Ille-et-Vilaine, vue 6",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265289&idfic=307374&ref=265289&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+       "passage": "janne mouazan fille feu joseph et de marguerite jollive originaire du boisgervily"
+      }
+     ]
+    },
+    {
+     "sosa": 1884,
+     "titre": "Raoul Mouazan est enterré dans l’église de Boisgervilly, en 1735",
+     "texte": "Il meurt à la Motte Houby, à environ soixante-dix-huit ans. L’acte l’appelle maître et nomme ses parents, Eustache Mouazan et Jeanne Hervé. Trois Mouazan sont là : Jacques, Jean et Mathurin.",
+     "cle": "raoul-mouazan-est-enterre-dans-l-eglise-de-boisgervilly-en-1735",
+     "image": "actes/1735-sepulture-raoul-mouazan-boisgervilly.jpg",
+     "legende": "Sépulture de Raoul Mouazan, 22 novembre 1735",
+     "credit": "Archives départementales d’Ille-et-Vilaine",
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=253849&idfic=295880&ref=253849&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+     "confiance": 68,
+     "pourquoi": "L’enterrement est écrit en clair. Mais aucun acte ne dit que Raoul est le père de Joseph Mouazan : ce lien est déduit de la Motte Houby et du baptême de 1739.",
+     "sources": [
+      {
+       "document": "Sépulture de Raoul Mouazan, Boisgervilly",
+       "date": "1735-11-22",
+       "archives": "Archives départementales d’Ille-et-Vilaine, vue 22",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=253849&idfic=295880&ref=253849&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+       "passage": "Mre Raoul mouazan fils eustache et de janne hervé mort d’hier a la motte houby agé d’environ soixante dix huit ans a eté inhumé au milieu (?) de l’eglise"
+      },
+      {
+       "document": "Baptême de Jean Mouazan, Boisgervilly",
+       "date": "1739-12-30",
+       "archives": "Archives départementales d’Ille-et-Vilaine, vue 13",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=253853&idfic=295884&ref=253853&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+       "passage": "clemence le Tournoux grandmere de l’enfant et joseph mouazan son pere demeurant a la motte houby"
+      }
+     ]
+    },
+    {
+     "sosa": 928,
+     "titre": "Gilles Lenormand est enterré dans l’église quelques jours après le mariage de son fils, en 1734",
+     "texte": "Début février, il est aux fiançailles de Michel et de Marie Lelu, à Iffendic. Le mariage a lieu vers le 1er mars. Début mars, on l’enterre dans l’église, et Michel est là.",
+     "cle": "gilles-lenormand-est-enterre-dans-l-eglise-quelques-jours-apres-le-mariage-de-son-fils-en-1734",
+     "image": "actes/1734-fiancailles-lenormand-lelu-iffendic.jpg",
+     "legende": "Fiançailles de Michel Lenormand et Marie Lelu, février 1734",
+     "credit": "Archives départementales d’Ille-et-Vilaine",
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265159&idfic=307244&ref=265159&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+     "confiance": 82,
+     "pourquoi": "Les trois actes se suivent dans le registre. Les jours exacts du mariage et de l’enterrement sont difficiles à lire.",
+     "sources": [
+      {
+       "document": "Fiançailles de Michel Lenormand et Marie Lelu, Iffendic",
+       "date": "1734-02",
+       "archives": "Archives départementales d’Ille-et-Vilaine, vue 224",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265159&idfic=307244&ref=265159&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+       "passage": "les promesses de futur mariage entre michel le normant et marie le luh […] presens gilles le normant pere du garçon et gilles le luh pere de la fille"
+      },
+      {
+       "document": "Mariage de Michel Lenormand et Marie Lelu, Iffendic",
+       "date": "1734-03",
+       "archives": "Archives départementales d’Ille-et-Vilaine, vue 227",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265159&idfic=307244&ref=265159&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+       "passage": "futur mariage entre Michel le Normand et marie Lelu tous deux de cette paroisse"
+      },
+      {
+       "document": "Sépulture de Gilles Lenormand, Iffendic",
+       "date": "1734-03",
+       "archives": "Archives départementales d’Ille-et-Vilaine, vue 229",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265159&idfic=307244&ref=265159&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+       "passage": "gilles le normand […] a eté enterré dans l’eglise […] mars 1734 presens guillemette merceraye (?) olivier et michel le normand ses enfants"
+      }
+     ]
     }
    ]
   },
@@ -13961,6 +14271,41 @@
        "passage": "nous a déclaré reconnaître pour sa fille une enfant née à Paris, quatorzième arrondissement le trente avril mil neuf cent quatre"
       }
      ]
+    },
+    {
+     "sosa": 937,
+     "titre": "La mère de Pierre Odye s’appelle Jeanne Baril en 1723 et Anne Barry en 1746",
+     "texte": "Au baptême de Pierre, à Iffendic, sa mère est Jeanne Baril. À ses fiançailles, vingt-trois ans plus tard, c’est Anne Barry, et elle est là. Les deux actes donnent pourtant la même date de naissance, le 17 avril 1723. C’est sans doute la même femme.",
+     "cle": "la-mere-de-pierre-odye-s-appelle-jeanne-baril-en-1723-et-anne-barry-en-1746",
+     "image": "actes/1746-fiancailles-odye-deniaux-iffendic.jpg",
+     "legende": "Fiançailles de Pierre Odye et Jeanne Deniaux, 4 février 1746",
+     "credit": "Archives départementales d’Ille-et-Vilaine",
+     "credit_url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265268&idfic=307353&ref=265268&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+     "confiance": 72,
+     "pourquoi": "Les deux noms sont lus, celui de 1723 dans une écriture difficile. Qu’il s’agisse d’une seule femme est déduit de la date de naissance et du mariage de 1722.",
+     "sources": [
+      {
+       "document": "Fiançailles de Pierre Odye et Jeanne Deniaux, Iffendic",
+       "date": "1746-02-04",
+       "archives": "Archives départementales d’Ille-et-Vilaine, vue 6",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265268&idfic=307353&ref=265268&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+       "passage": "pierre odie fils feu jean et d’anne barry […] etant né le 17 avril 1723 […] en presence de ladite anne barry mere dudit odie"
+      },
+      {
+       "document": "Baptême de Pierre Odye, Iffendic",
+       "date": "1723-04-17",
+       "archives": "Archives départementales d’Ille-et-Vilaine, double du greffe, vue 20",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265251&idfic=307336&ref=265251&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+       "passage": "pierre odye fils de jan odye et de janne baril (?) […] le 17e avril 1723"
+      },
+      {
+       "document": "Mariage de Jean Odye et Jeanne Claudine Baril, Iffendic",
+       "date": "1722-07-02",
+       "archives": "Archives départementales d’Ille-et-Vilaine, vue 31",
+       "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265158&idfic=307243&ref=265158&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1",
+       "passage": "futur mariage entre jan odye et janne claudine baril tous deux de cette paroisse […] le 2e juillet 1722"
+      }
+     ]
     }
    ]
   }
@@ -14127,6 +14472,14 @@
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6df843f6b8a224b5/daogrp/0/214"
   },
   {
+   "date": "27 janvier 1725",
+   "titre": "Mariage de Pierre Denouard et Marie Jouanin (fin de l’acte)",
+   "commune": "Pleumeleuc",
+   "dit": "Vue 3. Les deux mères sont là, Anne Tillart et Jeanne Quinheuc. Elles déclarent ne pas savoir signer. Archives départementales d’Ille-et-Vilaine.",
+   "fichier": "actes/1725-mariage-denouard-jouanin-pleumeleuc.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=302526&idfic=344682&ref=302526&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
    "date": "18 février 1727",
    "titre": "Sépulture de Vincent Herpe",
    "commune": "Saint-Samson",
@@ -14151,6 +14504,22 @@
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6df843f6b8a224b5/daogrp/0/319"
   },
   {
+   "date": "février 1734",
+   "titre": "Fiançailles de Michel Lenormand et Marie Lelu",
+   "commune": "Iffendic",
+   "dit": "Vue 224. Les deux pères sont là, Gilles Lenormand et Gilles Lelu. Archives départementales d’Ille-et-Vilaine.",
+   "fichier": "actes/1734-fiancailles-lenormand-lelu-iffendic.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265159&idfic=307244&ref=265159&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
+   "date": "10 février 1735",
+   "titre": "Baptême de Guillemette Lenormand, fille de Michel",
+   "commune": "Iffendic",
+   "dit": "Vue 10. Le parrain est son grand-père Gilles Lelu, la marraine sa grand-mère Guillemette Mercerays. Archives départementales d’Ille-et-Vilaine.",
+   "fichier": "actes/1735-bapteme-guillemette-lenormand-iffendic.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265160&idfic=307245&ref=265160&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
    "date": "12 mars 1735",
    "titre": "Baptême de Hyacinthe Joseph Glais",
    "commune": "Saint-Samson",
@@ -14159,12 +14528,36 @@
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf6572f217c1103d2/daogrp/0/654"
   },
   {
+   "date": "22 novembre 1735",
+   "titre": "Sépulture de Raoul Mouazan",
+   "commune": "Boisgervilly",
+   "dit": "Vue 22. Raoul meurt la veille à la Motte Houby, à environ soixante-dix-huit ans. Il est enterré dans l’église. Archives départementales d’Ille-et-Vilaine.",
+   "fichier": "actes/1735-sepulture-raoul-mouazan-boisgervilly.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=253849&idfic=295880&ref=253849&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
    "date": "16 février 1737",
    "titre": "Baptême de Michelle Rouvray",
    "commune": "Bréhan",
    "dit": "Sur la page de droite. Elle est née la veille. Ses parents sont Julien Rouvray et Anne Bochet.",
    "fichier": "actes/1737-bapteme-michelle-rouvray-brehan.jpg",
    "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8a5451bc325efc95/daogrp/0/125"
+  },
+  {
+   "date": "30 décembre 1739",
+   "titre": "Baptême de Jean Mouazan, fils de Joseph",
+   "commune": "Boisgervilly",
+   "dit": "Vue 13. Joseph Mouazan signe. Clémence Le Tournoux, grand-mère de l’enfant, est là. Archives départementales d’Ille-et-Vilaine.",
+   "fichier": "actes/1739-bapteme-jean-mouazan-boisgervilly.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=253853&idfic=295884&ref=253853&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
+   "date": "4 février 1746",
+   "titre": "Fiançailles de Pierre Odye et Jeanne Deniaux",
+   "commune": "Iffendic",
+   "dit": "Vue 6. Chacun a une autorisation de justice datée du 31 janvier. La mère et le frère de Pierre sont là, et l’oncle de Jeanne, Jean Laisné. Archives départementales d’Ille-et-Vilaine.",
+   "fichier": "actes/1746-fiancailles-odye-deniaux-iffendic.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265268&idfic=307353&ref=265268&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
   },
   {
    "date": "16 janvier 1747",
@@ -14327,6 +14720,38 @@
    "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=373470&idfic=465301&ref=373470&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
   },
   {
+   "date": "18 février 1772",
+   "titre": "Mariage de Joseph Ronsin et Jeanne Mouazan",
+   "commune": "Iffendic",
+   "dit": "Vue 6. Jean et Mathurin Mouazan signent. Jean Ronsin, le père du marié, est là et ne signe pas. Archives départementales d’Ille-et-Vilaine.",
+   "fichier": "actes/1772-mariage-ronsin-mouazan-iffendic.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265289&idfic=307374&ref=265289&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
+   "date": "13 mai 1772",
+   "titre": "Sépulture de Marguerite Jolive",
+   "commune": "Iffendic",
+   "dit": "Vue 14. Veuve de Joseph Mouazan, elle meurt la veille à la Basse Métairie, à environ cinquante-cinq ans. Six enfants sont là. Archives départementales d’Ille-et-Vilaine.",
+   "fichier": "actes/1772-sepulture-marguerite-jolive-iffendic.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265289&idfic=307374&ref=265289&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
+   "date": "30 octobre 1773",
+   "titre": "Sépulture d’Anne Aubrée, première femme de Joseph Lenormand",
+   "commune": "Iffendic",
+   "dit": "Vue 28. Anne meurt la veille à la Gautrais, à environ trente-quatre ans. Son mari Joseph Lenormand est là, avec un Jacques Pierre. Archives départementales d’Ille-et-Vilaine.",
+   "fichier": "actes/1773-sepulture-anne-aubree-iffendic.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265290&idfic=307375&ref=265290&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
+   "date": "8 février 1774",
+   "titre": "Mariage de Joseph Lenormand et Anne Pierre",
+   "commune": "Iffendic",
+   "dit": "Vue 6. Joseph est veuf d’Anne Aubrée. Jacques Pierre, le père d’Anne, est là et donne son accord. Archives départementales d’Ille-et-Vilaine.",
+   "fichier": "actes/1774-mariage-lenormand-pierre-iffendic.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265291&idfic=307376&ref=265291&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
    "date": "19 septembre 1775",
    "titre": "Fiançailles de François Brard et Marie Christine Camus",
    "commune": "Saint-Méen-le-Grand",
@@ -14485,6 +14910,14 @@
    "dit": "Vue 8, en haut de la page de gauche. Noëlle naît le matin même au Plessis, fille d’Alexandre Minier et d’Anne Coudray. Le parrain et la marraine ne signent pas. Archives départementales d’Ille-et-Vilaine, 10 NUM 35277 143.",
    "fichier": "actes/1792-bapteme-noelle-minier-saint-gonlay.jpg",
    "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=381330&idfic=473162&ref=381330&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+  },
+  {
+   "date": "28 novembre 1793",
+   "titre": "Mariage de Louis Odye et Perrine Ronsin",
+   "commune": "Iffendic",
+   "dit": "Vue 18. Le mariage a lieu à la maison commune. La mère de Perrine est là et donne son accord. Archives départementales d’Ille-et-Vilaine.",
+   "fichier": "actes/1793-mariage-odye-ronsin-iffendic.jpg",
+   "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265185&idfic=307270&ref=265185&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
   },
   {
    "date": "25 février 1794",
