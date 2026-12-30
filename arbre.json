@@ -1628,7 +1628,7 @@
    "deces": "1er mars 1887",
    "lieu_deces": "Saint-Méen-le-Grand, Ille-et-Vilaine",
    "metier": "journalier",
-   "note": "Il naît au village de la Ménais. Il vit à Saint-Méen avec sa femme quand leur fils Mathurin passe devant l’armée. En 1876, il est compté dans une auberge de la rue de Merdrignac, à Saint-Méen, marié mais sans sa femme. En 1886, il est domestique chez une débitante, Marie Mathieu. Il meurt veuf, à l’hospice de Saint-Méen, à cinquante-huit ans. L’acte lui en donne cinquante-neuf. Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés.",
+   "note": "Il naît au village de la Ménais. Il vit à Saint-Méen avec sa femme quand leur fils Mathurin passe devant l’armée. En 1876, il est compté dans une auberge de la rue de Merdrignac, à Saint-Méen, marié mais sans sa femme. En 1886, il est domestique chez une débitante, Marie Mathieu. Il meurt veuf, à l’hospice de Saint-Méen, à cinquante-huit ans. L’acte lui en donne cinquante-neuf. La fiche militaire de son fils Mathurin le nomme, avec Marie Hervé. Son acte de décès le dit veuf de Marie Hervé et nomme ses parents.",
    "sources": [
     {
      "nom": "Fiche militaire, classe 1882, matricule 300 (archives d’Ille-et-Vilaine)",
@@ -1659,7 +1659,7 @@
      "url": "https://genearmor.cotesdarmor.fr/mariage/personne/369170"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Né avec une sœur jumelle",
    "mariage": "26 octobre 1858 à Plumaugat, Côtes-d’Armor"
   },
@@ -1695,7 +1695,7 @@
      "url": "https://genearmor.cotesdarmor.fr/mariage/personne/369170"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Mère de Mathurin Bouillet",
    "naissance": "18 avril 1829",
    "lieu_naissance": "Gaël, Ille-et-Vilaine"
@@ -2851,7 +2851,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227561&idfic=269159&ref=227561&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Laboureur à la Ménais, à Saint-Méen"
   },
   {
@@ -2882,7 +2882,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227561&idfic=269159&ref=227561&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Elle signe à son mariage, pas son mari"
   },
   {
@@ -4420,7 +4420,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227789&idfic=269387&ref=227789&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Laboureur au Crouais, puis à Saint-Méen",
    "naissance": "9 janvier 1762",
    "lieu_naissance": "Le Crouais, Ille-et-Vilaine",
@@ -4453,7 +4453,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227789&idfic=269387&ref=227789&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Mère de Jean Mathurin Bouillet",
    "naissance": "24 novembre 1763",
    "lieu_naissance": "Saint-Méen-le-Grand, Ille-et-Vilaine",
@@ -4495,7 +4495,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227789&idfic=269387&ref=227789&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Laboureur à la Ménais, à Saint-Méen",
    "mariage": "14 novembre 1775 à Saint-Méen-le-Grand, Ille-et-Vilaine"
   },
@@ -4526,7 +4526,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227789&idfic=269387&ref=227789&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Cultivatrice à la Ménais, à Saint-Méen",
    "mariage": "14 novembre 1775 à Saint-Méen-le-Grand, Ille-et-Vilaine"
   },
@@ -6099,7 +6099,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=362112&idfic=453943&ref=362112&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Père de Mathurin Bouillet, au Crouais"
   },
   {
@@ -6126,7 +6126,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=362112&idfic=453943&ref=362112&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Elle marie deux fils en une semaine, en 1790"
   },
   {
@@ -6145,7 +6145,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227922&idfic=269520&ref=227922&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Père de Catherine Maladrie, à Saint-Méen"
   },
   {
@@ -6164,7 +6164,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227922&idfic=269520&ref=227922&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Mère de Catherine Maladrie"
   },
   {
@@ -6190,7 +6190,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227788&idfic=269386&ref=227788&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Père de François Brard",
    "deces": "avant septembre 1775"
   },
@@ -6217,7 +6217,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227788&idfic=269386&ref=227788&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Mère de François Brard",
    "deces": "avant septembre 1775"
   },
@@ -6235,7 +6235,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227514&idfic=269112&ref=227514&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Père de Marie Christine Camus",
    "deces": "avant septembre 1775",
    "note": "Il est mort avant les fiançailles de sa fille, en septembre 1775."
@@ -6255,7 +6255,7 @@
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=227514&idfic=269112&ref=227514&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
     }
    ],
-   "preuve": "releve",
+   "preuve": "acte",
    "bref": "Mère de Marie Christine Camus",
    "deces": "avant septembre 1775"
   },
