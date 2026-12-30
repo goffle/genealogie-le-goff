@@ -4762,10 +4762,14 @@
    "sosa": 239,
    "prenoms": "Anne",
    "nom": "Coudray",
-   "deces": "16 septembre 1800",
+   "deces": "15 ou 16 septembre 1800",
    "lieu_deces": "Saint-Gonlay, Ille-et-Vilaine",
-   "note": "L’acte de mariage de sa fille date sa mort du 29 fructidor an VIII, soit le 16 septembre 1800. Le nom Coudray est difficile à lire dans les deux actes. Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés.",
+   "note": "L’acte de mariage de sa fille date sa mort du 29 fructidor an VIII, le 16 septembre 1800. La table des décès de Saint-Gonlay écrit le 28. L’acte lui-même manque : aucun registre des décès de l’an VIII n’est en ligne pour Saint-Gonlay. La table écrit clairement son nom, Coudray. Le lien passe par le mariage de Mathurin Bouillet et Marie Louise Lenormand, en 1885 : le relevé nomme les parents des deux mariés.",
    "sources": [
+    {
+     "nom": "Table des décès, Saint-Gonlay, 1793-1802, vue 11 (archives d’Ille-et-Vilaine)",
+     "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=497624&idfic=594144&ref=497624&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
+    },
     {
      "nom": "Acte de mariage, Iffendic, 8 août 1822 (archives d’Ille-et-Vilaine)",
      "url": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=265517&idfic=307602&ref=265517&appliCindoc=THOPDESC&init=1&visionneuseHTML5=1"
